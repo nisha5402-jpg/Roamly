@@ -60,7 +60,7 @@ cityKeys.forEach(function(cityKey) {
 
 // ── Events pages (only cities present in events_data.js) ──
 var eventsCount = 0;
-var EVENTS_DATA = (function(){ try { return require('./api/events_data.js'); } catch(e){ return {}; } })();
+var EVENTS_DATA = (function(){ try { return require('./lib/events_data.js'); } catch(e){ return {}; } })();
 cityKeys.forEach(function(cityKey){
   var urlKey = urlSafeCityKey(cityKey);
   if (EVENTS_DATA[urlKey]) {
@@ -85,7 +85,7 @@ cityKeys.forEach(function(cityKey) {
 // ── Comparison pages (soft-launch: top 10 cities, top 3 hoods, 3 pairs each) ──
 // Scoring model from the single source of truth (api/_scoring.js). Ranking
 // uses UNROUNDED scores — must match compare.js pair selection exactly.
-var SCORING = require('./api/_scoring.js');
+var SCORING = require('./lib/_scoring.js');
 var COMPARE_CITIES = SCORING.COMPARE_CITIES;
 function smScore(h,p){return SCORING.calcScoreRaw(h,p);}
 function smPenalty(h,p){return SCORING.gatekeepPenalty(h,p);}
