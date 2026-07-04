@@ -1,8 +1,8 @@
 
 var scores   = require('../roamly_scores.json');
 var insights = require('../roamly_insights.json');
-var related = require('./related_cities.js');
-var EVENTS_DATA = (function(){ try { return require('./events_data.js'); } catch(e){ return {}; } })();
+var related = require('../lib/related_cities.js');
+var EVENTS_DATA = (function(){ try { return require('../lib/events_data.js'); } catch(e){ return {}; } })();
 
 // Optional city hero images from Wikipedia (run fetch_city_images.js to generate).
 // If the file doesn't exist yet, fall back to {} so designed gradient hero is used.
@@ -11,7 +11,7 @@ try { CITY_IMAGES = require('./city_images.js'); } catch(e) { /* designed hero f
 
 // ─── Scoring model: imported from the single source of truth ───────────────
 // Weights, gatekeeping rules and dates live in api/_scoring.js. Edit THERE.
-var SCORING = require('./_scoring.js');
+var SCORING = require('../lib/_scoring.js');
 var DATA_UPDATED = SCORING.DATA_UPDATED;
 var DATA_UPDATED_ISO = SCORING.DATA_UPDATED_ISO;
 var YEAR = SCORING.YEAR;

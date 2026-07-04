@@ -9,7 +9,7 @@
 // Refresh: regenerate whenever scores update (rankings recompute from live data).
 
 var scores = require('../roamly_scores.json');
-var SLUG = require('./_slug.js');
+var SLUG = require('../lib/_slug.js');
 var urlKey = SLUG.urlKey, slugify = SLUG.slugify;
 
 var YEAR = 2026;

@@ -10,8 +10,8 @@
 //         fitment chips + honest cautions + hashtags + two-tier links.
 
 var scores = require('../roamly_scores.json');
-var EVENTS = require('./events_data.js');
-var SLUG = require('./_slug.js');
+var EVENTS = require('../lib/events_data.js');
+var SLUG = require('../lib/_slug.js');
 var urlKey = SLUG.urlKey;
 
 // KEY_MAP parity with city.js: tolerate accented/legacy inbound keys.

@@ -21,7 +21,7 @@ var insights = require('../roamly_insights.json');
 
 // ─── Scoring model: imported from the single source of truth ───────────────
 // Weights and gatekeeping rules live in api/_scoring.js. Edit THERE.
-var SCORING = require('./_scoring.js');
+var SCORING = require('../lib/_scoring.js');
 var PERSONA_WEIGHTS = SCORING.PERSONA_WEIGHTS;
 var PERSONAS = SCORING.PERSONAS;
 var calcScore = SCORING.calcScore;

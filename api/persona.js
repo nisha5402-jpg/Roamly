@@ -24,7 +24,7 @@
 
 var scores   = require('../roamly_scores.json');
 var insights = require('../roamly_insights.json');
-var related = require('./related_cities.js');
+var related = require('../lib/related_cities.js');
 
 // Optional Wikipedia hero images (same module shared with city.js)
 var CITY_IMAGES = {};
@@ -32,7 +32,7 @@ try { CITY_IMAGES = require('./city_images.js'); } catch(e) { /* designed hero f
 
 // ─── Scoring model: imported from the single source of truth ───────────────
 // Weights, gatekeeping rules and dates live in api/_scoring.js. Edit THERE.
-var SCORING = require('./_scoring.js');
+var SCORING = require('../lib/_scoring.js');
 var PERSONA_WEIGHTS = SCORING.PERSONA_WEIGHTS;
 var PERSONA_WEIGHTS_BUDGET = SCORING.PERSONA_WEIGHTS_BUDGET;
 var PERSONA_LABELS = SCORING.PERSONA_LABELS;

@@ -20,12 +20,12 @@
 
 var scores   = require('../roamly_scores.json');
 var insights = require('../roamly_insights.json');
-var CITY_CENTERS = require('./city_centers.js');
-var HOOD_COORDS = require('./hood_coords.js');
+var CITY_CENTERS = require('../lib/city_centers.js');
+var HOOD_COORDS = require('../lib/hood_coords.js');
 
 // ─── Scoring model: imported from the single source of truth ───────────────
 // Weights, gatekeeping rules and dates live in api/_scoring.js. Edit THERE.
-var SCORING = require('./_scoring.js');
+var SCORING = require('../lib/_scoring.js');
 var PERSONA_WEIGHTS = SCORING.PERSONA_WEIGHTS;
 var PERSONA_LABELS = SCORING.PERSONA_LABELS;
 var PERSONA_EMOJI  = SCORING.PERSONA_EMOJI;
