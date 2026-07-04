@@ -22,6 +22,7 @@
 //     city.js and neighbourhood.js
 // ═══════════════════════════════════════════════════════════════════════════
 
+var __SLUG = require('../lib/_slug.js');
 var scores   = require('../roamly_scores.json');
 var insights = require('../roamly_insights.json');
 var related = require('../lib/related_cities.js');
@@ -114,8 +115,8 @@ function weightExplanation(persona, budgetMode) {
 }
 function sc(s){return s>=80?'#1a7a4a':s>=65?'#2d6a9f':s>=50?'#b07d2a':'#8b3a3a';}
 function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
-function slugify(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[\s\/]+/g,'-').replace(/[^a-z0-9\-]/g,'').replace(/\-+/g,'-').replace(/^\-|\-$/g,'');}
-function urlKey(k){return String(k||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[()]/g,'').replace(/[\s\/_]+/g,'-').replace(/[^a-z0-9\-]/g,'').replace(/-+/g,'-').replace(/^-|-$/g,'');}
+var slugify = __SLUG.slugify;
+var urlKey = __SLUG.urlKey;
 
 function bar(lbl, val) {
   return '<div style="display:flex;align-items:center;gap:8px;margin:3px 0">'

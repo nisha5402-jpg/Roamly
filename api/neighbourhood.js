@@ -18,6 +18,7 @@
 //     class .tldr-block so the schema selector matches.
 // ═══════════════════════════════════════════════════════════════════════════
 
+var __SLUG = require('../lib/_slug.js');
 var scores   = require('../roamly_scores.json');
 var insights = require('../roamly_insights.json');
 var CITY_CENTERS = require('../lib/city_centers.js');
@@ -69,27 +70,10 @@ function topHoodsForCompare(cityData, n) {
   return scored.slice(0, n).map(function(x){return x.name;});
 }
 
-function slugify(s) {
-  return String(s||'')
-    .normalize('NFD').replace(/[\u0300-\u036f]/g,'')
-    .toLowerCase()
-    .replace(/[\s\/]+/g,'-')
-    .replace(/[^a-z0-9\-]/g,'')
-    .replace(/\-+/g,'-')
-    .replace(/^\-|\-$/g,'');
-}
+var slugify = __SLUG.slugify;
 // City key → URL-safe form (inverse of KEY_MAP). Used for outbound links.
 // Switched to hyphens May 2026 (was underscores) — Google prefers hyphens for crawl.
-function urlKey(k) {
-  return String(k||'')
-    .normalize('NFD').replace(/[\u0300-\u036f]/g,'')
-    .toLowerCase()
-    .replace(/[()]/g,'')
-    .replace(/[\s\/_]+/g,'-')
-    .replace(/[^a-z0-9\-]/g,'')
-    .replace(/-+/g,'-')
-    .replace(/^-|-$/g,'');
-}
+var urlKey = __SLUG.urlKey;
 function findHoodBySlug(cityHoods, slug) {
   var keys = Object.keys(cityHoods);
   for (var i=0; i<keys.length; i++) {

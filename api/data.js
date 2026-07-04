@@ -16,6 +16,7 @@
 //   - Cache-Control is long because data only changes on commit.
 // ═══════════════════════════════════════════════════════════════════════════
 
+var __SLUG = require('../lib/_slug.js');
 var scores   = require('../roamly_scores.json');
 var insights = require('../roamly_insights.json');
 
@@ -26,14 +27,8 @@ var PERSONA_WEIGHTS = SCORING.PERSONA_WEIGHTS;
 var PERSONAS = SCORING.PERSONAS;
 var calcScore = SCORING.calcScore;
 
-function slugify(s) {
-  return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
-    .replace(/[\s\/]+/g,'-').replace(/[^a-z0-9\-]/g,'').replace(/\-+/g,'-').replace(/^\-|\-$/g,'');
-}
-function urlKey(k) {
-  return String(k||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
-    .replace(/[()]/g,'').replace(/[\s\/]+/g,'_').replace(/[^a-z0-9_]/g,'').replace(/_+/g,'_').replace(/^_|_$/g,'');
-}
+var slugify = __SLUG.slugify;
+var urlKey = __SLUG.urlKey;
 function findHoodBySlug(cityHoods, slug) {
   var keys = Object.keys(cityHoods);
   for (var i=0; i<keys.length; i++) if (slugify(keys[i]) === slug) return keys[i];

@@ -8,6 +8,7 @@
 // Route: /:city/compare/:pair  where pair = "hood-a-vs-hood-b"
 // ──────────────────────────────────────────────────────────────────────────
 
+var __SLUG = require('../lib/_slug.js');
 var scores = require('../roamly_scores.json');
 
 // ─── Scoring model: imported from the single source of truth ───────────────
@@ -25,7 +26,7 @@ var personaScore = SCORING.personaScore;
 
 // ─── Helpers ──────────────────────────────────────────────────────────────
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
-function slugify(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[\s\/]+/g,'-').replace(/[^a-z0-9\-]/g,'').replace(/-+/g,'-').replace(/^-|-$/g,'');}
+var slugify = __SLUG.slugify;
 function cap(s){return String(s||'').charAt(0).toUpperCase()+String(s||'').slice(1);}
 
 var KEY_MAP={'dusseldorf':'d\xfcsseldorf','malmo':'malm\xf6','heraklion_crete':'heraklion_(crete)'};
