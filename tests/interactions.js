@@ -67,7 +67,9 @@ for(const [id,city] of Object.entries(cities)){
      assert.equal(cls,i===0?'fc-book':'sc-book');
      assert.equal(url.origin+url.pathname,'https://www.booking.com/searchresults.html');
      assert.deepEqual([...url.searchParams],[['ss',ctx.currentRanked[i].name+', '+city.name]]);
-     assert.doesNotMatch(attrs,/onclick|target=/);
+     assert.doesNotMatch(attrs,/onclick/);
+     assert.match(attrs,/ target="_blank"/);
+     assert.match(attrs,/ rel="noopener"/);
      hotelLinks++;
    });
    checked++;
