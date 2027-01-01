@@ -46,7 +46,7 @@ function weightExplanation(persona, score) {
 }
 
 // ── Helpers ─────────────────────────────────────────────────────────────────
-var calcScore = SCORING.calcScore;
+var calcScore = SCORING.personaScore;
 function sc(s){return s>=80?'#1a7a4a':s>=65?'#2d6a9f':s>=50?'#b07d2a':'#8b3a3a';}
 function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 
@@ -459,6 +459,7 @@ function generatePage(cityKey, cityData, hoodName) {
   var mapDataJson = JSON.stringify({
     center: cityCenter,
     pins: mapPins,
+    query: hoodName+", "+cityName,
     currentSlug: currentHoodSlug
   });
 
@@ -916,7 +917,7 @@ function generatePage(cityKey, cityData, hoodName) {
   +'.pin-tail.lo{border-top-color:#E74C3C}\n'
   +'.pin-tail.rank1{border-top-color:#bfa040}\n'
   +'.pin-tail.current{border-top-color:#b85540}\n'
-  +'</style>\n</head>\n<body>\n'
+  +'</style>\n<script defer src="/lc-analytics.js"></script></head>\n<body>\n'
 
   // ── Nav ──────────────────────────────────────────────────────────────────
   +'<nav class="nav">\n'
@@ -1197,7 +1198,7 @@ function generatePage(cityKey, cityData, hoodName) {
   +'<footer>\n'
   +'<div style="font-size:16px;font-weight:900;color:#fff">Locale<em style="font-style:italic;color:#bfa040">Choice</em></div>\n'
   +'<div style="margin-top:10px"><a href="/methodology">Methodology</a> \u00b7 <a href="/">All cities</a></div>\n'
-  +'<div style="font-size:10px;color:rgba(255,255,255,.2);font-family:monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:10px">\u00a9 2026 LocaleChoice \u00b7 110 cities \u00b7 384 neighbourhoods \u00b7 Updated '+DATA_UPDATED+'</div>\n'
+  +'<div style="font-size:10px;color:rgba(255,255,255,.2);font-family:monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:10px">\u00a9 2027 LocaleChoice \u00b7 110 cities \u00b7 384 neighbourhoods \u00b7 Updated '+DATA_UPDATED+'</div>\n'
   +'</footer>\n'
 
   // ── Google Map script (added in this session) ─────────────────────────────
@@ -1283,8 +1284,7 @@ function generatePage(cityKey, cityData, hoodName) {
     +'  var s = document.createElement("script");\n'
     +'  s.src = "https://maps.googleapis.com/maps/api/js?key=" + key + "&callback=initMap";\n'
     +'  s.async = true; s.defer = true;\n'
-    +'  document.head.appendChild(s);\n'
-    +'  window.initMap = initMap;\n'
+    +'  window.initMap=initMap; window.gm_authFailure=s.onerror=function(){gmap=null;var box=document.getElementById("gmap"); var a=document.createElement("a");a.href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(MAP_DATA.query);a.textContent="Open in Google Maps";a.target="_blank";a.rel="noopener";box.replaceChildren("Interactive map unavailable. ",a);box.style.padding="20px";}; setTimeout(function(){if(!gmap)s.onerror();},10000); document.head.appendChild(s);\n'
     +'})();\n'
     +'</script>\n'
   : '')

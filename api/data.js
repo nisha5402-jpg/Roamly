@@ -25,7 +25,7 @@ var insights = require('../roamly_insights.json');
 var SCORING = require('../lib/_scoring.js');
 var PERSONA_WEIGHTS = SCORING.PERSONA_WEIGHTS;
 var PERSONAS = SCORING.PERSONAS;
-var calcScore = SCORING.calcScore;
+var calcScore = SCORING.personaScore;
 
 var slugify = __SLUG.slugify;
 var urlKey = __SLUG.urlKey;
@@ -43,7 +43,7 @@ module.exports = function handler(req, res) {
   res.setHeader('Cache-Control', 's-maxage=604800,stale-while-revalidate=86400');
 
   var cityKey = String(req.query.city||'').toLowerCase().trim();
-  if (KEY_MAP[cityKey]) cityKey = KEY_MAP[cityKey];
+  cityKey = KEY_MAP[cityKey] || Object.keys(scores.cities).find(k=>urlKey(k)===cityKey) || cityKey;
   var hoodSlug = String(req.query.hood||'').toLowerCase().trim();
 
   if (!cityKey) {

@@ -32,7 +32,7 @@ module.exports = function handler(req, res) {
       {'@type':'Question', name:'What data sources does LocaleChoice use?',
        acceptedAnswer:{'@type':'Answer', text:'Walkability and transit scores come from OpenStreetMap (Overpass API). Food density and quality from Google Places. Parks and family amenities from OpenStreetMap. Safety, cost and vibe scores are editorial reviews calibrated against published city safety indices, average accommodation costs, and cultural reporting.'}},
       {'@type':'Question', name:'How recent is the data?',
-       acceptedAnswer:{'@type':'Answer', text:'Data was last refreshed May 2026. Editorial reviews are updated quarterly. OSM and Google Places data is refreshed when neighbourhoods are added or significantly change.'}},
+       acceptedAnswer:{'@type':'Answer', text:'Data was last refreshed May 2026. OSM and Google Places data is refreshed when neighbourhoods are added or significantly change.'}},
       {'@type':'Question', name:'Are the rankings biased toward popular tourist areas?',
        acceptedAnswer:{'@type':'Answer', text:'No. Rankings reflect persona-specific suitability, not popularity. A neighbourhood that ranks #1 for families may rank low for solo travellers. Touristy neighbourhoods often score lower on vibe and cost because of crowds and pricing.'}},
       {'@type':'Question', name:'What are the known limitations?',
@@ -78,7 +78,7 @@ module.exports = function handler(req, res) {
   +'footer{background:#162030;padding:28px 20px;text-align:center;margin-top:32px}\n'
   +'footer a{color:rgba(255,255,255,.5);text-decoration:none;font-size:11px;margin:0 8px;letter-spacing:.04em}\n'
   +'footer a:hover{color:#bfa040}\n'
-  +'</style>\n</head>\n<body>\n'
+  +'</style>\n<script defer src="/lc-analytics.js"></script></head>\n<body>\n'
 
   +'<nav class="nav"><a href="/" class="logo">Locale<em>Choice</em></a></nav>\n'
   +'<div class="hero"><h1 class="h1">How we <em>score</em> neighbourhoods</h1></div>\n'
@@ -114,7 +114,7 @@ module.exports = function handler(req, res) {
   +'<tr><td>Transit</td>   <td class="num">5%</td> <td class="num">15%</td><td class="num">10%</td><td class="num">20%</td></tr>\n'
   +'<tr><td>Family</td>    <td class="num">5%</td> <td class="num">25%</td><td class="num">0%</td> <td class="num">0%</td></tr>\n'
   +'</table>\n'
-  +'<p style="font-size:13px;color:#777;margin-top:14px">Weights total 100%. A neighbourhood\u2019s combined score for a persona = sum(factor_score \u00d7 weight) across all 7 factors.</p>\n'
+  +'<p style="font-size:13px;color:#777;margin-top:14px">Weights total 100%. A neighbourhood\u2019s combined score for a persona = sum(factor_score \u00d7 weight) across all 7 factors. We round this total and subtract applicable adjustments, with a minimum score of zero. For families, we subtract 20 points for safety below 60, 15 for family amenities below 55 and 10 for vibe above 85. For safety below 55, solo scores lose 15 points and culture scores lose 10. Budget mode and answers to the optional questions change the weights.</p>\n'
   +'</div>\n'
 
   +'<h2>What\u2019s included and what isn\u2019t</h2>\n'
@@ -129,7 +129,7 @@ module.exports = function handler(req, res) {
 
   +'<h2>How often the data updates</h2>\n'
   +'<div class="card">\n'
-  +'<p>Editorial reviews refresh quarterly. OpenStreetMap data is pulled fresh when neighbourhoods are added or significantly change. Last full refresh: May 2026.</p>\n'
+  +'<p>OpenStreetMap data is pulled fresh when neighbourhoods are added or significantly change. Last full refresh: May 2026.</p>\n'
   +'</div>\n'
 
   +'<h2>Open data access</h2>\n'
@@ -148,7 +148,7 @@ module.exports = function handler(req, res) {
   +'<footer>\n'
   +'<div style="font-size:16px;font-weight:900;color:#fff">Locale<em style="font-style:italic;color:#bfa040">Choice</em></div>\n'
   +'<div style="margin-top:10px"><a href="/">All cities</a> \u00b7 <a href="/methodology">Methodology</a></div>\n'
-  +'<div style="font-size:10px;color:rgba(255,255,255,.2);font-family:monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:10px">\u00a9 2026 LocaleChoice \u00b7 Open methodology \u00b7 Updated May 2026</div>\n'
+  +'<div style="font-size:10px;color:rgba(255,255,255,.2);font-family:monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:10px">\u00a9 2027 LocaleChoice \u00b7 Open methodology \u00b7 Updated May 2026</div>\n'
   +'</footer>\n'
 
   +'</body>\n</html>';

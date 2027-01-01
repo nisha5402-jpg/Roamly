@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+require('./scripts/sync-home');
 // ═══════════════════════════════════════════════════════════════════════════
 // build.js — runs on Vercel before deploy
 //
@@ -140,6 +141,10 @@ async function main() {
     process.exit(0);  // Don't fail the build
   }
 
+  if (process.env.LC_OFFLINE === '1') {
+    console.log('Offline build with existing hero images');
+    return;
+  }
   var cities = Object.keys(scores.cities);
   console.log('Fetching images for '+cities.length+' cities...');
 
@@ -202,7 +207,7 @@ async function main() {
     var startMarker = 'var CITY_HERO_IMAGES = {';
     var endMarker = '};';
     var start = indexHtml.indexOf(startMarker);
-    if (start >= 0) {
+    if (start >= 0 && Object.keys(heroMap).length === FEATURED.length) {
       var end = indexHtml.indexOf(endMarker, start);
       if (end >= 0) {
         var before = indexHtml.substring(0, start);

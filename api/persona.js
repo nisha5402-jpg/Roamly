@@ -406,7 +406,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   +'.method-link{display:block;text-align:center;font-size:11px;color:#999;margin-bottom:18px;text-decoration:none}\n'
   +'footer{background:#162030;padding:24px 20px;text-align:center;margin-top:4px}\n'
   +'@media(max-width:600px){.rank-pills{display:none}.container{padding:18px}}\n'
-  +'</style>\n</head>\n<body>\n'
+  +'</style>\n<script defer src="/lc-analytics.js"></script></head>\n<body>\n'
   +'<nav class="nav"><a href="/" class="logo">Locale<em>Choice</em></a><div style="display:flex;gap:6px;align-items:center"><a href="/methodology" class="nav-link">Methodology</a><a href="/'+urlCityKey+'" class="rr-btn">All '+esc(cityName)+' &#x2192;</a></div></nav>\n'
   +(function(){
     var img = CITY_IMAGES[cityKey] || CITY_IMAGES[urlCityKey];
@@ -486,7 +486,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   +'</div>\n'
   +'<footer>\n'
   +'<div style="font-size:16px;font-weight:900;color:#fff">Locale<em style="font-style:italic;color:#bfa040">Choice</em></div>\n'
-  +'<div style="font-size:10px;color:rgba(255,255,255,.2);font-family:monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:10px">&copy; 2026 LocaleChoice &middot; <a href="/methodology" style="color:rgba(255,255,255,.4);text-decoration:none">Methodology</a> &middot; Data updated '+DATA_UPDATED+'</div>\n'
+  +'<div style="font-size:10px;color:rgba(255,255,255,.2);font-family:monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:10px">&copy; 2027 LocaleChoice &middot; <a href="/methodology" style="color:rgba(255,255,255,.4);text-decoration:none">Methodology</a> &middot; Data updated '+DATA_UPDATED+'</div>\n'
   +'</footer>\n'
   +'</body>\n</html>';
 }

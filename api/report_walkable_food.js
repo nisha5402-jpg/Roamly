@@ -105,7 +105,7 @@ function generatePage(){
     +'<link rel="preconnect" href="https://fonts.googleapis.com">'
     +'<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">'
     +'<script type="application/ld+json">'+JSON.stringify(ld)+'</script>'
-    +'<style>'+css+'</style></head><body><div class="bar"></div><div class="wrap">'
+    +'<style>'+css+'</style><script defer src="/lc-analytics.js"></script></head><body><div class="bar"></div><div class="wrap">'
     +'<div style="display:flex;align-items:center;justify-content:space-between;padding:18px 0">'
       +'<a href="/" style="font-family:\'Barlow Condensed\',sans-serif;font-weight:700;font-size:22px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;color:#162030">Locale<span style="color:#9C821F">Choice</span></a>'
       +'<a href="/methodology" style="font-size:13px;color:rgba(22,32,48,.6);text-decoration:none">Methodology</a>'
