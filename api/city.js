@@ -681,6 +681,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   })()
 
   +'<div class="container">\n'
+  +'<a style="display:inline-block;margin:16px 0;padding:12px 18px;background:#162030;color:#fff;border-radius:24px;font-size:15px" href="/?city='+urlKey(cityKey)+'&amp;persona='+persona+(budgetMode?'&amp;budget=1':'')+'#comparison">Compare neighbourhoods &rarr;</a>'
   +'<p class="intro-card">'+esc(intro)+'</p>\n'
 
   +'<div class="budget-toggle-wrap">'

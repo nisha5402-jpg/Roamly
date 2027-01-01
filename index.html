@@ -280,7 +280,7 @@ body::before{
 .sc-score{font-family:var(--f-display);font-size:1rem;font-weight:800;color:var(--blue);}
 .sc-score-denom{font-size:0.7rem;color:var(--ink20)}
 .sc-ctas{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-.sc-book{flex:1;padding:7px 10px;border-radius:var(--r-xl);background:var(--ink);color:var(--cream);font-family:var(--f-display);font-size:0.78rem;font-weight:700;letter-spacing:0.03em;text-transform:uppercase;cursor:pointer;border:none;transition:all 0.15s;text-align:center;}
+.sc-book{display:flex;align-items:center;justify-content:center;flex:1;padding:7px 10px;border-radius:var(--r-xl);background:var(--ink);color:var(--cream);font-family:var(--f-display);font-size:0.78rem;font-weight:700;letter-spacing:0.03em;text-transform:uppercase;cursor:pointer;border:none;transition:all 0.15s;text-align:center;}
 .sc-book:hover{background:var(--blue)}
 .sc-insight{background:var(--pine-l);border-radius:var(--r);padding:6px 9px;font-size:0.72rem;color:var(--pine);line-height:1.4;margin-bottom:8px;display:flex;gap:5px;align-items:flex-start;}
 .sc-db{background:rgba(138,94,26,0.1);border-radius:var(--r);padding:6px 9px;font-size:0.72rem;color:var(--amber);line-height:1.4;margin-bottom:8px;display:flex;gap:5px;align-items:flex-start;}
@@ -773,129 +773,65 @@ body::before{
   </script>
   <!-- ══ END SEO ════════════════════════════════════════════════════════════ -->
 
-<script defer src="/lc-analytics.js"></script></head>
+<script defer src="/lc-analytics.js"></script><link rel="stylesheet" href="/planner.css"></head>
 <body>
 
 <nav class="nav">
-  <div class="logo">Locale<em>Choice</em></div>
+  <a class="logo" href="/">Locale<em>Choice</em></a><a href="/methodology" class="how">How scores work ↗</a>
 </nav>
 
 <!-- ════ MAGAZINE LANDING ════ -->
 <section class="mag-section">
   <div class="mag-container">
 
-    <!-- Hero text -->
     <div class="mag-hero">
-      <h1 class="mag-headline">Find your neighbourhood,<em>not just your city.</em></h1>
-      <p class="mag-sub">110 European cities ranked by 7 factors. Free · Scores updated May 2026. Find where to stay before you book.</p>
+      <p class="kicker">Europe &nbsp; / &nbsp; 110 cities &nbsp; / &nbsp; 384 neighbourhoods</p>
+      <h1 class="mag-headline">Where should you <em>stay?</em></h1>
+      <p class="mag-sub">Find a neighbourhood that fits your trip. Compare up to three areas side by side.</p>
     </div>
-
-    <!-- Search input for other cities -->
-    <div class="mag-search-wrap">
-      <div class="mag-search-label">Or search 110 cities</div>
-      <input
-        class="mag-search-input"
-        id="mag-search-input"
-        type="text"
-        placeholder="Type a city — e.g. Berlin, Athens, Krakow..."
-        autocomplete="off"
-        spellcheck="false"
-        oninput="magFilterCities(this.value)"
-        onfocus="magOpenDropdown()"/>
-      <span class="mag-search-icon">⌕</span>
-      <div class="mag-search-dropdown" id="mag-search-dropdown"></div>
-    </div>
-
-    <!-- Persona pills -->
-    <div class="mag-personas">
-      <div class="mag-personas-label">I am travelling as a…</div>
-      <div class="mag-pill-row" id="mag-pill-row">
-        <button class="mag-pill" data-persona="solo" onclick="magSelectPersona('solo')">Solo Explorer</button>
-        <button class="mag-pill" data-persona="family" onclick="magSelectPersona('family')">Families</button>
-        <button class="mag-pill" data-persona="foodie" onclick="magSelectPersona('foodie')">Food Lover</button>
-        <button class="mag-pill" data-persona="culture" onclick="magSelectPersona('culture')">Culture Seeker</button>
+    <div class="trip-layout">
+    <form id="trip" autocomplete="off">
+      <div class="mag-search-wrap">
+        <label for="mag-search-input">Where are you going?</label>
+        <input class="mag-search-input" type="search" id="mag-search-input" placeholder="Search a European city" required
+          aria-controls="mag-search-dropdown" aria-expanded="false" spellcheck="false">
+        <div class="mag-search-dropdown" id="mag-search-dropdown"></div>
       </div>
-    </div>
-
+      <fieldset><legend>Who’s travelling?</legend><div class="choices" id="groups"></div></fieldset>
+      <fieldset><legend>What matters most? <small>Choose any</small></legend><div class="choices" id="preferences"></div></fieldset>
+      <button class="primary" type="submit">Find my neighbourhood &nbsp; →</button>
+    </form>
+    <aside class="destinations"><div class="photo-head">Featured destinations <small>Pick a city</small></div>
     <!-- Featured city grid (top 4) -->
     <div class="mag-grid mag-grid-4" id="mag-grid">
       <!-- populated by JS using FEATURED_CITIES + CITY_HERO_IMAGES -->
     </div>
 
+    </aside></div>
   </div>
 </section>
-
-<!-- ════ DIVIDER → original interactive UI continues below (hidden on homepage) ════ -->
-
-<div class="shell">
-  <div id="panel">
-
-    <!-- ── CONTROL BAR (hidden on homepage — magazine landing replaces it) ── -->
-    <div id="topbar" style="display:none">
-      <div class="topbar-inner">
-        <!-- City search (hidden — moved to magazine landing above) -->
-        <div class="city-search-wrap" id="city-search-wrap" style="flex:1;min-width:180px;max-width:280px;display:none">
-          <input class="city-search-input" id="city-input" type="text" placeholder="Search city…"
-            oninput="filterCities(this.value)" onfocus="openDropdown()" autocomplete="off" spellcheck="false"/>
-          <span class="city-search-icon" id="search-icon">⌕</span>
-          <button class="city-search-clear" id="search-clear" onclick="clearSearch()">✕</button>
-          <div class="city-dropdown" id="city-dropdown"></div>
-        </div>
-        <!-- City selected pill (still visible once a city is chosen) -->
-        <div class="city-selected" id="city-selected" style="display:none">
-          <span class="cs-flag" id="cs-flag"></span>
-          <div class="cs-info"><div class="cs-name" id="cs-name"></div></div>
-          <span class="cs-change" onclick="resetCity()">change</span>
-        </div>
-        <!-- Persona tabs (hidden — moved to magazine landing above) -->
-        <div class="persona-tabs" id="persona-row" style="display:none"></div>
-        <!-- Actions -->
-        <div class="topbar-actions">
-          <label class="toggle-wrap" onclick="toggleBudget()" title="Show affordable options">
-            <div class="toggle-track" id="toggle-track"><div class="toggle-thumb"></div></div>
-            <span class="toggle-lbl" id="toggle-lbl" style="font-size:0.72rem">Budget</span><span class="budget-tag" id="budget-tag" style="margin-left:4px"></span>
-          </label>
-          <button class="map-btn" id="map-btn" onclick="openMap()" style="display:none">
-            🗺 View on map
-          </button>
-        </div>
-      </div>
-    </div>
-
-    <!-- ── RESULTS ── -->
-    <div id="results-panel">
-      <div class="p-strip" id="p-strip" style="display:none"></div>
-      <div id="budget-bar" style="display:none"></div>
-      <div id="persona-focus" class="persona-focus"></div>
-      <div id="results-header" style="display:none;align-items:baseline;justify-content:space-between;margin-bottom:12px;flex-wrap:wrap;gap:4px;padding-top:4px">
-        <div class="now-showing" id="now-showing"></div>
-        <div class="issue-meta" id="issue-meta"></div>
-      </div>
-      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px">
-        <a id="full-guide-link" href="#" style="display:none;align-items:center;gap:6px;
-           padding:6px 14px;border-radius:99px;background:#bfa040;color:#162030;
-           text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase">
-          📖 Full neighbourhood guide →
-        </a>
-        <div class="share-bar" id="share-bar" style="margin:0">
-        <button class="share-btn" id="share-btn" onclick="shareResult()">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-          <em><strong>Share this result</strong></em>
-        </button>
-      </div>
-      <div id="results">
-        <div class="empty" style="display:none">
-          <div class="empty-title">Select a city</div>
-          <div class="empty-sub">Search for a city above, then pick how you travel.</div>
-        </div>
-      </div>
-      <div class="source-note" id="source-note" style="display:none">
-        Powered by Data &amp; AI
-      </div>
-    </div>
-
-  </div><!-- /panel -->
-</div><!-- /shell -->
+<main id="results-panel" hidden tabindex="-1">
+  <div class="result-head">
+    <div><p class="kicker" id="issue-meta"></p><h2 id="now-showing"></h2></div>
+    <button class="tool" onclick="editTrip()">Edit trip ↑</button>
+  </div>
+  <div id="why"></div>
+  <div class="toolbar">
+    <button class="tool" id="compare-link" onclick="showComparison()">Compare areas</button>
+    <button class="tool" onclick="openMap()">Map</button>
+    <button class="tool" onclick="openQ()">Refine</button>
+    <button class="tool" id="share-btn" onclick="shareResult()">Share</button>
+    <a class="tool" id="full-guide-link" href="/">City guide ↗</a>
+  </div>
+  <div id="results"></div>
+  <section id="comparison" tabindex="-1">
+    <h2>Compare areas</h2>
+    <p>Pick two or three neighbourhoods. Higher scores are better, including for affordability.</p>
+    <div id="compare-options"></div>
+    <div id="matrix" aria-live="polite"></div>
+    <p class="fine">Scores updated May 2026. Affordability compares areas within this city. It does not show live hotel prices.</p>
+  </section>
+</main>
 
 <!-- ── MAP OVERLAY ── -->
 <div id="map-overlay" onclick="handleMapOverlayClick(event)">
@@ -1144,11 +1080,19 @@ function gaEvent(name, params) {
     gtag('event', name, params || {});
   }
 }
-var AID = "REPLACE_WITH_YOUR_AID";
+// Navigation works without a popup or an analytics provider.
+function hotelLink(hood,city,rank) {
+  var query=encodeURIComponent(hood.name+", "+city.name).replace(/'/g,"%27");
+  var title="See stays in "+hood.name;
+  return '<a class="'+(rank===1?'fc-book':'sc-book')+'" href="https://www.booking.com/searchresults.html?ss='+query+
+    '" target="_blank" rel="noopener" data-rank="'+rank+'" aria-label="'+esc(title+', '+city.name+' on Booking.com (opens in a new tab)')+'">'+
+    (rank===1?esc(title):'See stays')+' →</a>';
+}
 
 // ── SCORING ────────────────────────────────────────────────────────────────────
 function getWeights() {
   var wBase = (S.budget ? PERSONA_WEIGHTS_BUDGET : PERSONA_WEIGHTS)[S.persona];
+  if(S.group) wBase=tripWeights(wBase);
   if (!Object.keys(S.ans).length) return wBase;
   var w = {}; FACTORS.forEach(function(f){w[f]=wBase[f]||0;});
   Object.keys(S.ans).forEach(function(qid) {
@@ -1167,7 +1111,7 @@ function getWeights() {
 function scoreN(n, w, pid) {
   var penalty = gatekeepPenalty(n.f,pid);
   var score = personaScore(n.f,pid,S.budget);
-  if (Object.keys(S.ans).length) {
+  if (Object.keys(S.ans).length || (S.group && isCustomTrip())) {
     var adjusted = FACTORS.reduce(function(sum,k){return sum+n.f[k]*w[k];},0);
     score = Math.max(0,Math.round(adjusted)-penalty);
   }
@@ -1201,117 +1145,6 @@ function dealBreak(n,pid){
 }
 
 // ── CITY SEARCH ────────────────────────────────────────────────────────────────
-function renderDropdown(query) {
-  var dd = document.getElementById("city-dropdown");
-  var q = (query||"").toLowerCase().trim();
-  var filtered = CITIES.filter(function(c){
-    return !q || c.name.toLowerCase().indexOf(q)>=0 || c.country.toLowerCase().indexOf(q)>=0;
-  });
-  if (!filtered.length) {
-    dd.innerHTML = '<div class="cd-empty">No cities found — more coming soon</div>';
-  } else {
-    dd.innerHTML = filtered.map(function(c){
-      var tierBadge = '';
-      return '<div class="cd-item" '+(c.on?'onclick="pickCity(\''+c.id+'\');"':'')+'>'+
-        '<span class="cd-flag">'+c.flag+'</span>'+
-        '<div class="cd-info">'+
-          '<div class="cd-name">'+c.name+' <span style="font-size:0.7rem;color:var(--ink50);font-weight:400">'+c.country+'</span>'+tierBadge+'</div>'+
-          '<div class="cd-meta">'+c.hook+'</div>'+
-        '</div>'+
-        '<span class="cd-badge">'+c.n+' areas</span>'+
-      '</div>';
-    }).join("");
-  }
-  dd.classList.add("open");
-}
-
-function filterCities(val) {
-  var clear = document.getElementById("search-clear");
-  var icon  = document.getElementById("search-icon");
-  clear.style.display = val ? "flex" : "none";
-  icon.style.display  = val ? "none" : "block";
-  renderDropdown(val);
-}
-
-function openDropdown() {
-  renderDropdown(document.getElementById("city-input").value);
-}
-
-function clearSearch() {
-  document.getElementById("city-input").value = "";
-  document.getElementById("search-clear").style.display = "none";
-  document.getElementById("search-icon").style.display  = "block";
-  renderDropdown("");
-  document.getElementById("city-input").focus();
-}
-
-function resetCity() {
-  S.city = null;
-  document.getElementById("city-selected").classList.remove("show");
-  document.getElementById("city-selected").style.display="none";
-  var mb=document.getElementById("map-btn"); if(mb) mb.style.display="none";
-  closeMap();
-  document.getElementById("city-search-wrap").style.display = "block";
-  document.getElementById("city-input").value = "";
-  document.getElementById("search-clear").style.display = "none";
-  document.getElementById("search-icon").style.display  = "block";
-  document.getElementById("city-dropdown").classList.remove("open");
-
-  document.getElementById("results").innerHTML =
-    '<div class="empty"><div class="empty-title">Select a city</div><div class="empty-sub">Choose from the left panel to see ranked neighbourhoods.</div></div>';
-  var rh2 = document.getElementById("results-header");
-  if(rh2) rh2.style.display="none";
-  var sb2 = document.getElementById("share-bar");
-  if(sb2) sb2.classList.remove("show");
-  var fg2 = document.getElementById("full-guide-link");
-  if(fg2) fg2.style.display='none';
-  clearMapMarkers();
-  currentRanked = [];
-  if (document.getElementById('map-key')) document.getElementById('map-key').style.display='none';
-  document.getElementById("p-strip").style.display = "none";
-  document.getElementById("budget-bar").style.display = "none";
-  document.getElementById("persona-focus").style.display = "none";
-
-  document.getElementById("source-note").style.display = "none";
-}
-
-// Close dropdown on outside click
-document.addEventListener("click", function(e){
-  if (!e.target.closest(".city-search-wrap")) {
-    document.getElementById("city-dropdown").classList.remove("open");
-  }
-});
-
-function renderCities() { /* no-op — replaced by search */ }
-
-function renderPersonas(){
-  var el=document.getElementById("persona-row");
-  if(!el) return;
-  el.innerHTML=PERSONAS.map(function(p){
-    return '<button class="p-tab'+(p.id===S.persona?" sel":"")+'" onclick="pickPersona(\''+p.id+'\')">' +
-      '<span class="tab-icon">'+p.icon+'</span>'+p.name+
-    '</button>';
-  }).join("");
-}
-
-var PERSONA_FOCUS = {
-  solo:    {std:"Ranking focuses on <strong>walkability, food quality</strong> and <strong>neighbourhood vibe</strong>.",
-            bud:"Ranking focuses on <strong>walkability and food quality</strong>, with more weight on <strong>affordable areas</strong>."},
-  family:  {std:"Ranking focuses on <strong>safety, family-friendly amenities</strong> and <strong>good transport</strong>.",
-            bud:"Ranking focuses on <strong>safety</strong> and <strong>family amenities</strong>, with more weight on <strong>value for money</strong>."},
-  foodie:  {std:"Ranking focuses heavily on <strong>food quality and restaurant density</strong>, plus neighbourhood energy.",
-            bud:"Ranking focuses on <strong>food quality</strong> in <strong>more affordable areas</strong> — great eating without the tourist premium."},
-  culture: {std:"Ranking focuses on <strong>walkability to sights, transit connections</strong> and <strong>neighbourhood character</strong>.",
-            bud:"Ranking focuses on <strong>walkable cultural areas</strong> that won't break the budget."},
-};
-
-function renderPersonaFocus() {
-  var el = document.getElementById("persona-focus");
-  var focus = PERSONA_FOCUS[S.persona];
-  if (!focus) { el.style.display="none"; return; }
-  el.innerHTML = (S.budget ? focus.bud : focus.std);
-  el.style.display = "block";
-}
 
 function renderResults(){
   if (!S.city) return;
@@ -1325,46 +1158,13 @@ function renderResults(){
   hoods.sort(function(a,b){return b.score-a.score;});
   currentRanked = hoods;
 
-  document.getElementById("now-showing").textContent= city.name+" · "+persona.name+(S.budget?" · Budget":"");
-  var rh = document.getElementById("results-header");
-  if(rh) rh.style.display="flex";
-  var sb = document.getElementById("share-bar");
-  if(sb) sb.classList.add("show");
-  // Show full guide link
-  var fg = document.getElementById("full-guide-link");
-  if(fg && S.city) {
-    fg.href = '/' + cityPaths[S.city];
-    fg.style.display = 'inline-flex';
-  }
-  var tierLabel = '<span style="font-family:var(--f-mono);font-size:0.6rem;letter-spacing:0.06em;color:var(--ink50)">Powered by Data &amp; AI</span>';
-  document.getElementById("issue-meta").innerHTML=city.n+" areas &nbsp;·&nbsp; "+tierLabel;
-
-  var strip=document.getElementById("p-strip");
-  strip.style.display="none"; // persona cards in panel make pills redundant
-  strip.innerHTML=PERSONAS.map(function(p){
-    return '<button class="ps-pill'+(p.id===S.persona?" active":"")+'" onclick="pickPersona(\''+p.id+'\')">' +
-      p.icon+" "+p.name+'</button>';
-  }).join("");
-
-  document.getElementById("budget-bar").style.display="flex";
-  document.getElementById("source-note").style.display="block";
-
-  renderPersonaFocus();
-
+  updateTrip(city,w,hoods);
   var top=hoods[0];
-  var rest=hoods.slice(1,5);
-  // Show top 3 factors for this persona (fits 3-col stat grid in narrow panel)
-  var PERSONA_TOP_F = {
-    solo:["walk","food","vibe"],
-    family:["safety","family","transit"],
-    foodie:["food","vibe","walk"],
-    culture:["walk","transit","vibe"],
-  };
-  var dispF = PERSONA_TOP_F[S.persona] || ["food","walk","safety"];
+  var rest=hoods.slice(1);
+  var dispF=Object.keys(w).sort(function(a,b){return w[b]-w[a];}).slice(0,3);
 
   var insTop=(INS[S.city+":"+top.slug]||{});
-  var insTopText=insTop[S.persona]||Object.values(insTop)[0]||null;
-  var bookUrl="https://www.booking.com/searchresults.html?ss="+encodeURIComponent(top.name+", "+city.name)+"&aid="+AID;
+  var insTopText=insTop[S.persona]||null;
 
   var penSection="";
   if(top.penalty>0){
@@ -1374,15 +1174,15 @@ function renderResults(){
   var tierNote='Powered by Data &amp; AI';
   var featureHtml=
     '<div class="feature-card anim" data-hood="'+top.id+'" data-detail="1">'+
-      '<div class="fc-eyebrow">Best match for '+persona.name+'s'+(S.budget?' · Budget':'')+' in '+city.name+' &nbsp;·&nbsp; '+tierNote+'</div>'+
+      '<div class="fc-eyebrow">Best match for your trip in '+city.name+' &nbsp;·&nbsp; '+tierNote+'</div>'+
       '<div class="fc-body">'+
         '<div class="fc-left">'+
           '<div class="fc-name-row">'+
             '<div class="fc-name">'+top.name+'</div>'+
-            '<span class="fc-explore-badge" onclick="trackBadge(S.city,S.persona,1)">Tap for highlights &amp; tips →</span>'+
+            '<button type="button" class="fc-explore-badge" onclick="trackBadge(S.city,S.persona,1)">Tap for highlights &amp; tips →</button>'+
           '</div>'+
           '<div class="fc-tags">'+top.tags.split(" · ").map(function(t){return '<span class="fc-tag">'+t+'</span><span class="fc-tag" style="opacity:0.3">·</span>';}).join("")+'</div>'+
-          '<div class="fc-desc">'+top.desc+'</div>'+
+          '<div class="fc-desc">'+top.desc+'</div>'+tradeoff(top,w)+
         '</div>'+
         '<div class="fc-score-wrap">'+
           '<div class="fc-score-ring">'+
@@ -1400,12 +1200,12 @@ function renderResults(){
         }).join("")+
         '<div class="fc-stat">'+
           '<div class="fc-stat-val" style="color:var(--brass)">#1</div>'+
-          '<div class="fc-stat-label">of '+city.n+'</div>'+
+          '<div class="fc-stat-label">of '+hoods.length+'</div>'+
         '</div>'+
       '</div>'+
       (insTopText?'<div class="fc-insight">✦ '+insTopText+'</div>':'')+
       penSection+
-      '<button class="fc-book" onclick="gaEvent(\'hotel_search_clicked\',{city:\''+S.city+'\',neighbourhood:\''+top.name+'\',persona:\''+S.persona+'\',rank:1});window.open(\''+bookUrl+'\',\'_blank\')">See stays in '+top.name+' →</button>'+
+      hotelLink(top,city,1)+
     '</div>';
 
   var shortlistLabel='<div class="shortlist-label">Also worth considering <span>in '+city.name+'</span></div>';
@@ -1414,8 +1214,7 @@ function renderResults(){
   rest.forEach(function(n,i){
     var db=dealBreak(n,S.persona);
     var insMap=INS[S.city+":"+n.slug]||{};
-    var insText=insMap[S.persona]||Object.values(insMap)[0]||null;
-    var burl="https://www.booking.com/searchresults.html?ss="+encodeURIComponent(n.name+", "+city.name)+"&aid="+AID;
+    var insText=insMap[S.persona]||null;
     var penFlag=n.penalty>0
       ?'<div class="sc-db"><span>⚠</span><span>Score adjusted for traveller preferences — check reviews before booking</span></div>'
       :'';
@@ -1438,9 +1237,9 @@ function renderResults(){
         '<div class="sc-eyebrow">'+n.tags.split(" · ").map(function(t){return '<span>'+t+'</span>';}).join('<span class="sc-dot"></span>')+'</div>'+
         '<div class="sc-name-row">'+
           '<div class="sc-name">'+n.name+'</div>'+
-          '<span class="sc-explore-badge" onclick="trackBadge(S.city,S.persona,'+(i+2)+')">Highlights &amp; tips →</span>'+
+          '<button type="button" class="sc-explore-badge" onclick="trackBadge(S.city,S.persona,'+(i+2)+')">Highlights &amp; tips →</button>'+
         '</div>'+
-        '<div class="sc-desc">'+n.desc+'</div>'+
+        '<div class="sc-desc">'+n.desc+'</div>'+tradeoff(n,w)+
         '<div class="sc-bars">'+barsHtml+'</div>'+
         (insText?'<div class="sc-insight"><span>✦</span><span>'+insText+'</span></div>':'')+
         (db?'<div class="sc-db"><span>⚠</span><span>'+db.h+' — '+db.b+'</span></div>':'')+
@@ -1449,7 +1248,7 @@ function renderResults(){
           '<span class="sc-score">'+n.score+'<span class="sc-score-denom">/100</span></span>'+
         '</div>'+
         '<div class="sc-ctas">'+
-          '<button class="sc-book" onclick="window.open(\''+burl+'\',\'_blank\')">See stays →</button>'+
+          hotelLink(n,city,i+2)+
         '</div>'+
       '</div>';
   });
@@ -1459,7 +1258,7 @@ function renderResults(){
     document.querySelectorAll(".sb-fill").forEach(function(el){if(el.dataset.w)el.style.width=el.dataset.w+"%";});
   },80);});
   // Show one-time toast hint on first results load
-  showInsightsToast();
+  drawComparison();
   // Map markers plotted when overlay opens, not here (map is hidden)
 }
 
@@ -1513,31 +1312,10 @@ function handleMapOverlayClick(e){
   if(e.target===document.getElementById("map-overlay")) closeMap();
 }
 
-function pickCity(id){
-  S.city=id;
-  var city = CITIES.find(function(c){return c.id===id;});
-  var tierHTML = '';
-  document.getElementById("cs-flag").textContent = city.flag;
-  document.getElementById("cs-name").innerHTML = city.name + tierHTML;
-  // show selected pill, hide search
-  var sel=document.getElementById("city-selected");
-  sel.style.display="flex"; sel.classList.add("show");
-  document.getElementById("city-search-wrap").style.display="none";
-  document.getElementById("city-dropdown").classList.remove("open");
-  // show map button
-  var mb=document.getElementById("map-btn"); if(mb) mb.style.display="flex";
-  renderPersonas();renderResults();
-  gaEvent('city_selected', {city_name: city.name, city_id: id});
-}
-function pickPersona(id){S.persona=id;gaEvent('persona_selected',{persona:id,city:S.city||'none'});renderPersonas();renderResults();}
-function toggleBudget(){
-  S.budget=!S.budget;
-  gaEvent('budget_toggle',{enabled:S.budget,city:S.city||'none'});
-  var t=document.getElementById("toggle-track"),l=document.getElementById("toggle-lbl"),b=document.getElementById("budget-tag");
-  t.classList.toggle("on",S.budget);l.textContent=S.budget?"On":"Off";if(b)b.classList.toggle("show",S.budget);
-  renderResults();
-}
+function toggleBudget(){S.budget=!S.budget;renderResults();}
+var pendingAnswers={};
 function openQ(){
+  pendingAnswers=Object.assign({},S.ans);
   document.getElementById("q-overlay").classList.remove("hidden");
   document.getElementById("q-form").innerHTML=QS.map(function(q){
     return '<div class="q-item">'+
@@ -1548,13 +1326,11 @@ function openQ(){
   }).join("");
 }
 function closeQ(){document.getElementById("q-overlay").classList.add("hidden");}
-function selQ(qid,val,el){S.ans[qid]=val;el.closest(".q-opts").querySelectorAll(".q-opt").forEach(function(b){b.classList.remove("sel");});el.classList.add("sel");}
-function applyQ(){gaEvent("preferences_applied",{answers:Object.keys(S.ans).length});closeQ();renderResults();}
+function selQ(qid,val,el){pendingAnswers[qid]=val;el.closest(".q-opts").querySelectorAll(".q-opt").forEach(function(b){b.classList.remove("sel");});el.classList.add("sel");}
+function applyQ(){S.ans=pendingAnswers;gaEvent("preferences_applied",{answers:Object.keys(S.ans).length});closeQ();renderResults();}
 
 // ── QUESTIONNAIRE ──────────────────────────────────────────────────────────────
 
-renderCities();
-renderPersonas();
 
 var INSIGHTS_SAMPLE = {"copenhagen/Indre By/solo": {"best_for": "Indre By is the ideal base for a solo traveller who wants to walk everywhere and never run out of things to discover. Strøget gives you shops by day, but the real Copenhagen is in the side streets — Latin Quarter alleys, canal bars, and Nyhavn in the evening when the tourists thin out.", "highlights": [{"icon": "🍽", "name": "Schønnemann", "note": "Copenhagen's oldest lunch restaurant — smørrebrød since 1877."}, {"icon": "🏛", "name": "Rundetaarn (Round Tower)", "note": "17th-century observatory with the best views of the old city."}, {"icon": "☕", "name": "Hvid Vindue", "note": "Tiny wine bar tucked into Nyhavn — locals only by midnight."}, {"icon": "🛍", "name": "Torvehallerne", "note": "Covered food market near Nørreport — best coffee and lunch in the city."}, {"icon": "💡", "name": "Botanical Garden", "note": "Free entry, greenhouse from 1874 — a hidden calm in the centre."}]}, "copenhagen/Indre By/family": {"best_for": "Indre By works brilliantly for families because everything is walkable and flat. Tivoli is right at the edge and takes a full day, while the National Museum has a dedicated children's section that genuinely engages young kids.", "highlights": [{"icon": "🎡", "name": "Tivoli Gardens", "note": "World's second-oldest amusement park — magical, safe, full day."}, {"icon": "🏛", "name": "National Museum of Denmark", "note": "Children's wing with Viking artefacts kids can actually touch."}, {"icon": "☕", "name": "Café Norden", "note": "Big, family-friendly corner café on Strøget — high chairs available."}, {"icon": "🛍", "name": "Strøget", "note": "Fully pedestrianised shopping street — pushchair and pram friendly."}, {"icon": "💡", "name": "Nyhavn boat tours", "note": "45-minute canal tour departs hourly — perfect for young children."}]}, "copenhagen/Indre By/foodie": {"best_for": "Indre By concentrates Copenhagen's finest dining into one walkable area. From Noma alumni restaurants to the legendary smørrebrød lunch tradition, this is where Danish food culture is at its most intense and accessible.", "highlights": [{"icon": "🍽", "name": "Marchal at Hotel d'Angleterre", "note": "New Nordic tasting menu in the city's grandest dining room."}, {"icon": "🏛", "name": "Torvehallerne food market", "note": "Two glass halls, 60 stalls — the definitive Copenhagen food experience."}, {"icon": "☕", "name": "The Coffee Collective (Torvehallerne)", "note": "Denmark's best specialty roaster — try the filter brew."}, {"icon": "🛍", "name": "Schønnemann", "note": "Open-faced smørrebrød since 1877 — book the herring platter."}, {"icon": "💡", "name": "Larsbjørnsstræde", "note": "Short street with four excellent independent restaurants side by side."}]}, "copenhagen/Indre By/culture": {"best_for": "Indre By is unmatched for cultural density in Copenhagen. The National Museum, Thorvaldsens Museum, the Round Tower observatory, and Christiansborg Palace are all within a 15-minute walk, making it the only neighbourhood where you can do a full cultural day without using transport.", "highlights": [{"icon": "🏛", "name": "Thorvaldsens Museum", "note": "Neoclassical masterpiece housing Denmark's greatest sculptor's work."}, {"icon": "🏛", "name": "Christiansborg Palace", "note": "Danish parliament — free tower climb gives 360° city views."}, {"icon": "☕", "name": "Café Victor", "note": "Classic Copenhagen café — order the open sandwiches and stay long."}, {"icon": "🛍", "name": "Royal Copenhagen flagship store", "note": "The original porcelain shop — the blue fluted pattern since 1775."}, {"icon": "💡", "name": "Gammel Strand", "note": "17th-century fish market street — best preserved historic streetscape."}]}, "copenhagen/Frederiksberg/solo": {"best_for": "Frederiksberg is where Copenhagen's creative professionals actually live — calm, bourgeois-bohemian, with excellent coffee and no tourist pressure. For a solo traveller wanting to feel local rather than visiting, this is the neighbourhood that delivers it.", "highlights": [{"icon": "🍽", "name": "Bror", "note": "Neighbourhood restaurant run by two Noma alumni — genuinely brilliant."}, {"icon": "🏛", "name": "Frederiksberg Palace", "note": "Royal summer palace open to visitors — gardens are always free."}, {"icon": "☕", "name": "The Bread Station (Bageriet)", "note": "Best sourdough bakery in Frederiksberg — queue worth it."}, {"icon": "🛍", "name": "Frederiksberg Allé boutiques", "note": "Independent fashion and home shops along the tree-lined boulevard."}, {"icon": "💡", "name": "Cisternerne underground museum", "note": "Former water cistern turned atmospheric exhibition space."}]}, "copenhagen/Frederiksberg/family": {"best_for": "Frederiksberg is Copenhagen's top family neighbourhood by a clear margin. Frederiksberg Gardens is a 32-hectare royal park with playgrounds and ducks, and the Copenhagen Zoo borders it directly — you can spend a full day without leaving the area.", "highlights": [{"icon": "🎡", "name": "Copenhagen Zoo", "note": "One of Europe's oldest zoos — elephant house by Norman Foster."}, {"icon": "🏛", "name": "Frederiksberg Gardens", "note": "32 hectares of royal park — canal boats, playgrounds, ducks."}, {"icon": "☕", "name": "Granola", "note": "Retro café on Værnedamsvej — pancakes, family-friendly always."}, {"icon": "🛍", "name": "Værnedamsvej", "note": "Copenhagen's most charming food street — cheese, wine, deli."}, {"icon": "💡", "name": "Søndermarken park", "note": "Adjacent to Frederiksberg Have — less crowded, bigger playgrounds."}]}, "copenhagen/Frederiksberg/foodie": {"best_for": "Frederiksberg hides some of Copenhagen's most serious cooking behind quiet residential streets. Værnedamsvej — nicknamed the 'Little Paris street' — alone has more quality food producers per metre than anywhere in Denmark.", "highlights": [{"icon": "🍽", "name": "Mes", "note": "Outstanding modern Danish restaurant — bookings essential, weeks ahead."}, {"icon": "🏛", "name": "Værnedamsvej", "note": "Street of food artisans — fromagerie, butcher, wine shop in 100 metres."}, {"icon": "☕", "name": "Lidkoeb", "note": "Three-storey whisky bar in an old pharmacy — remarkable back bar."}, {"icon": "🛍", "name": "Thiemers Magasin", "note": "Family-run deli since 1912 — smørrebrød ingredients to take home."}, {"icon": "💡", "name": "Søren K restaurant", "note": "Black Diamond library restaurant — stunning harbour views, underrated."}]}, "copenhagen/Frederiksberg/culture": {"best_for": "Frederiksberg has a quieter, more residential cultural identity than the city centre but rewards those who look. The Storm P Museum and Cisternerne are two of Copenhagen's most distinctive cultural experiences, both entirely off the tourist trail.", "highlights": [{"icon": "🏛", "name": "Storm P. Museum", "note": "Dedicated to Denmark's most beloved cartoonist — small and perfect."}, {"icon": "🏛", "name": "Cisternerne", "note": "Victorian water cistern now showing contemporary art installations."}, {"icon": "☕", "name": "Café Frederiksberg Have", "note": "Café inside the palace gardens — open in summer, very peaceful."}, {"icon": "🛍", "name": "Frederiksberg Antik", "note": "Cluster of antique dealers near Frederiksberg station."}, {"icon": "💡", "name": "Frederiksberg Palace Chapel", "note": "Active royal chapel — free concerts on selected Sundays."}]}, "copenhagen/Vesterbro/solo": {"best_for": "Vesterbro is Copenhagen's most exciting neighbourhood for solo travellers — the Meatpacking District alone has more bars, restaurants and clubs than most European capitals' entire nightlife districts. During the day it's laid-back and creative; after midnight it's the best place in Scandinavia.", "highlights": [{"icon": "🍽", "name": "Kødbyens Mad & Marked", "note": "Street food market inside the Meatpacking District — weekends only."}, {"icon": "🏛", "name": "Kødbyen (Meatpacking District)", "note": "White-tiled former abattoir now full of galleries, bars and clubs."}, {"icon": "☕", "name": "Mikkeller Bar", "note": "Legendary craft beer bar — 20 rotating taps from the world's best brewery."}, {"icon": "🛍", "name": "Istedgade", "note": "Vesterbro's main street — vintage shops, independent bookshops, cafes."}, {"icon": "💡", "name": "Jolene", "note": "Vinyl bar with a proper sound system — best dancing in Copenhagen."}]}, "copenhagen/Vesterbro/family": {"best_for": "Vesterbro works well for families visiting Copenhagen — it's calmer by day, the Carlsberg City district has playgrounds and the new Carlsberg Glyptotek museum extension is genuinely great for older children. Just book accommodation away from Istedgade for quieter nights.", "highlights": [{"icon": "🍽", "name": "Warpigs", "note": "Texas BBQ and craft beer in a huge Meatpacking hall — kids love it."}, {"icon": "🏛", "name": "Ny Carlsberg Glyptotek", "note": "Antiquities and Impressionist art — free on Sundays, free café."}, {"icon": "☕", "name": "Democratic Coffee", "note": "Spacious, kid-friendly café with good pastries and ample space."}, {"icon": "🛍", "name": "Carlsberg Byens Torv", "note": "New neighbourhood square in the Carlsberg district — playgrounds, fountains."}, {"icon": "💡", "name": "Carlsberg Visitor Centre", "note": "History of Danish brewing with hands-on exhibits for children."}]}, "copenhagen/Vesterbro/foodie": {"best_for": "Vesterbro is the eating and drinking epicentre of Copenhagen. The Meatpacking District transformed from working abattoir to culinary destination in one decade — it now has more Michelin-recommended restaurants per block than anywhere in Scandinavia.", "highlights": [{"icon": "🍽", "name": "Høst", "note": "New Nordic interior and cuisine — the most instagrammed restaurant in Copenhagen."}, {"icon": "🏛", "name": "Kødbyen Fiskebar", "note": "Exceptional seafood in a raw industrial setting — book weeks ahead."}, {"icon": "☕", "name": "Mikkeller Bar", "note": "20 craft taps, brilliant food menu — the original Vesterbro institution."}, {"icon": "🛍", "name": "Torvehallerne (10 min walk)", "note": "Best food market — combine with Vesterbro for the full food day."}, {"icon": "💡", "name": "Gorilla", "note": "Natural wine bar with small plates — industry professionals' favourite."}]}, "copenhagen/Vesterbro/culture": {"best_for": "Vesterbro's cultural identity is rooted in its transformation from red-light district to creative powerhouse. The Ny Carlsberg Glyptotek is one of Europe's finest small museums, and the Meatpacking District architecture itself is a cultural landmark.", "highlights": [{"icon": "🏛", "name": "Ny Carlsberg Glyptotek", "note": "Rodin sculptures, Degas bronzes, Egyptian mummies — extraordinary collection."}, {"icon": "🏛", "name": "Copenhagen Museum", "note": "City history museum — excellent on Vesterbro's own transformation."}, {"icon": "☕", "name": "Café Glyptoteket", "note": "Museum café under a glass dome with a winter garden — stunning."}, {"icon": "🛍", "name": "Dansk Design Center", "note": "Danish design history and current exhibitions — just outside Vesterbro."}, {"icon": "💡", "name": "Copenhagen Contemporary", "note": "Major contemporary art venue in a converted industrial building."}]}, "copenhagen/Osterbro/solo": {"best_for": "Østerbro is Copenhagen at its most liveable — affluent, calm, with excellent cafes and restaurants that serve locals rather than tourists. Fælledparken is the city's Central Park and worth an afternoon; the neighbourhood around Trianglen Square is where Copenhagen's young professionals spend their weekends.", "highlights": [{"icon": "🍽", "name": "Llama", "note": "Peruvian-Nordic fusion on Østerbrogade — outstanding ceviches and cocktails."}, {"icon": "🏛", "name": "Fælledparken", "note": "58-hectare park — free concerts, Sunday football, the city's breathing room."}, {"icon": "☕", "name": "Rist Kaffebar", "note": "Specialty coffee roaster with the best espresso in Østerbro."}, {"icon": "🛍", "name": "Trianglen", "note": "The neighbourhood's main square — Saturday market, independent shops."}, {"icon": "💡", "name": "Kastellet fortress", "note": "17th-century star fortress still in use — moat walk is free and beautiful."}]}, "copenhagen/Osterbro/family": {"best_for": "Østerbro is the highest-scoring family neighbourhood in Copenhagen for good reason. It combines the lowest crime rate, Fælledparken's 58 hectares of open space, excellent schools and playgrounds, and a calm residential atmosphere that makes travelling with children genuinely easy.", "highlights": [{"icon": "🎡", "name": "Fælledparken playgrounds", "note": "Multiple themed playgrounds inside the park — free, enormous, brilliant."}, {"icon": "🏛", "name": "The Little Mermaid (nearby)", "note": "10-minute walk to Copenhagen's most famous landmark — great photo stop."}, {"icon": "☕", "name": "Granola Østerbro", "note": "Family-friendly brunch spot — pancakes and big tables, very relaxed."}, {"icon": "🛍", "name": "Østerbrogade", "note": "Long, calm shopping street — all daily needs plus good children's shops."}, {"icon": "💡", "name": "Experimentarium", "note": "Science museum for children 5–15 — hands-on, exhausting, brilliant."}]}, "copenhagen/Osterbro/foodie": {"best_for": "Østerbro punches above its weight for food lovers — it's where Copenhagen's chefs go to eat on their days off. The neighbourhood has avoided touristification and its restaurants are genuinely local, price-conscious and high quality.", "highlights": [{"icon": "🍽", "name": "Sticks'n'Sushi Østerbro", "note": "The original location of Copenhagen's best sushi chain — always excellent."}, {"icon": "🏛", "name": "Torvehallerne (15 min walk)", "note": "Best food market in Copenhagen — combine with an Østerbro dinner."}, {"icon": "☕", "name": "The Coffee Collective Godthåbsvej", "note": "The best of the Copenhagen specialty coffee wave."}, {"icon": "🛍", "name": "Præstøgade food shops", "note": "Cluster of local butcher, baker and fishmonger — authentic neighbourhood shopping."}, {"icon": "💡", "name": "Amass (20 min walk)", "note": "Matt Orlando's Michelin-starred restaurant — book months ahead."}]}, "copenhagen/Osterbro/culture": {"best_for": "Østerbro's cultural highlights are undervisited precisely because they're not in the tourist centre. Kastellet fortress, the Hirschsprung art collection, and the National Stadium create a cultural triangle that takes a full, rewarding day.", "highlights": [{"icon": "🏛", "name": "Hirschsprung Collection", "note": "Best Danish Golden Age paintings in the city — small, perfect, underrated."}, {"icon": "🏛", "name": "Kastellet fortress", "note": "1664 star fortress — one of Europe's best preserved, still operational."}, {"icon": "☕", "name": "Café Retro", "note": "1950s-style café inside a heritage building — excellent coffee and cake."}, {"icon": "🛍", "name": "Østerbro Antikvariat", "note": "Independent bookshop with strong Danish art history section."}, {"icon": "💡", "name": "Church of Our Lady (Marmorkirken)", "note": "Marble church dome open on weekends — panoramic city views."}]}, "copenhagen/Amager/solo": {"best_for": "Amager — specifically Islands Brygge and the surrounding area — is Copenhagen's best kept secret for solo travellers on a budget. Harbour baths, a thriving bar scene on the waterfront, and 40% lower accommodation costs than the centre make it the smart base for an extended stay.", "highlights": [{"icon": "🍽", "name": "Amass", "note": "Matt Orlando's Michelin-starred restaurant in a converted warehouse — exceptional."}, {"icon": "🏛", "name": "Islands Brygge Harbour Baths", "note": "Public sea swimming in the city centre — unique in Northern Europe."}, {"icon": "☕", "name": "Bryggeriet Apollo", "note": "Copenhagen's oldest brewpub right on the water — great summer terrace."}, {"icon": "🛍", "name": "Islands Brygge weekend market", "note": "Saturday organic food market with local producers — relaxed and local."}, {"icon": "💡", "name": "Amager Strandpark", "note": "4km beach 15 minutes by metro — empty on weekday mornings."}]}, "copenhagen/Amager/family": {"best_for": "Amager has become genuinely family-friendly since the harbour baths and beach park opened. Islands Brygge has the only free sea swimming in central Copenhagen, and the Ørestad neighbourhood has modern playgrounds and wide flat streets ideal for young children.", "highlights": [{"icon": "🎡", "name": "Amager Strandpark", "note": "Family beach with shallow water, playground and café — free."}, {"icon": "🏛", "name": "Islands Brygge Harbour Baths", "note": "Five pools cut into the harbour — safe for all ages, free entry."}, {"icon": "☕", "name": "Café Espersen", "note": "Classic family café on the waterfront — good cakes and children's menu."}, {"icon": "🛍", "name": "Copenhagen Airport Tietgen Hall", "note": "Fascinating circular student residence — free to walk around."}, {"icon": "💡", "name": "Kalvebod Fælled nature reserve", "note": "Wild nature area 20 minutes from centre — deer, birds, free."}]}, "copenhagen/Amager/foodie": {"best_for": "Amager is home to the most talked-about restaurant in Copenhagen — Amass — in a former industrial building by the waterfront. Beyond that anchor, the neighbourhood has a growing food scene that's authentically local and significantly cheaper than the tourist centre.", "highlights": [{"icon": "🍽", "name": "Amass", "note": "Hyper-seasonal tasting menu by ex-Noma chef — one of Europe's best."}, {"icon": "🏛", "name": "Islands Brygge food market", "note": "Saturday market with the best local producers — everything to picnic with."}, {"icon": "☕", "name": "Forloren Espresso", "note": "The neighbourhood's serious specialty coffee shop — single origin filter."}, {"icon": "🛍", "name": "Torvehallerne (metro away)", "note": "Copenhagen's great food hall — 15 minutes by metro from Amager."}, {"icon": "💡", "name": "Reffen street food market", "note": "Copenhagen's largest street food market — 60 stalls in a harbourside container park."}]}, "copenhagen/Amager/culture": {"best_for": "Amager holds two of Copenhagen's most architecturally significant buildings — the Copenhagen Opera House and the DR Concert Hall — and the industrial waterfront has become a genuine arts district around Amass and Reffen.", "highlights": [{"icon": "🏛", "name": "Copenhagen Opera House", "note": "Henning Larsen masterpiece — guided tours run daily, free on some evenings."}, {"icon": "🏛", "name": "DR Concert Hall", "note": "Jean Nouvel-designed building — concerts from 100 DKK, world-class acoustics."}, {"icon": "☕", "name": "Café La Hacienda", "note": "Arts quarter café near the Opera House — popular with musicians."}, {"icon": "🛍", "name": "Reffen creative market", "note": "Repurposed harbour with artist studios and makers' workshops."}, {"icon": "💡", "name": "Amager Museum", "note": "Small local history museum — surprising and free, covers the island's past."}]}};
 
@@ -1808,7 +1584,7 @@ function showMapPopup(pos, h, rank, sc) {
   var persona = PERSONAS.find(function(p){return p.id===S.persona;});
   infoWindow = new google.maps.InfoWindow({
     content: '<div style="font-family:DM Sans,sans-serif;max-width:220px;padding:4px">'+
-      '<div style="font-size:11px;color:#888;font-family:DM Mono,monospace;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:4px">#'+rank+' for '+persona.name+'</div>'+
+      '<div style="font-size:11px;color:#888;font-family:DM Mono,monospace;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:4px">#'+rank+' for your trip</div>'+
       '<div style="font-size:16px;font-family:Barlow Condensed,sans-serif;font-weight:700;color:#162030;margin-bottom:4px">'+h.name+'</div>'+
       '<div style="font-size:12px;color:#555;line-height:1.5;margin-bottom:8px">'+h.desc+'</div>'+
       '<div style="display:flex;gap:10px;font-size:11px;font-family:DM Mono,monospace;color:#888">'+
@@ -1835,7 +1611,7 @@ function scoreColorClass(s) {
 
 // Add map-highlight CSS safely after DOM ready
 document.addEventListener('DOMContentLoaded', function() {
-  readShareParams();
+  startPlanner();
   var style = document.createElement('style');
   style.textContent = '.nb-card.map-highlight{border-color:var(--brass)!important;background:rgba(191,160,64,0.1)!important;transition:all 0.3s}';
   document.head.appendChild(style);
@@ -1916,7 +1692,7 @@ function openDetail(cityKey, hoodId, hoodName, hoodTags, hoodScore, hoodDesc) {
   var p = PERSONAS.find(function(p){ return p.id === S.persona; }) || PERSONAS[0];
 
   // Header
-  document.getElementById('dp-eyebrow').textContent = 'Best for ' + p.name + 's in ' + 
+  document.getElementById('dp-eyebrow').textContent = 'Local tips for ' + 
     (CITIES.find(function(c){ return c.id === cityKey; }) || {name: cityKey}).name;
   document.getElementById('dp-name').textContent     = hoodName;
   document.getElementById('dp-tags').textContent     = hoodTags;
@@ -2080,16 +1856,12 @@ function showInsightsToast() {
 // ── SHARE RESULT ─────────────────────────────────────────────────────────────
 function shareResult() {
   if (!S.city) return;
-  var url = window.location.origin + window.location.pathname +
-            '?city=' + encodeURIComponent(S.city) +
-            '&persona=' + encodeURIComponent(S.persona) +
-            (S.budget ? '&budget=1' : '');
-
+  var url = tripURL();
   // Try native share sheet first (mobile)
   if (navigator.share) {
     navigator.share({
-      title: 'LocaleChoice — ' + S.city + ' for ' + S.persona + ' travellers',
-      text: 'Check out the best neighbourhoods in ' + S.city + ' ranked for ' + S.persona + ' travellers',
+      title: 'LocaleChoice — ' + S.city + ' neighbourhoods',
+      text: 'Check out the best neighbourhoods in ' + S.city + ' for our trip',
       url: url
     }).then(function() {
       gaEvent('result_shared', {method: 'native_share', city: S.city, persona: S.persona});
@@ -2098,6 +1870,7 @@ function shareResult() {
   }
 
   // Desktop — copy to clipboard
+  if(!navigator.clipboard)return window.prompt('Copy this link:',url);
   navigator.clipboard.writeText(url).then(function() {
     var btn = document.getElementById('share-btn');
     var original = btn.innerHTML;
@@ -2116,22 +1889,7 @@ function shareResult() {
 }
 
 // ── READ SHARED URL PARAMS ON LOAD ───────────────────────────────────────────
-function readShareParams() {
-  var params = new URLSearchParams(window.location.search);
-  var city    = params.get('city');
-  if(city) city=Object.keys(cityPaths).find(function(k){return k===city || cityPaths[k]===city;});
-  var persona = params.get('persona');
-  var budget  = params.get('budget');
-  if (city && CITIES.some(function(c){return c.id===city;})) {
-    // Auto-select city and persona from shared link
-    if (persona && ['solo','family','foodie','culture'].includes(persona)) {
-      S.persona = persona;
-    }
-    if (budget === '1') S.budget = true;
-    pickCity(city);
-    gaEvent('shared_link_opened', {city: city, persona: S.persona});
-  }
-}
+
 function trackBadge(city, persona, rank) {
   gaEvent('highlights_badge_clicked', {city: city||'none', persona: persona, card_rank: rank});
 }
@@ -2227,98 +1985,8 @@ function closeDetail() {
     }).join('');
   }
 
-  // ─── City search (uses existing CITIES array if present) ───────────────────
-  // The existing index.html has a CITIES global. We reuse it if available;
-  // otherwise we fall back to FEATURED_CITIES.
-  function getAllCities() {
-    if (typeof window.CITIES !== 'undefined' && Array.isArray(window.CITIES)) {
-      return window.CITIES.filter(function(c){return c.on !== false;});
-    }
-    return FEATURED_CITIES.map(function(c){
-      return {id:c.key, name:c.name, country:c.country, flag:''};
-    });
-  }
-
-  var searchInput = document.getElementById('mag-search-input');
-  var searchDropdown = document.getElementById('mag-search-dropdown');
-
-  window.magFilterCities = function(query) {
-    if (!searchDropdown) return;
-    var q = (query||'').toLowerCase().trim();
-    var all = getAllCities();
-    var matches = q
-      ? all.filter(function(c){
-          return (c.name||'').toLowerCase().indexOf(q) > -1 ||
-                 (c.country||'').toLowerCase().indexOf(q) > -1;
-        })
-      : all.slice(0, 12);
-
-    if (matches.length === 0) {
-      searchDropdown.innerHTML = '<div class="mag-search-empty">No cities match \u201c'+escapeHtml(query)+'\u201d</div>';
-    } else {
-      searchDropdown.innerHTML = matches.slice(0, 20).map(function(c){
-        return '<a href="/'+cityPaths[c.id||c.key]+(STORED_PERSONA?'?persona='+STORED_PERSONA:'')+'" class="mag-search-item">'
-          + '<span class="mag-search-flag">'+(c.flag||'')+'</span>'
-          + '<span class="mag-search-name">'+escapeHtml(c.name)+'</span>'
-          + '<span class="mag-search-meta">'+escapeHtml(c.country||'')+'</span>'
-        + '</a>';
-      }).join('');
-    }
-    searchDropdown.classList.add('open');
-  };
-
-  window.magOpenDropdown = function() {
-    window.magFilterCities(searchInput ? searchInput.value : '');
-  };
-
-  // Close dropdown on outside click
-  document.addEventListener('click', function(e){
-    if (!searchDropdown) return;
-    if (e.target.closest('.mag-search-wrap')) return;
-    searchDropdown.classList.remove('open');
-  });
-
-  // ─── Persona selection ─────────────────────────────────────────────────────
-  // Persona pills set a localStorage preference and add visual feedback.
-  // When user clicks a city card after picking a persona, we append ?persona=X
-  // to the URL so the city page can read it.
-  var STORED_PERSONA = null;
-  try { STORED_PERSONA = localStorage.getItem('lc_persona'); } catch(e) {}
-
-  if (!PERSONAS.some(function(p){return p.id===STORED_PERSONA;})) STORED_PERSONA=null;
-  function updateCardLinks() {
-    var qs = STORED_PERSONA ? '?persona='+STORED_PERSONA : '';
-    document.querySelectorAll('.mag-card[data-city]').forEach(function(card){
-      card.href = '/' + card.dataset.city + qs;
-    });
-  }
-
-  function updatePillState() {
-    document.querySelectorAll('.mag-pill').forEach(function(p){
-      p.classList.toggle('active', p.dataset.persona === STORED_PERSONA);
-    });
-  }
-
-  window.magSelectPersona = function(persona) {
-    gaEvent('persona_selected',{persona:persona});
-    STORED_PERSONA = persona;
-    try { localStorage.setItem('lc_persona', persona); } catch(e) {}
-    updatePillState();
-    updateCardLinks();
-  };
-
-  // Initial state
-  updatePillState();
-  updateCardLinks();
-
-  // ─── Helper ────────────────────────────────────────────────────────────────
-  function escapeHtml(s) {
-    return String(s||'').replace(/[&<>"']/g, function(c){
-      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
-    });
-  }
 })();
 </script>
-
+<script src="/planner.js"></script>
 </body>
 </html>
