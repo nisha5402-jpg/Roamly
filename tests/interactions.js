@@ -5,7 +5,7 @@ const nodes={},events={},storage=new Map(),assets=[];
 function element(){
  return {style:{},dataset:{},children:[],classList:{add(){},remove(){},toggle(){},contains(){return false}},
  append(...els){this.children.push(...els)},appendChild(el){this.append(el);if(el.src)assets.push(el)},
- replaceChildren(...els){this.children=els},setAttribute(){},addEventListener(){},focus(){},scrollIntoView(){},
+ replaceChildren(...els){this.children=els},setCustomValidity(){},setAttribute(){},addEventListener(){},focus(){},scrollIntoView(){},
  querySelector:element,querySelectorAll:()=>[]};
 }
 const document={...element(),body:element(),head:element(),createElement:element,title:'Test',
@@ -15,6 +15,7 @@ const ctx={document,console,URL,URLSearchParams,localStorage:{getItem:k=>storage
  setTimeout(){},clearTimeout(){},requestAnimationFrame:fn=>fn(),addEventListener(){},navigator:{}};
 ctx.window=ctx;
 for(const [,attrs,src] of scripts) if(!/application\/ld|src=/.test(attrs))vm.runInNewContext(src,ctx);
+vm.runInNewContext(fs.readFileSync('planner.js','utf8'),ctx);
 const install=()=>vm.runInNewContext(fs.readFileSync('lc-analytics.js','utf8'),ctx);
 install();
 for(const cb of events.DOMContentLoaded) cb();
@@ -24,11 +25,42 @@ const panel=document.body.children.at(-1);
 panel.children[2].onclick();assert.equal(assets.length,0);
 panel.children[1].onclick();assert.equal(assets.length,1);
 assert.ok(ctx.CITIES.every(c=>ctx.NH[c.id] && ctx.cityPaths[c.id]));
-ctx.magSelectPersona('family');ctx.magFilterCities('malm');
-assert.match(nodes['mag-search-dropdown'].innerHTML,/malmo\?persona=family/);
+ctx.magFilterCities('malmo');
+assert.match(nodes['mag-search-dropdown'].innerHTML,/Malmö/);
+assert.match(nodes.matrix.innerHTML,/Frederiksberg/);
 ctx.openMap();assets[1].onerror();assert.match(nodes['map-empty'].children[1].href,/Copenhagen/);
 ctx.closeMap();ctx.toggleBudget();ctx.toggleBudget();ctx.applyQ();
 assert.equal(ctx.dataLayer.filter(x=>x[0]==='config').length,1);
 assert.ok(ctx.dataLayer.some(x=>x[1]==='map_opened'));
 panel.children[2].onclick();assert.ok(ctx.reloaded);
 console.log('Simulated consent, map failure, city links, budget and preference tests passed');
+const go=()=>nodes.trip.onsubmit({preventDefault(){}});
+const choose=(id,choice)=>nodes[id].onclick({target:{dataset:{choice}},currentTarget:{...nodes[id],id}});
+const compare=index=>nodes['compare-options'].onclick({target:{dataset:{index}}});
+choose('groups','family');
+choose('preferences','food');choose('preferences','walk');
+go();
+assert.ok(ctx.S.interests.includes('food') && ctx.S.persona==='family');
+assert.notEqual(ctx.getWeights().food,ctx.PERSONA_WEIGHTS.family.food);
+compare(2);compare(3);
+assert.match(nodes.limit.textContent,/Remove/);
+compare(0);compare(3);
+const before=ctx.tripURL();
+ctx.location.search=new URL(before).search;
+ctx.startPlanner();assert.equal(ctx.tripURL(),before);
+const {cities}=require('../roamly_scores.json');
+let checked=0;
+for(const [id,city] of Object.entries(cities)){
+ for(const group of ['solo','family','couple','friends']){
+   nodes['mag-search-input'].value=ctx.CITIES.find(c=>c.id===id).name;
+   choose('groups',group);
+   go();
+   assert.equal(ctx.S.city,id);
+   assert.equal(ctx.currentRanked.length,Object.keys(city.neighbourhoods).length);
+   assert.ok(ctx.currentRanked.every(h=>Number.isInteger(h.score)&&h.score>=0&&h.score<=100));
+   assert.ok(!nodes.results.innerHTML.includes('undefined'));
+   assert.ok(nodes.matrix.innerHTML.includes('<table>'));
+   checked++;
+ }
+}
+console.log(checked,'city and group combinations passed');

@@ -53,7 +53,7 @@
     const url=new URL(link.href || location.href);
     if(link.matches('.sc-book') || url.hostname==='www.booking.com')
       window.gtag('event','hotel_search_clicked',{source_path:location.pathname});
-    if(link.matches('.mag-card,.mag-search-item'))
+    if(link.matches('.mag-card,.mag-search-item') && !document.getElementById('trip'))
       window.gtag('event','city_selected',{city_id:url.pathname.slice(1)});
   },true);
 })();
