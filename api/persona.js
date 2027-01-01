@@ -176,6 +176,12 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   ];
 
   // ── Ranked list rendering ─────────────────────────────────────────────────
+  var family = persona === 'family' ? require('../lib/family-guide')(cityKey,cityName,ranked,budgetMode,esc) : null;
+  if (family) {
+    faqs = family.faqs;
+    verdict = family.verdict;
+    top1Why = family.detail;
+  }
   var rankRows = ranked.map(function(r, i){
     var ins = insights[cityKey+'/'+r.name+'/'+persona] || {};
     var medal = i === 0 ? '&#x1F947;' : i === 1 ? '&#x1F948;' : i === 2 ? '&#x1F949;' : ('#'+(i+1));
@@ -184,11 +190,12 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
     if (subline && subline.length > 140) subline = subline.substring(0, 137) + '...';
 
     // Show top 3 factor scores for this persona (highest-weighted factors)
-    var w = PERSONA_WEIGHTS[persona];
+    if (family) subline = 'Walking '+r.h.walk+'/100 · Transit '+r.h.transit+'/100'+(budgetMode?'':' · Affordability '+r.h.cost+'/100');
+    var w = (budgetMode ? PERSONA_WEIGHTS_BUDGET : PERSONA_WEIGHTS)[persona];
     var topFactors = Object.keys(w).sort(function(a,b){return w[b]-w[a];}).slice(0,3);
     var factorPills = topFactors.map(function(f){
       var v = r.h[f]||0;
-      return '<span style="font-size:10px;padding:2px 7px;border-radius:99px;background:#fafaf8;border:0.5px solid #e8e8e4;color:'+sc(v)+';font-weight:600">'+f+' '+v+'</span>';
+      return '<span style="font-size:10px;padding:2px 7px;border-radius:99px;background:#fafaf8;border:0.5px solid #e8e8e4;color:'+sc(v)+';font-weight:600">'+(family && f==='cost'?'affordability':f)+' '+v+'</span>';
     }).join(' ');
 
     return '<a href="/'+urlCityKey+'/'+slugify(r.name)+'/" class="rank-row">'
@@ -304,6 +311,13 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
     pageDesc = top1.name+' is our #1 of '+nHoods+' '+cityName+' neighbourhoods for '+PERSONA_TITLE_NOUN[persona].toLowerCase()+' ('+top1.score+'/100), ranked on '+factorEmphasis+'. Updated '+DATA_UPDATED+'.';
   }
   pageDesc = pageDesc.substring(0, 155);
+  if (family) {
+    pageTitle = family.title;
+    pageDesc = family.desc;
+    articleSchema.headline = family.heading;
+    articleSchema.dateModified = '2027-01-01';
+    if (budgetMode) articleSchema.mainEntityOfPage += '?budget=1';
+  }
 
   // ── HTML ──────────────────────────────────────────────────────────────────
   return '<!DOCTYPE html>\n<html lang="en">\n<head>\n'
@@ -406,6 +420,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   +'.method-link{display:block;text-align:center;font-size:11px;color:#999;margin-bottom:18px;text-decoration:none}\n'
   +'footer{background:#162030;padding:24px 20px;text-align:center;margin-top:4px}\n'
   +'@media(max-width:600px){.rank-pills{display:none}.container{padding:18px}}\n'
+  +(family ? family.style : '')
   +'</style>\n<script defer src="/lc-analytics.js"></script></head>\n<body>\n'
   +'<nav class="nav"><a href="/" class="logo">Locale<em>Choice</em></a><div style="display:flex;gap:6px;align-items:center"><a href="/methodology" class="nav-link">Methodology</a><a href="/'+urlCityKey+'" class="rr-btn">All '+esc(cityName)+' &#x2192;</a></div></nav>\n'
   +(function(){
@@ -420,8 +435,8 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
           +'<a class="crumb-link" href="/">LocaleChoice</a><span class="crumb-sep">&rsaquo;</span>'
           +'<a class="crumb-link" href="/'+urlCityKey+'">'+esc(cityName)+'</a><span class="crumb-sep">&rsaquo;</span>'
           +'<span class="crumb-current">For '+esc(personaNoun)+'</span></div>\n'
-        +'<h1 class="h1">'+esc(cityName)+' for<br><em>'+esc(personaNoun)+'</em></h1>\n'
-        +'<div class="hero-summary">'+esc(ranked.length+' neighbourhoods ranked · weighted for '+verb.factors)+'</div>\n'
+        +'<h1 class="h1">'+(family ? esc(family.heading) : esc(cityName)+' for<br><em>'+esc(personaNoun)+'</em>')+'</h1>\n'
+        +'<div class="hero-summary">'+esc(ranked.length+' neighbourhoods ranked · weighted for '+(family ? (budgetMode?'affordability, safety and family amenities':'safety, family amenities and getting around') : verb.factors))+'</div>\n'
         +'</div></div>\n';
     }
     return '<div class="hero" data-glyph="'+esc(cityName.charAt(0))+'"><div class="hero-inner">\n'
@@ -429,12 +444,12 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
         +'<a class="crumb-link" href="/">LocaleChoice</a><span class="crumb-sep">&rsaquo;</span>'
         +'<a class="crumb-link" href="/'+urlCityKey+'">'+esc(cityName)+'</a><span class="crumb-sep">&rsaquo;</span>'
         +'<span class="crumb-current">For '+esc(personaNoun)+'</span></div>\n'
-      +'<h1 class="h1">'+esc(cityName)+' for<br><em>'+esc(personaNoun)+'</em></h1>\n'
-      +'<div class="hero-summary">'+esc(ranked.length+' neighbourhoods ranked · weighted for '+verb.factors)+'</div>\n'
+      +'<h1 class="h1">'+(family ? esc(family.heading) : esc(cityName)+' for<br><em>'+esc(personaNoun)+'</em>')+'</h1>\n'
+      +'<div class="hero-summary">'+esc(ranked.length+' neighbourhoods ranked · weighted for '+(family ? (budgetMode?'affordability, safety and family amenities':'safety, family amenities and getting around') : verb.factors))+'</div>\n'
       +'</div></div>\n';
   })()
   +'<div class="container">\n'
-  +'<a style="display:inline-block;margin:16px 0;padding:12px 18px;background:#162030;color:#fff;border-radius:24px;font-size:15px" href="/?city='+urlKey(cityKey)+'&amp;persona='+persona+(budgetMode?'&amp;budget=1':'')+'#comparison">Compare neighbourhoods &rarr;</a>'
+  +(family ? '' : '<a style="display:inline-block;margin:16px 0;padding:12px 18px;background:#162030;color:#fff;border-radius:24px;font-size:15px" href="/?city='+urlKey(cityKey)+'&amp;persona='+persona+(budgetMode?'&amp;budget=1':'')+'#comparison">Compare neighbourhoods &rarr;</a>')
 
   // TL;DR
   +'<div class="tldr-block">\n'
@@ -459,6 +474,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
     )
   +'</div>\n'
 
+  +(family ? family.html : '')
   // Ranked list
   +'<h2>The '+esc(ranked.length+' '+cityName+' neighbourhoods ranked for '+personaNoun.toLowerCase()+(budgetMode?' \u00b7 budget mode':''))+'</h2>\n'
   +'<div class="score-explain">'+esc(weightExplanation(persona, budgetMode))+' <a href="/methodology" class="explain-link">See methodology &#x2192;</a></div>\n'
