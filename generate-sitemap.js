@@ -12,18 +12,7 @@ var scores = require('./roamly_scores.json');
 var BASE = 'https://www.localechoice.com';
 var TODAY = new Date().toISOString().split('T')[0];
 
-function slugify(s) {
-  return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
-    .replace(/[\s\/]+/g,'-').replace(/[^a-z0-9\-]/g,'').replace(/\-+/g,'-').replace(/^\-|\-$/g,'');
-}
-
-// City keys can contain non-URL-safe chars (ü, ö, parentheses, underscores).
-// Convert to URL-safe form using HYPHENS (May 2026 — was underscores).
-// KEY_MAP in api/city.js handles the inbound translation back to data keys.
-function urlSafeCityKey(k) {
-  return String(k||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
-    .replace(/[()]/g,'').replace(/[\s\/_]+/g,'-').replace(/[^a-z0-9\-]/g,'').replace(/-+/g,'-').replace(/^-|-$/g,'');
-}
+var {slugify, urlKey: urlSafeCityKey} = require('./lib/_slug');
 
 var urls = [];
 urls.push({loc: BASE+'/',             lastmod: TODAY, changefreq: 'weekly',  priority: '1.0'});

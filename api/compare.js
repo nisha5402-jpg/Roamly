@@ -275,7 +275,7 @@ function generateComparePage(cityKey, cityData, nameA, nameB){
     +'.method-note{font-size:11px;color:rgba(22,32,48,.5);margin-top:24px;padding:14px 18px;background:rgba(22,32,48,.025);border-radius:8px;line-height:1.55}\n'
     +'.method-note a{color:#888}\n'
     +'.footer{background:#162030;color:rgba(255,255,255,.6);padding:24px;text-align:center;font-size:12px;margin-top:40px}\n'
-    +'</style>\n</head>\n<body>\n'
+    +'</style>\n<script defer src="/lc-analytics.js"></script></head>\n<body>\n'
 
     // Nav
     +'<div class="nav"><a class="nav-logo" href="/">Locale<em>Choice</em></a>'

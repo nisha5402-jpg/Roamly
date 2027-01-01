@@ -1,0 +1,3286 @@
+{
+  "lisbon": {
+    "Principe Real": {
+      "id": "principe-real",
+      "slug": "principe-real",
+      "tags": "Elegant · Creative",
+      "desc": "Lisbon's most refined quarter — antique shops, leafy gardens, the city's best independent restaurants.",
+      "lat": 38.7167,
+      "lng": -9.1483
+    },
+    "Alfama": {
+      "id": "alfama",
+      "slug": "alfama",
+      "tags": "Historic · Steep",
+      "desc": "Fado music, steep alleys, sweeping Tagus views. The oldest district in the city.",
+      "lat": 38.7097,
+      "lng": -9.1333
+    },
+    "Bairro Alto": {
+      "id": "bairro-alto",
+      "slug": "bairro-alto",
+      "tags": "Nightlife · Social",
+      "desc": "Independent restaurants by day. Lisbon's nightlife heartland after dark.",
+      "lat": 38.7133,
+      "lng": -9.145
+    },
+    "Beato": {
+      "id": "beato",
+      "slug": "beato",
+      "tags": "Creative · Affordable",
+      "desc": "Former industrial district turned creative hub. Most affordable central option.",
+      "lat": 38.73,
+      "lng": -9.1167
+    },
+    "Mouraria": {
+      "id": "mouraria",
+      "slug": "mouraria",
+      "tags": "Multicultural · Real",
+      "desc": "Fado birthplace. Most cuisine-diverse neighbourhood. Thriving street food.",
+      "lat": 38.7167,
+      "lng": -9.1367
+    },
+    "Belem": {
+      "id": "belem",
+      "slug": "belem",
+      "tags": "Monumental · Family",
+      "desc": "Jerónimos Monastery, the original pastéis de nata, lowest crime in central Lisbon.",
+      "lat": 38.6967,
+      "lng": -9.2167
+    },
+    "Baixa / Chiado": {
+      "id": "baixa-chiado",
+      "slug": "baixa-chiado",
+      "tags": "Central · Walkable",
+      "desc": "Flat historic grid — Praça do Comércio, Rua Augusta arch, Chiado's elegant cafes.",
+      "lat": 38.7083,
+      "lng": -9.14
+    },
+    "Cais do Sodre": {
+      "id": "cais-do-sodre",
+      "slug": "cais-do-sodre",
+      "tags": "Waterfront · Foodie",
+      "desc": "Time Out Market, Pink Street, trains to the Cascais coast.",
+      "lat": 38.7067,
+      "lng": -9.1467
+    },
+    "Estrela": {
+      "id": "estrela",
+      "slug": "estrela",
+      "tags": "Residential · Family",
+      "desc": "Upscale expat neighbourhood — Jardim da Estrela park, excellent schools.",
+      "lat": 38.7133,
+      "lng": -9.16
+    },
+    "Graca": {
+      "id": "graca",
+      "slug": "graca",
+      "tags": "Authentic · Views",
+      "desc": "Working-class neighbourhood above Alfama. Best miradouros in the city.",
+      "lat": 38.72,
+      "lng": -9.13
+    },
+    "Parque das Nacoes": {
+      "id": "parque-das-nacoes",
+      "slug": "parque-das-nacoes",
+      "tags": "Modern · Family",
+      "desc": "Built for Expo 98. Flat, modern, safest area. Oceanarium, Oriente station.",
+      "lat": 38.7667,
+      "lng": -9.0967
+    },
+    "Avenidas Novas": {
+      "id": "avenidas-novas",
+      "slug": "avenidas-novas",
+      "tags": "Business · Accessible",
+      "desc": "Wide flat avenues, Gulbenkian Museum, largest hotel supply in Lisbon.",
+      "lat": 38.735,
+      "lng": -9.15
+    }
+  },
+  "porto": {
+    "Ribeira": {
+      "id": "ribeira",
+      "slug": "ribeira",
+      "tags": "Waterfront · UNESCO",
+      "desc": "UNESCO-listed riverside. Port wine cellars across the river, azulejo-tiled facades, best walking in Porto.",
+      "lat": 41.14,
+      "lng": -8.6133
+    },
+    "Cedofeita": {
+      "id": "cedofeita",
+      "slug": "cedofeita",
+      "tags": "Bohemian · Galleries",
+      "desc": "Porto's gallery district. Independent shops, creative studios, the city's best brunch scene.",
+      "lat": 41.1533,
+      "lng": -8.6283
+    },
+    "Bonfim": {
+      "id": "bonfim",
+      "slug": "bonfim",
+      "tags": "Local · Trendy",
+      "desc": "Rapidly gentrifying neighbourhood. Best cafes, street art, young creative crowd.",
+      "lat": 41.1467,
+      "lng": -8.5983
+    },
+    "Boavista": {
+      "id": "boavista",
+      "slug": "boavista",
+      "tags": "Business · Residential",
+      "desc": "Upscale residential area. Casa da Música concert hall, large avenues, major hotels.",
+      "lat": 41.16,
+      "lng": -8.6467
+    },
+    "Baixa / Centro": {
+      "id": "baixa-centro",
+      "slug": "baixa-centro",
+      "tags": "Central · Historic",
+      "desc": "Porto city centre. São Bento station, Bolhão market, flat streets connecting everything.",
+      "lat": 41.1467,
+      "lng": -8.61
+    }
+  },
+  "algarve": {
+    "Lagos": {
+      "id": "lagos",
+      "slug": "lagos",
+      "tags": "Old Town · Beach",
+      "desc": "Best of the Algarve — walled historic town, stunning cliff beaches, excellent restaurants.",
+      "lat": 37.1017,
+      "lng": -8.6733
+    },
+    "Albufeira": {
+      "id": "albufeira",
+      "slug": "albufeira",
+      "tags": "Lively · Resort",
+      "desc": "Busiest Algarve resort. Strip nightlife, package holidays, wide sandy beaches nearby.",
+      "lat": 37.0883,
+      "lng": -8.25
+    },
+    "Tavira": {
+      "id": "tavira",
+      "slug": "tavira",
+      "tags": "Authentic · Quiet",
+      "desc": "Most beautiful and authentic Algarve town. Roman bridge, tiled churches, quieter than the strip.",
+      "lat": 37.1267,
+      "lng": -7.65
+    }
+  },
+  "coimbra": {
+    "Baixa": {
+      "id": "baixa",
+      "slug": "baixa",
+      "tags": "University · River",
+      "desc": "Coimbra city centre. University library (UNESCO), fado tradition, student life on the river.",
+      "lat": 40.2083,
+      "lng": -8.4233
+    },
+    "Alta": {
+      "id": "alta",
+      "slug": "alta",
+      "tags": "Historic · Student",
+      "desc": "Old town uphill from the river. University buildings, Joanina Library, medieval atmosphere.",
+      "lat": 40.2067,
+      "lng": -8.42
+    },
+    "Santa Clara": {
+      "id": "santa-clara",
+      "slug": "santa-clara",
+      "tags": "Quiet · Residential",
+      "desc": "South bank residential area. Convento de Santa Clara, quieter than the centre, good value.",
+      "lat": 40.2033,
+      "lng": -8.4317
+    }
+  },
+  "barcelona": {
+    "Eixample": {
+      "id": "eixample",
+      "slug": "eixample",
+      "tags": "Elegant · Grid",
+      "desc": "Sagrada Familia, wide avenues, highest walkability in Barcelona.",
+      "lat": 41.3917,
+      "lng": 2.1617
+    },
+    "El Born": {
+      "id": "el-born",
+      "slug": "el-born",
+      "tags": "Trendy · Medieval",
+      "desc": "Picasso Museum, tapas bars. Most concentrated food and nightlife.",
+      "lat": 41.3833,
+      "lng": 2.1817
+    },
+    "Gracia": {
+      "id": "gracia",
+      "slug": "gracia",
+      "tags": "Bohemian · Village",
+      "desc": "Village-within-the-city. 7 public squares, independent cafes.",
+      "lat": 41.4033,
+      "lng": 2.1567
+    },
+    "El Raval": {
+      "id": "el-raval",
+      "slug": "el-raval",
+      "tags": "Multicultural · Gritty",
+      "desc": "MACBA, Boqueria, 18 cuisine types. Lowest safety — research before booking.",
+      "lat": 41.3783,
+      "lng": 2.1683
+    },
+    "Barceloneta": {
+      "id": "barceloneta",
+      "slug": "barceloneta",
+      "tags": "Beach · Touristy",
+      "desc": "Only central neighbourhood with direct beach access.",
+      "lat": 41.3783,
+      "lng": 2.1883
+    },
+    "Sarria": {
+      "id": "sarria",
+      "slug": "sarria",
+      "tags": "Upscale · Quiet",
+      "desc": "Highest safety in Barcelona. Village charm. Best for families.",
+      "lat": 41.4033,
+      "lng": 2.1283
+    }
+  },
+  "madrid": {
+    "Malasana": {
+      "id": "malasana",
+      "slug": "malasana",
+      "tags": "Bohemian · Bars",
+      "desc": "Madrid's hippest neighbourhood. Independent shops, vintage stores, the best bar crawl in the city.",
+      "lat": 40.4267,
+      "lng": -3.7083
+    },
+    "La Latina": {
+      "id": "la-latina",
+      "slug": "la-latina",
+      "tags": "Tapas · Traditional",
+      "desc": "Traditional tapas bars, El Rastro Sunday flea market. Most authentic central Madrid.",
+      "lat": 40.415,
+      "lng": -3.7117
+    },
+    "Lavapies": {
+      "id": "lavapies",
+      "slug": "lavapies",
+      "tags": "Multicultural · Diverse",
+      "desc": "Most diverse neighbourhood. International street food, cheap tapas, thriving arts scene.",
+      "lat": 40.4083,
+      "lng": -3.7033
+    },
+    "Salamanca": {
+      "id": "salamanca",
+      "slug": "salamanca",
+      "tags": "Upscale · Shopping",
+      "desc": "Madrid's most affluent district. Designer shops, calm tree-lined streets, best fine dining.",
+      "lat": 40.4283,
+      "lng": -3.6817
+    },
+    "Chueca": {
+      "id": "chueca",
+      "slug": "chueca",
+      "tags": "LGBTQ+ · Vibrant",
+      "desc": "Historic LGBTQ+ district. Gran Via nearby, great restaurants, lively nightlife.",
+      "lat": 40.4233,
+      "lng": -3.6983
+    },
+    "Centro / Sol": {
+      "id": "centro-sol",
+      "slug": "centro-sol",
+      "tags": "Central · Iconic",
+      "desc": "Puerta del Sol, Plaza Mayor, Mercado San Miguel. Highest transit, most tourist activity.",
+      "lat": 40.4167,
+      "lng": -3.7033
+    },
+    "Retiro": {
+      "id": "retiro",
+      "slug": "retiro",
+      "tags": "Green · Upscale",
+      "desc": "Parque del Retiro borders this affluent neighbourhood. Prado Museum nearby, very safe.",
+      "lat": 40.4133,
+      "lng": -3.6867
+    }
+  },
+  "seville": {
+    "Triana": {
+      "id": "triana",
+      "slug": "triana",
+      "tags": "Flamenco · Authentic",
+      "desc": "The real Seville — flamenco birthplace, ceramic workshops, locals-only tapas bars by the river.",
+      "lat": 37.3883,
+      "lng": -6.0017
+    },
+    "Santa Cruz": {
+      "id": "santa-cruz",
+      "slug": "santa-cruz",
+      "tags": "Historic · Charming",
+      "desc": "Medieval Jewish quarter. Narrow whitewashed alleys, orange trees, closest to the Cathedral.",
+      "lat": 37.3867,
+      "lng": -5.9917
+    },
+    "El Centro": {
+      "id": "el-centro",
+      "slug": "el-centro",
+      "tags": "Central · Lively",
+      "desc": "City heart. Setas de Sevilla, Calle Sierpes shopping, highest concentration of tapas bars.",
+      "lat": 37.3917,
+      "lng": -5.9967
+    },
+    "Alameda": {
+      "id": "alameda",
+      "slug": "alameda",
+      "tags": "Bohemian · Nightlife",
+      "desc": "Seville's bohemian district. Long boulevard with bars, trees, young crowd, best nightlife.",
+      "lat": 37.3967,
+      "lng": -5.9967
+    },
+    "Nervion": {
+      "id": "nervion",
+      "slug": "nervion",
+      "tags": "Modern · Residential",
+      "desc": "Upscale residential east of centre. Nervion Plaza, best hotels, safe and calm.",
+      "lat": 37.3833,
+      "lng": -5.975
+    }
+  },
+  "valencia": {
+    "El Carmen": {
+      "id": "el-carmen",
+      "slug": "el-carmen",
+      "tags": "Gothic · Bohemian",
+      "desc": "Valencia's old town. Gothic streets, ceramic museum, street art, best local tapas bars.",
+      "lat": 39.475,
+      "lng": -0.38
+    },
+    "Ruzafa": {
+      "id": "ruzafa",
+      "slug": "ruzafa",
+      "tags": "Trendy · Creative",
+      "desc": "Valencia's trendiest neighbourhood. Best cafes, galleries, brunch scene in the city.",
+      "lat": 39.4617,
+      "lng": -0.375
+    },
+    "Ensanche": {
+      "id": "ensanche",
+      "slug": "ensanche",
+      "tags": "Elegant · Central",
+      "desc": "Wide boulevards, Mercado de Colón, main shopping. Good hotels, flat streets.",
+      "lat": 39.4683,
+      "lng": -0.3717
+    },
+    "Malvarrosa": {
+      "id": "malvarrosa",
+      "slug": "malvarrosa",
+      "tags": "Beach · Paella",
+      "desc": "Valencia beach district. Best paella restaurants in the world. Casual, local, seafront.",
+      "lat": 39.4817,
+      "lng": -0.3267
+    },
+    "Benimaclet": {
+      "id": "benimaclet",
+      "slug": "benimaclet",
+      "tags": "Student · Affordable",
+      "desc": "University area. Cheap tapas, local market, genuine neighbourhood feel.",
+      "lat": 39.4833,
+      "lng": -0.3617
+    }
+  },
+  "bilbao": {
+    "Casco Viejo": {
+      "id": "casco-viejo",
+      "slug": "casco-viejo",
+      "tags": "Pintxos · Historic",
+      "desc": "Old quarter. Seven streets, best pintxos bars, Bilbao Cathedral. Very walkable.",
+      "lat": 43.2567,
+      "lng": -2.92
+    },
+    "Abando / Centre": {
+      "id": "abando-centre",
+      "slug": "abando-centre",
+      "tags": "Modern · Guggenheim",
+      "desc": "Modern Bilbao. Guggenheim Museum, Gran Via, excellent transit hub.",
+      "lat": 43.2633,
+      "lng": -2.9367
+    },
+    "Deusto": {
+      "id": "deusto",
+      "slug": "deusto",
+      "tags": "Student · Authentic",
+      "desc": "University district across the river. Local bars, cheap pintxos, authentic neighbourhood.",
+      "lat": 43.27,
+      "lng": -2.9467
+    },
+    "Indautxu": {
+      "id": "indautxu",
+      "slug": "indautxu",
+      "tags": "Residential · Smart",
+      "desc": "Upscale residential. Good restaurants, quiet streets, Doña Casilda park.",
+      "lat": 43.2617,
+      "lng": -2.95
+    }
+  },
+  "granada": {
+    "Albaicin": {
+      "id": "albaicin",
+      "slug": "albaicin",
+      "tags": "Moorish · Views",
+      "desc": "Moorish quarter facing the Alhambra. UNESCO listed. Teahouses, cave restaurants, best views.",
+      "lat": 37.1783,
+      "lng": -3.5933
+    },
+    "Centro": {
+      "id": "centro",
+      "slug": "centro",
+      "tags": "Tapas · Central",
+      "desc": "City centre. Free tapas culture with every drink — best food value in Spain.",
+      "lat": 37.1767,
+      "lng": -3.5983
+    },
+    "Realejo": {
+      "id": "realejo",
+      "slug": "realejo",
+      "tags": "Jewish · Quiet",
+      "desc": "Former Jewish quarter. Quiet, artistic, good restaurants, Campo del Principe square.",
+      "lat": 37.1733,
+      "lng": -3.5983
+    }
+  },
+  "malaga": {
+    "Soho / Centro": {
+      "id": "soho-centro",
+      "slug": "soho-centro",
+      "tags": "Art · Regenerated",
+      "desc": "Malaga SOHO arts district. CAC museum, Picasso Museum, fast-gentrifying with excellent food.",
+      "lat": 36.72,
+      "lng": -4.4267
+    },
+    "El Palo / Beach": {
+      "id": "el-palo-beach",
+      "slug": "el-palo-beach",
+      "tags": "Authentic · Seafood",
+      "desc": "Local beach neighbourhood. Espetos grilled sardines, chiringuitos, real Malaga life.",
+      "lat": 36.7217,
+      "lng": -4.3733
+    },
+    "La Malagueta": {
+      "id": "la-malagueta",
+      "slug": "la-malagueta",
+      "tags": "Beach · Central",
+      "desc": "Beach closest to the city centre. Families, cafes, promenade. Good value.",
+      "lat": 36.7167,
+      "lng": -4.4083
+    }
+  },
+  "san_sebastian": {
+    "Parte Vieja": {
+      "id": "parte-vieja",
+      "slug": "parte-vieja",
+      "tags": "Pintxos · Legendary",
+      "desc": "Old town. World's highest concentration of Michelin stars per km². Unmissable for food lovers.",
+      "lat": 43.325,
+      "lng": -1.9817
+    },
+    "Gros": {
+      "id": "gros",
+      "slug": "gros",
+      "tags": "Local · Surfer",
+      "desc": "Surfer neighbourhood east of the river. Local pintxos bars, less touristy, best surf beach.",
+      "lat": 43.3233,
+      "lng": -1.9783
+    },
+    "Centro": {
+      "id": "centro",
+      "slug": "centro",
+      "tags": "Elegant · Beach",
+      "desc": "Belle Époque architecture, La Concha beach, grand hotels. Expensive but strikingly beautiful.",
+      "lat": 43.3183,
+      "lng": -1.985
+    }
+  },
+  "palma_mallorca": {
+    "Old Town": {
+      "id": "old-town",
+      "slug": "old-town",
+      "tags": "Cathedral · Boutique",
+      "desc": "Palma Cathedral, Arab Baths, boutique hotels. Beautiful historic core but very expensive.",
+      "lat": 39.57,
+      "lng": 2.65
+    },
+    "Santa Catalina": {
+      "id": "santa-catalina",
+      "slug": "santa-catalina",
+      "tags": "Foodie · Market",
+      "desc": "Market neighbourhood. Best food scene in Palma — tapas, wine bars, independent restaurants.",
+      "lat": 39.5683,
+      "lng": 2.6383
+    },
+    "El Terreno": {
+      "id": "el-terreno",
+      "slug": "el-terreno",
+      "tags": "Local · Budget",
+      "desc": "Local residential neighbourhood. Cheaper accommodation, authentic Mallorcan daily life.",
+      "lat": 39.565,
+      "lng": 2.6317
+    }
+  },
+  "paris": {
+    "Le Marais": {
+      "id": "le-marais",
+      "slug": "le-marais",
+      "tags": "Cultural · LGBTQ+",
+      "desc": "Jewish quarter, LGBTQ+ hub, Pompidou Centre. Paris's most walkable historic district.",
+      "lat": 48.8567,
+      "lng": 2.3567
+    },
+    "Saint-Germain": {
+      "id": "saint-germain",
+      "slug": "saint-germain",
+      "tags": "Literary · Elegant",
+      "desc": "Café de Flore, Musée d'Orsay, Luxembourg Gardens. The most elegant neighbourhood.",
+      "lat": 48.8533,
+      "lng": 2.3333
+    },
+    "Montmartre": {
+      "id": "montmartre",
+      "slug": "montmartre",
+      "tags": "Artistic · Romantic",
+      "desc": "Sacré-Cœur, Place du Tertre. Artists' village feel — steep hills included.",
+      "lat": 48.8867,
+      "lng": 2.3433
+    },
+    "Latin Quarter": {
+      "id": "latin-quarter",
+      "slug": "latin-quarter",
+      "tags": "Student · Lively",
+      "desc": "Sorbonne, Shakespeare and Company, bouquinistes. Student energy and great bookshops.",
+      "lat": 48.85,
+      "lng": 2.3467
+    },
+    "Bastille / Oberkampf": {
+      "id": "bastille-oberkampf",
+      "slug": "bastille-oberkampf",
+      "tags": "Trendy · Nightlife",
+      "desc": "Local Parisians, trendy bars and restaurants. Canal Saint-Martin nearby.",
+      "lat": 48.8533,
+      "lng": 2.375
+    },
+    "Opera / Grands Blvds": {
+      "id": "opera-grands-blvds",
+      "slug": "opera-grands-blvds",
+      "tags": "Central · Transit",
+      "desc": "Palais Garnier Opera, Galeries Lafayette. Highest transit in Paris.",
+      "lat": 48.8717,
+      "lng": 2.3383
+    },
+    "Canal Saint-Martin": {
+      "id": "canal-saint-martin",
+      "slug": "canal-saint-martin",
+      "tags": "Hipster · Canal",
+      "desc": "Trendy canal-side neighbourhood. Independent cafes, vintage shops, local Parisians.",
+      "lat": 48.8683,
+      "lng": 2.3667
+    },
+    "Pigalle / SoPi": {
+      "id": "pigalle-sopi",
+      "slug": "pigalle-sopi",
+      "tags": "Vibrant · Bars",
+      "desc": "South Pigalle transformed. Excellent restaurants, wine bars, nightlife.",
+      "lat": 48.8817,
+      "lng": 2.3383
+    },
+    "Trocadero / 16th": {
+      "id": "trocadero-16th",
+      "slug": "trocadero-16th",
+      "tags": "Upscale · Quiet",
+      "desc": "Eiffel Tower views, Palais de Chaillot, museums. Quiet and affluent.",
+      "lat": 48.8633,
+      "lng": 2.2933
+    }
+  },
+  "lyon": {
+    "Vieux-Lyon": {
+      "id": "vieux-lyon",
+      "slug": "vieux-lyon",
+      "tags": "Renaissance · UNESCO",
+      "desc": "UNESCO World Heritage old town. Traboules, silk history, best bouchon restaurants.",
+      "lat": 45.7617,
+      "lng": 4.8267
+    },
+    "Presqu'ile": {
+      "id": "presqu-ile",
+      "slug": "presqu-ile",
+      "tags": "Central · Dining",
+      "desc": "Lyon's city centre peninsula. Place Bellecour, Opera, best restaurants and shopping."
+    },
+    "Croix-Rousse": {
+      "id": "croix-rousse",
+      "slug": "croix-rousse",
+      "tags": "Bohemian · Market",
+      "desc": "Silk workers hill. Sunday market, independent cafes, great views over the city.",
+      "lat": 45.7733,
+      "lng": 4.8333
+    },
+    "Confluence": {
+      "id": "confluence",
+      "slug": "confluence",
+      "tags": "Modern · Design",
+      "desc": "Regenerated confluence district. Design museum, waterfront architecture, young crowd.",
+      "lat": 45.7467,
+      "lng": 4.8233
+    }
+  },
+  "nice": {
+    "Vieux-Nice": {
+      "id": "vieux-nice",
+      "slug": "vieux-nice",
+      "tags": "Baroque · Market",
+      "desc": "Baroque old town. Cours Saleya flower market, Niçoise cuisine, very lively.",
+      "lat": 43.6967,
+      "lng": 7.2767
+    },
+    "Promenade des Anglais": {
+      "id": "promenade-des-anglais",
+      "slug": "promenade-des-anglais",
+      "tags": "Seafront · Grand",
+      "desc": "Famous seafront promenade. Belle Époque hotels, Mediterranean beach, palm trees.",
+      "lat": 43.695,
+      "lng": 7.265
+    },
+    "Cimiez": {
+      "id": "cimiez",
+      "slug": "cimiez",
+      "tags": "Residential · Museums",
+      "desc": "Upscale residential hill. Matisse Museum, Roman ruins, olive grove. Very quiet.",
+      "lat": 43.7167,
+      "lng": 7.2767
+    }
+  },
+  "bordeaux": {
+    "Saint-Pierre": {
+      "id": "saint-pierre",
+      "slug": "saint-pierre",
+      "tags": "Historic · Wine",
+      "desc": "Historic centre. Place de la Bourse, wine bars, restaurants. UNESCO World Heritage.",
+      "lat": 44.84,
+      "lng": -0.5733
+    },
+    "Chartrons": {
+      "id": "chartrons",
+      "slug": "chartrons",
+      "tags": "Wine · Design",
+      "desc": "Former wine merchants quarter. Antique dealers, wine bars, Sunday market.",
+      "lat": 44.8533,
+      "lng": -0.5733
+    },
+    "Saint-Michel": {
+      "id": "saint-michel",
+      "slug": "saint-michel",
+      "tags": "Multicultural · Market",
+      "desc": "Multicultural neighbourhood. Flea market, affordable restaurants, local life.",
+      "lat": 44.8333,
+      "lng": -0.5683
+    }
+  },
+  "marseille": {
+    "Le Panier": {
+      "id": "le-panier",
+      "slug": "le-panier",
+      "tags": "Oldest · Colourful",
+      "desc": "Oldest neighbourhood in France. MuCEM proximity, colourful streets, panoramic views.",
+      "lat": 43.2983,
+      "lng": 5.37
+    },
+    "Vieux-Port": {
+      "id": "vieux-port",
+      "slug": "vieux-port",
+      "tags": "Harbour · Seafood",
+      "desc": "Old port. Bouillabaisse restaurants, daily fish market, ferry to the Frioul islands.",
+      "lat": 43.295,
+      "lng": 5.375
+    },
+    "Endoume": {
+      "id": "endoume",
+      "slug": "endoume",
+      "tags": "Residential · Coastal",
+      "desc": "Residential near the coast. Local cafes, sea views, calmer than the busy port area.",
+      "lat": 43.2867,
+      "lng": 5.3617
+    }
+  },
+  "strasbourg": {
+    "Grande Ile": {
+      "id": "grande-ile",
+      "slug": "grande-ile",
+      "tags": "Alsatian · UNESCO",
+      "desc": "UNESCO island old town. Half-timbered houses, Christmas market capital, the Cathedral.",
+      "lat": 48.5817,
+      "lng": 7.7483
+    },
+    "Petite France": {
+      "id": "petite-france",
+      "slug": "petite-france",
+      "tags": "Tanneries · Canals",
+      "desc": "Former tanneries district. Most photogenic area, canals, winstub restaurants.",
+      "lat": 48.58,
+      "lng": 7.74
+    },
+    "Neudorf": {
+      "id": "neudorf",
+      "slug": "neudorf",
+      "tags": "Local · Affordable",
+      "desc": "Local residential neighbourhood. Affordable hotels, authentic Strasbourg everyday life.",
+      "lat": 48.5633,
+      "lng": 7.7617
+    }
+  },
+  "montpellier": {
+    "Ecusson": {
+      "id": "ecusson",
+      "slug": "ecusson",
+      "tags": "Medieval · Student",
+      "desc": "Medieval city centre. Place de la Comédie, student energy, excellent tapas and wine.",
+      "lat": 43.6117,
+      "lng": 3.8767
+    },
+    "Antigone": {
+      "id": "antigone",
+      "slug": "antigone",
+      "tags": "Modern · Architecture",
+      "desc": "Post-modern district. Interesting Bofill architecture, tram connections, business hotels.",
+      "lat": 43.6083,
+      "lng": 3.8867
+    },
+    "Beaux Arts": {
+      "id": "beaux-arts",
+      "slug": "beaux-arts",
+      "tags": "Residential · Parks",
+      "desc": "Residential near the botanical garden. Calm, local, good transport connections.",
+      "lat": 43.615,
+      "lng": 3.8817
+    }
+  },
+  "rome": {
+    "Trastevere": {
+      "id": "trastevere",
+      "slug": "trastevere",
+      "tags": "Atmospheric · Loud",
+      "desc": "Highest vibe in Rome. Medieval streets, ivy buildings, outdoor dining all evening.",
+      "lat": 41.8883,
+      "lng": 12.47
+    },
+    "Prati": {
+      "id": "prati",
+      "slug": "prati",
+      "tags": "Safe · Vatican",
+      "desc": "Best transit combining Vatican and city centre. Reliable restaurants, calm pace.",
+      "lat": 41.9067,
+      "lng": 12.4633
+    },
+    "Monti": {
+      "id": "monti",
+      "slug": "monti",
+      "tags": "Hip · Walkable",
+      "desc": "2.1x more artisan shops than Rome average. 7 min walk to the Colosseum.",
+      "lat": 41.895,
+      "lng": 12.4917
+    },
+    "Testaccio": {
+      "id": "testaccio",
+      "slug": "testaccio",
+      "tags": "Food · Authentic",
+      "desc": "Highest food score in Rome. Testaccio Market operating continuously since 1891.",
+      "lat": 41.8783,
+      "lng": 12.4767
+    },
+    "Parioli": {
+      "id": "parioli",
+      "slug": "parioli",
+      "tags": "Affluent · Safe",
+      "desc": "Highest safety in Rome. Villa Borghese on the doorstep.",
+      "lat": 41.9267,
+      "lng": 12.5
+    },
+    "Centro Storico": {
+      "id": "centro-storico",
+      "slug": "centro-storico",
+      "tags": "Iconic · Expensive",
+      "desc": "Pantheon, Piazza Navona. Five UNESCO sites within a 20-min walk.",
+      "lat": 41.8983,
+      "lng": 12.4767
+    }
+  },
+  "venice": {
+    "San Marco": {
+      "id": "san-marco",
+      "slug": "san-marco",
+      "tags": "Iconic · Unmissable",
+      "desc": "St Mark's Square, Doge's Palace, Rialto Bridge. Most touristy but unmissable.",
+      "lat": 45.4342,
+      "lng": 12.3388
+    },
+    "Dorsoduro": {
+      "id": "dorsoduro",
+      "slug": "dorsoduro",
+      "tags": "Galleries · Local",
+      "desc": "Accademia, Campo Santa Margherita. Most liveable neighbourhood in Venice.",
+      "lat": 45.4317,
+      "lng": 12.32
+    },
+    "Cannaregio": {
+      "id": "cannaregio",
+      "slug": "cannaregio",
+      "tags": "Jewish · Authentic",
+      "desc": "Largest sestiere. Jewish Ghetto, local life, fewer tourists, good restaurants.",
+      "lat": 45.4467,
+      "lng": 12.33
+    },
+    "Castello": {
+      "id": "castello",
+      "slug": "castello",
+      "tags": "Residential · Biennale",
+      "desc": "Quieter residential area. Arsenale, Biennale gardens, local bars.",
+      "lat": 45.4367,
+      "lng": 12.3567
+    },
+    "Lido": {
+      "id": "lido",
+      "slug": "lido",
+      "tags": "Beach · Film Festival",
+      "desc": "Beach island. Venice Film Festival, long sandy beach, quieter and more affordable.",
+      "lat": 45.4083,
+      "lng": 12.3633
+    }
+  },
+  "milan": {
+    "Brera": {
+      "id": "brera",
+      "slug": "brera",
+      "tags": "Art · Aperitivo",
+      "desc": "Art district. Brera Gallery, design boutiques, best aperitivo bars in Milan.",
+      "lat": 45.4733,
+      "lng": 9.1883
+    },
+    "Navigli": {
+      "id": "navigli",
+      "slug": "navigli",
+      "tags": "Canals · Nightlife",
+      "desc": "Canal district. Best nightlife in Milan, craft beer bars, Sunday antique market.",
+      "lat": 45.4533,
+      "lng": 9.1733
+    },
+    "Porta Venezia": {
+      "id": "porta-venezia",
+      "slug": "porta-venezia",
+      "tags": "Multicultural · Parks",
+      "desc": "Multicultural and LGBTQ+ area. Parks, diverse restaurants, Corso Buenos Aires shopping.",
+      "lat": 45.4717,
+      "lng": 9.21
+    },
+    "Duomo / Centro": {
+      "id": "duomo-centro",
+      "slug": "duomo-centro",
+      "tags": "Central · Shopping",
+      "desc": "Galleria Vittorio Emanuele, Duomo, La Scala. Business and tourist heart of Milan.",
+      "lat": 45.465,
+      "lng": 9.1883
+    },
+    "Isola / Garibaldi": {
+      "id": "isola-garibaldi",
+      "slug": "isola-garibaldi",
+      "tags": "Design · Emerging",
+      "desc": "Design district. Porta Nuova skyscrapers, Bosco Verticale, hip restaurants.",
+      "lat": 45.4867,
+      "lng": 9.1883
+    }
+  },
+  "naples": {
+    "Centro Storico": {
+      "id": "centro-storico",
+      "slug": "centro-storico",
+      "tags": "UNESCO · Pizza",
+      "desc": "UNESCO World Heritage. Best pizza in the world. Vibrant, chaotic, incredible energy.",
+      "lat": 40.8533,
+      "lng": 14.2617
+    },
+    "Chiaia": {
+      "id": "chiaia",
+      "slug": "chiaia",
+      "tags": "Elegant · Seafront",
+      "desc": "Upscale seafront neighbourhood. Castel dell'Ovo, Lungomare, designer shops.",
+      "lat": 40.8367,
+      "lng": 14.2433
+    },
+    "Posillipo": {
+      "id": "posillipo",
+      "slug": "posillipo",
+      "tags": "Panoramic · Quiet",
+      "desc": "Panoramic hilltop area. Villas, sea views, local seafood restaurants. Very peaceful.",
+      "lat": 40.8133,
+      "lng": 14.2133
+    },
+    "Spaccanapoli": {
+      "id": "spaccanapoli",
+      "slug": "spaccanapoli",
+      "tags": "Street Food · Raw",
+      "desc": "The long straight street cutting Naples. Street food, cloisters, intense local life.",
+      "lat": 40.85,
+      "lng": 14.2567
+    }
+  },
+  "florence": {
+    "Oltrarno": {
+      "id": "oltrarno",
+      "slug": "oltrarno",
+      "tags": "Artisan · Authentic",
+      "desc": "South of the Arno. Artisan workshops, Pitti Palace, best local restaurants in Florence.",
+      "lat": 43.7633,
+      "lng": 11.2467
+    },
+    "Santa Croce": {
+      "id": "santa-croce",
+      "slug": "santa-croce",
+      "tags": "Historic · Vibrant",
+      "desc": "Basilica of Santa Croce, student bars, best nightlife in Florence.",
+      "lat": 43.7683,
+      "lng": 11.2633
+    },
+    "Duomo / Centro": {
+      "id": "duomo-centro",
+      "slug": "duomo-centro",
+      "tags": "Iconic · Touristy",
+      "desc": "The Duomo, Uffizi, Piazza della Signoria. Historic heart, expensive but unmissable.",
+      "lat": 43.7733,
+      "lng": 11.2567
+    },
+    "San Lorenzo": {
+      "id": "san-lorenzo",
+      "slug": "san-lorenzo",
+      "tags": "Market · Local",
+      "desc": "Mercato Centrale, leather market, local trattorias. More authentic than Duomo area.",
+      "lat": 43.7767,
+      "lng": 11.2533
+    },
+    "Santa Maria Novella": {
+      "id": "santa-maria-novella",
+      "slug": "santa-maria-novella",
+      "tags": "Transport · Central",
+      "desc": "Train station area. Good transport hub, mix of budget and mid-range hotels.",
+      "lat": 43.775,
+      "lng": 11.2483
+    }
+  },
+  "bologna": {
+    "Centro / Quadrilatero": {
+      "id": "centro-quadrilatero",
+      "slug": "centro-quadrilatero",
+      "tags": "Arcades · Foodie",
+      "desc": "Portico arcades, Quadrilatero food market. Ragù birthplace. Best food city in Italy.",
+      "lat": 44.495,
+      "lng": 11.34
+    },
+    "Bolognina": {
+      "id": "bolognina",
+      "slug": "bolognina",
+      "tags": "Student · Affordable",
+      "desc": "Student neighbourhood north of the station. Cheap eats, bars, young crowd.",
+      "lat": 44.5083,
+      "lng": 11.34
+    },
+    "Santo Stefano": {
+      "id": "santo-stefano",
+      "slug": "santo-stefano",
+      "tags": "Basilicas · Quiet",
+      "desc": "Seven churches complex, antique shops, residential calm. Beautiful and local.",
+      "lat": 44.4933,
+      "lng": 11.3467
+    }
+  },
+  "turin": {
+    "Quadrilatero Romano": {
+      "id": "quadrilatero-romano",
+      "slug": "quadrilatero-romano",
+      "tags": "Baroque · Aperitivo",
+      "desc": "Turin baroque old town. Best aperitivo in Italy, Porta Palazzo market, cafes.",
+      "lat": 45.0733,
+      "lng": 7.6817
+    },
+    "Crocetta": {
+      "id": "crocetta",
+      "slug": "crocetta",
+      "tags": "Upscale · Residential",
+      "desc": "Upscale residential. Egyptian Museum nearby, calm streets, good restaurants.",
+      "lat": 45.065,
+      "lng": 7.6717
+    },
+    "San Salvario": {
+      "id": "san-salvario",
+      "slug": "san-salvario",
+      "tags": "Multicultural · Bars",
+      "desc": "Multicultural neighbourhood. Young crowd, bars, street food, lively evenings.",
+      "lat": 45.0583,
+      "lng": 7.6817
+    }
+  },
+  "verona": {
+    "Citta Antica": {
+      "id": "citta-antica",
+      "slug": "citta-antica",
+      "tags": "Romeo · UNESCO",
+      "desc": "UNESCO listed. Juliet's balcony, the Arena, Piazza delle Erbe. Compact and beautiful.",
+      "lat": 45.4417,
+      "lng": 10.9933
+    },
+    "Veronetta": {
+      "id": "veronetta",
+      "slug": "veronetta",
+      "tags": "Student · Local",
+      "desc": "Student neighbourhood across the Adige. Bars, local trattorias, university life.",
+      "lat": 45.4433,
+      "lng": 10.9983
+    }
+  },
+  "palermo": {
+    "La Kalsa": {
+      "id": "la-kalsa",
+      "slug": "la-kalsa",
+      "tags": "Arab-Norman · Market",
+      "desc": "Palermo historic centre. Arab-Norman architecture, Ballarò market, street food.",
+      "lat": 38.1133,
+      "lng": 13.3683
+    },
+    "Mondello": {
+      "id": "mondello",
+      "slug": "mondello",
+      "tags": "Beach · Local",
+      "desc": "Palermo beach resort. Art Nouveau villas, local families, seafood restaurants.",
+      "lat": 38.2167,
+      "lng": 13.34
+    }
+  },
+  "berlin": {
+    "Mitte": {
+      "id": "mitte",
+      "slug": "mitte",
+      "tags": "Historic · Central",
+      "desc": "Museum Island, Brandenburg Gate. Best transit in Berlin.",
+      "lat": 52.52,
+      "lng": 13.405
+    },
+    "Prenzlauer Berg": {
+      "id": "prenzlauer-berg",
+      "slug": "prenzlauer-berg",
+      "tags": "Trendy · Family",
+      "desc": "Strollers and cafes. Young families, great brunch scene, Sunday Mauerpark market.",
+      "lat": 52.5383,
+      "lng": 13.42
+    },
+    "Kreuzberg": {
+      "id": "kreuzberg",
+      "slug": "kreuzberg",
+      "tags": "Multicultural · Nightlife",
+      "desc": "Most diverse Berlin neighbourhood. Best nightlife in Europe.",
+      "lat": 52.4983,
+      "lng": 13.4033
+    },
+    "Friedrichshain": {
+      "id": "friedrichshain",
+      "slug": "friedrichshain",
+      "tags": "Alternative · Young",
+      "desc": "East Berlin vibes, RAW-Gelände. Cheapest creative neighbourhood.",
+      "lat": 52.515,
+      "lng": 13.4533
+    },
+    "Schoneberg": {
+      "id": "schoneberg",
+      "slug": "schoneberg",
+      "tags": "LGBTQ+ · Local",
+      "desc": "Historic LGBTQ+ district. Quiet by day, lively by night.",
+      "lat": 52.4883,
+      "lng": 13.3567
+    },
+    "Charlottenburg": {
+      "id": "charlottenburg",
+      "slug": "charlottenburg",
+      "tags": "Upscale · Shopping",
+      "desc": "Kurfürstendamm, Berlin Palace, KaDeWe department store.",
+      "lat": 52.515,
+      "lng": 13.2967
+    },
+    "Neukolln": {
+      "id": "neukolln",
+      "slug": "neukolln",
+      "tags": "Hipster · Multicultural",
+      "desc": "Berlin's fastest-changing neighbourhood. Affordable, multicultural, arts scene.",
+      "lat": 52.4817,
+      "lng": 13.4367
+    }
+  },
+  "munich": {
+    "Altstadt / Marienplatz": {
+      "id": "altstadt-marienplatz",
+      "slug": "altstadt-marienplatz",
+      "tags": "Beer Gardens · Central",
+      "desc": "City centre. Marienplatz, Hofbräuhaus, Viktualienmarkt. Most expensive area.",
+      "lat": 48.1367,
+      "lng": 11.575
+    },
+    "Schwabing": {
+      "id": "schwabing",
+      "slug": "schwabing",
+      "tags": "Bohemian · English Garden",
+      "desc": "Munich's bohemian neighbourhood. English Garden, university, cafes, art galleries.",
+      "lat": 48.1567,
+      "lng": 11.58
+    },
+    "Glockenbachviertel": {
+      "id": "glockenbachviertel",
+      "slug": "glockenbachviertel",
+      "tags": "LGBTQ+ · Trendy",
+      "desc": "Munich's trendiest neighbourhood. LGBTQ+ friendly, great bars, best brunch culture.",
+      "lat": 48.1233,
+      "lng": 11.5683
+    },
+    "Maxvorstadt": {
+      "id": "maxvorstadt",
+      "slug": "maxvorstadt",
+      "tags": "Museums · Academic",
+      "desc": "Museum Quarter. Three Pinakotheken, university, wide streets. Cultural heart.",
+      "lat": 48.1483,
+      "lng": 11.5633
+    },
+    "Haidhausen": {
+      "id": "haidhausen",
+      "slug": "haidhausen",
+      "tags": "Families · Local",
+      "desc": "Residential east of centre. Beer gardens, relaxed neighbourhood, good schools.",
+      "lat": 48.1283,
+      "lng": 11.6
+    },
+    "Giesing": {
+      "id": "giesing",
+      "slug": "giesing",
+      "tags": "Affordable · Authentic",
+      "desc": "Working class neighbourhood. Football culture, cheap beer, genuine Munich life.",
+      "lat": 48.11,
+      "lng": 11.5917
+    }
+  },
+  "hamburg": {
+    "Speicherstadt": {
+      "id": "speicherstadt",
+      "slug": "speicherstadt",
+      "tags": "Warehouse · UNESCO",
+      "desc": "UNESCO warehouse district. Miniatur Wunderland, Elbphilharmonie, harbour views.",
+      "lat": 53.5433,
+      "lng": 9.9933
+    },
+    "Altona": {
+      "id": "altona",
+      "slug": "altona",
+      "tags": "Multicultural · Vibrant",
+      "desc": "Most diverse Hamburg neighbourhood. Fischmarkt, lively nightlife, great food.",
+      "lat": 53.55,
+      "lng": 9.935
+    },
+    "Sternschanze": {
+      "id": "sternschanze",
+      "slug": "sternschanze",
+      "tags": "Alternative · Bars",
+      "desc": "Hamburg's alternative district. Rote Flora, independent bars, Sunday market.",
+      "lat": 53.5617,
+      "lng": 9.9617
+    },
+    "Eimsbüttel": {
+      "id": "eimsb-ttel",
+      "slug": "eimsb-ttel",
+      "tags": "Families · Cafes",
+      "desc": "Upscale residential. Great for families, coffee culture, independent shops.",
+      "lat": 53.5717,
+      "lng": 9.9567
+    },
+    "St. Pauli": {
+      "id": "st-pauli",
+      "slug": "st-pauli",
+      "tags": "Reeperbahn · Nightlife",
+      "desc": "Hamburg nightlife quarter. Reeperbahn, music clubs. Not for families.",
+      "lat": 53.5483,
+      "lng": 9.9617
+    }
+  },
+  "cologne": {
+    "Altstadt": {
+      "id": "altstadt",
+      "slug": "altstadt",
+      "tags": "Cathedral · Riverside",
+      "desc": "Old town by the Rhine. Cologne Cathedral, Hohenzollern Bridge. Very walkable.",
+      "lat": 50.9367,
+      "lng": 6.96
+    },
+    "Belgisches Viertel": {
+      "id": "belgisches-viertel",
+      "slug": "belgisches-viertel",
+      "tags": "Boutiques · Cafes",
+      "desc": "Belgian Quarter. Independent boutiques, cafes, street art, young professionals.",
+      "lat": 50.9467,
+      "lng": 6.9433
+    },
+    "Ehrenfeld": {
+      "id": "ehrenfeld",
+      "slug": "ehrenfeld",
+      "tags": "Creative · Multicultural",
+      "desc": "Creative district. Street art, clubs, multicultural restaurants, growing fast.",
+      "lat": 50.9533,
+      "lng": 6.9233
+    }
+  },
+  "frankfurt": {
+    "Sachsenhausen": {
+      "id": "sachsenhausen",
+      "slug": "sachsenhausen",
+      "tags": "Apple Wine · Riverside",
+      "desc": "Apple wine district. Ebbelwei taverns, riverside museums, charming lanes.",
+      "lat": 50.0983,
+      "lng": 8.6867
+    },
+    "Innenstadt": {
+      "id": "innenstadt",
+      "slug": "innenstadt",
+      "tags": "Business · Shopping",
+      "desc": "City centre. Römerberg, Zeil shopping, banking towers. Business-dominated.",
+      "lat": 50.1117,
+      "lng": 8.6817
+    },
+    "Bornheim": {
+      "id": "bornheim",
+      "slug": "bornheim",
+      "tags": "Local · Authentic",
+      "desc": "Local residential. Berger Strasse, authentic Frankfurt life, good restaurants.",
+      "lat": 50.12,
+      "lng": 8.71
+    }
+  },
+  "dresden": {
+    "Altstadt": {
+      "id": "altstadt",
+      "slug": "altstadt",
+      "tags": "Baroque · Reconstructed",
+      "desc": "Rebuilt baroque old town. Semperoper, Frauenkirche, Zwinger. Stunning.",
+      "lat": 51.05,
+      "lng": 13.7383
+    },
+    "Neustadt": {
+      "id": "neustadt",
+      "slug": "neustadt",
+      "tags": "Alternative · Bars",
+      "desc": "New town alternative scene. Best nightlife in Dresden, street art, young crowd.",
+      "lat": 51.06,
+      "lng": 13.7367
+    },
+    "Loschwitz": {
+      "id": "loschwitz",
+      "slug": "loschwitz",
+      "tags": "Vineyard · Views",
+      "desc": "Hillside vineyards above the Elbe. Funicular railway, wine, unique riverside views.",
+      "lat": 51.0533,
+      "lng": 13.8083
+    }
+  },
+  "düsseldorf": {
+    "Altstadt": {
+      "id": "altstadt",
+      "slug": "altstadt",
+      "tags": "Chapel Bridge · Lakes",
+      "desc": "Chapel Bridge, water towers. Most photographed Swiss city.",
+      "lat": 51.2267,
+      "lng": 6.7733
+    },
+    "Medienhafen": {
+      "id": "medienhafen",
+      "slug": "medienhafen",
+      "tags": "Design · Architecture",
+      "desc": "Media harbour. Frank Gehry buildings, design restaurants, business crowd.",
+      "lat": 51.2133,
+      "lng": 6.765
+    }
+  },
+  "stuttgart": {
+    "Mitte": {
+      "id": "mitte",
+      "slug": "mitte",
+      "tags": "Mercedes · Shops",
+      "desc": "City centre. Mercedes-Benz Museum access, shopping, modern architecture.",
+      "lat": 48.7783,
+      "lng": 9.1783
+    },
+    "West": {
+      "id": "west",
+      "slug": "west",
+      "tags": "Multicultural · Local",
+      "desc": "Multicultural neighbourhood west of centre. Affordable, diverse restaurants.",
+      "lat": 48.7767,
+      "lng": 9.165
+    }
+  },
+  "vienna": {
+    "1st District": {
+      "id": "1st-district",
+      "slug": "1st-district",
+      "tags": "Imperial · Historic",
+      "desc": "Hofburg, St Stephen's Cathedral, Opera House. UNESCO World Heritage.",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "Naschmarkt / 5th": {
+      "id": "naschmarkt-5th",
+      "slug": "naschmarkt-5th",
+      "tags": "Market · Foodie",
+      "desc": "Naschmarkt food market, theatre district, multicultural restaurants.",
+      "lat": 48.1983,
+      "lng": 16.3617
+    },
+    "Neubau / 7th": {
+      "id": "neubau-7th",
+      "slug": "neubau-7th",
+      "tags": "Design · Creative",
+      "desc": "Design district. Independent shops, galleries, best coffee houses.",
+      "lat": 48.2033,
+      "lng": 16.3517
+    },
+    "Prater / 2nd": {
+      "id": "prater-2nd",
+      "slug": "prater-2nd",
+      "tags": "Park · Local",
+      "desc": "Prater park, Giant Ferris wheel. Affordable and spacious.",
+      "lat": 48.215,
+      "lng": 16.4067
+    },
+    "Alsergrund / 9th": {
+      "id": "alsergrund-9th",
+      "slug": "alsergrund-9th",
+      "tags": "Academic · Quiet",
+      "desc": "University of Vienna, Freud Museum. Quiet and academic.",
+      "lat": 48.2233,
+      "lng": 16.3583
+    },
+    "Mariahilf / 6th": {
+      "id": "mariahilf-6th",
+      "slug": "mariahilf-6th",
+      "tags": "Shopping · Lively",
+      "desc": "Mariahilfer Strasse main shopping street. Lively, central, good value.",
+      "lat": 48.1967,
+      "lng": 16.3567
+    }
+  },
+  "salzburg": {
+    "Altstadt": {
+      "id": "altstadt",
+      "slug": "altstadt",
+      "tags": "Mozart · UNESCO",
+      "desc": "UNESCO old town. Mozart's birthplace, Hohensalzburg Fortress, Festival staging.",
+      "lat": 47.7983,
+      "lng": 13.0467
+    },
+    "Neustadt": {
+      "id": "neustadt",
+      "slug": "neustadt",
+      "tags": "Local · Modern",
+      "desc": "Modern new town across the Salzach. Local shops, affordable hotels, good transit.",
+      "lat": 47.8033,
+      "lng": 13.0383
+    },
+    "Mulln": {
+      "id": "mulln",
+      "slug": "mulln",
+      "tags": "Student · Authentic",
+      "desc": "Student neighbourhood. Augustinerbräu beer hall, local life, brewery atmosphere.",
+      "lat": 47.7983,
+      "lng": 13.0317
+    }
+  },
+  "graz": {
+    "Altstadt": {
+      "id": "altstadt",
+      "slug": "altstadt",
+      "tags": "UNESCO · Schlossberg",
+      "desc": "UNESCO old town. Schlossberg hill, Hauptplatz, relaxed second city of Austria.",
+      "lat": 47.0733,
+      "lng": 15.4417
+    },
+    "Lend": {
+      "id": "lend",
+      "slug": "lend",
+      "tags": "Creative · Multicultural",
+      "desc": "Creative multicultural district. Farmers market, design studios, bars.",
+      "lat": 47.0717,
+      "lng": 15.4317
+    }
+  },
+  "innsbruck": {
+    "Altstadt": {
+      "id": "altstadt",
+      "slug": "altstadt",
+      "tags": "Alpine · Historic",
+      "desc": "Alpine city old town. Maria-Theresien-Strasse, Golden Roof, mountain backdrop.",
+      "lat": 47.2683,
+      "lng": 11.3933
+    },
+    "Wilten": {
+      "id": "wilten",
+      "slug": "wilten",
+      "tags": "University · Affordable",
+      "desc": "Residential near university. Bergisel ski jump, student bars, affordable.",
+      "lat": 47.26,
+      "lng": 11.3967
+    }
+  },
+  "zurich": {
+    "Altstadt / City": {
+      "id": "altstadt-city",
+      "slug": "altstadt-city",
+      "tags": "Finance · Historic",
+      "desc": "Historic centre. Bahnhofstrasse shopping, Grossmünster, Lake Zurich. Expensive.",
+      "lat": 47.3767,
+      "lng": 8.5417
+    },
+    "Zürich West": {
+      "id": "z-rich-west",
+      "slug": "z-rich-west",
+      "tags": "Creative · Industrial",
+      "desc": "Converted industrial district. Im Viadukt, clubs, design restaurants.",
+      "lat": 47.3817,
+      "lng": 8.5167
+    },
+    "Niederdorf": {
+      "id": "niederdorf",
+      "slug": "niederdorf",
+      "tags": "Old Town · Nightlife",
+      "desc": "Old town east bank. Pubs, fondue restaurants, nightlife, very walkable.",
+      "lat": 47.375,
+      "lng": 8.545
+    },
+    "Seefeld": {
+      "id": "seefeld",
+      "slug": "seefeld",
+      "tags": "Lake · Elegant",
+      "desc": "Upscale lakeside. Elegant cafes, bathing spots, affluent residential.",
+      "lat": 47.3633,
+      "lng": 8.5567
+    }
+  },
+  "geneva": {
+    "Vieille Ville": {
+      "id": "vieille-ville",
+      "slug": "vieille-ville",
+      "tags": "UN · Calvin",
+      "desc": "Old town. St Peter's Cathedral, UN palaces nearby, international feel.",
+      "lat": 46.2017,
+      "lng": 6.1467
+    },
+    "Eaux-Vives": {
+      "id": "eaux-vives",
+      "slug": "eaux-vives",
+      "tags": "Lakeside · Local",
+      "desc": "Lakeside residential. Jet d'Eau views, local restaurants, less touristy.",
+      "lat": 46.2033,
+      "lng": 6.1633
+    },
+    "Carouge": {
+      "id": "carouge",
+      "slug": "carouge",
+      "tags": "Sardinian · Bohemian",
+      "desc": "Historic Sardinian-style suburb. Artisan workshops, cafes, Saturday market.",
+      "lat": 46.1833,
+      "lng": 6.1417
+    }
+  },
+  "lucerne": {
+    "Altstadt": {
+      "id": "altstadt",
+      "slug": "altstadt",
+      "tags": "Chapel Bridge · Lakes",
+      "desc": "Chapel Bridge, water towers. Most photographed Swiss city.",
+      "lat": 47.0517,
+      "lng": 8.3083
+    },
+    "Neustadt": {
+      "id": "neustadt",
+      "slug": "neustadt",
+      "tags": "Modern · Station",
+      "desc": "Modern area around station. Larger hotels, good transit, shopping.",
+      "lat": 47.0483,
+      "lng": 8.3117
+    }
+  },
+  "basel": {
+    "Grossbasel": {
+      "id": "grossbasel",
+      "slug": "grossbasel",
+      "tags": "Art Basel · Museums",
+      "desc": "Art Basel home. 40+ museums, Rhine crossing. Art and culture capital of Switzerland.",
+      "lat": 47.5583,
+      "lng": 7.5883
+    },
+    "Kleinbasel": {
+      "id": "kleinbasel",
+      "slug": "kleinbasel",
+      "tags": "Local · Multicultural",
+      "desc": "Right-bank local neighbourhood. More affordable, diverse restaurants, Rhine baths.",
+      "lat": 47.5633,
+      "lng": 7.5967
+    }
+  },
+  "interlaken": {
+    "West": {
+      "id": "west",
+      "slug": "west",
+      "tags": "Adventure · Jungfrau",
+      "desc": "Adventure sports base. Jungfrau access, paragliding, bungee jumping hub.",
+      "lat": 46.6867,
+      "lng": 7.8583
+    },
+    "East": {
+      "id": "east",
+      "slug": "east",
+      "tags": "Lake · Quieter",
+      "desc": "Quieter east side near Lake Brienz. Cheaper, more local, boat access.",
+      "lat": 46.6883,
+      "lng": 7.8733
+    }
+  },
+  "amsterdam": {
+    "Jordaan": {
+      "id": "jordaan",
+      "slug": "jordaan",
+      "tags": "Galleries · Canals",
+      "desc": "2.8x more art galleries than Amsterdam average. The city's best all-rounder.",
+      "lat": 52.3733,
+      "lng": 4.8817
+    },
+    "De Pijp": {
+      "id": "de-pijp",
+      "slug": "de-pijp",
+      "tags": "Vibrant · Diverse",
+      "desc": "Albert Cuyp Market, Europe's largest outdoor market. Best food diversity.",
+      "lat": 52.3533,
+      "lng": 4.8983
+    },
+    "Centrum": {
+      "id": "centrum",
+      "slug": "centrum",
+      "tags": "Historic · Transit",
+      "desc": "Anne Frank House, canal ring. Highest transit in Amsterdam.",
+      "lat": 52.3733,
+      "lng": 4.8967
+    },
+    "Oud-West": {
+      "id": "oud-west",
+      "slug": "oud-west",
+      "tags": "Quiet · Family",
+      "desc": "Quiet streets with above-average walkability. Vondelpark at its edge.",
+      "lat": 52.3667,
+      "lng": 4.8733
+    },
+    "Oost": {
+      "id": "oost",
+      "slug": "oost",
+      "tags": "Diverse · Affordable",
+      "desc": "Most affordable near the centre. 40% lower rates than Jordaan.",
+      "lat": 52.3617,
+      "lng": 4.9333
+    }
+  },
+  "rotterdam": {
+    "Witte de Withstraat": {
+      "id": "witte-de-withstraat",
+      "slug": "witte-de-withstraat",
+      "tags": "Architecture · Bars",
+      "desc": "Most vibrant street in Rotterdam. Cube Houses, bars, restaurants, culture.",
+      "lat": 51.9183,
+      "lng": 4.4817
+    },
+    "Delfshaven": {
+      "id": "delfshaven",
+      "slug": "delfshaven",
+      "tags": "Historic · Local",
+      "desc": "Only surviving historic district. Pilgrim Fathers departure point, windmill.",
+      "lat": 51.9117,
+      "lng": 4.4617
+    },
+    "Katendrecht": {
+      "id": "katendrecht",
+      "slug": "katendrecht",
+      "tags": "Foodie · Regenerated",
+      "desc": "Former Chinese neighbourhood now food hotspot. SS Rotterdam hotel, markets.",
+      "lat": 51.905,
+      "lng": 4.4833
+    }
+  },
+  "utrecht": {
+    "Binnenstad": {
+      "id": "binnenstad",
+      "slug": "binnenstad",
+      "tags": "Canals · University",
+      "desc": "Canal city centre. Dom Tower, wharf cellars, university. Smaller Amsterdam.",
+      "lat": 52.0917,
+      "lng": 5.1233
+    },
+    "Lombok": {
+      "id": "lombok",
+      "slug": "lombok",
+      "tags": "Multicultural · Affordable",
+      "desc": "Multicultural neighbourhood. Moroccan and Turkish shops, affordable restaurants.",
+      "lat": 52.0883,
+      "lng": 5.105
+    }
+  },
+  "brussels": {
+    "Ixelles / Elsene": {
+      "id": "ixelles-elsene",
+      "slug": "ixelles-elsene",
+      "tags": "Cafes · Embassies",
+      "desc": "Most pleasant Brussels neighbourhood. EU quarter nearby, Place Flagey, cafes.",
+      "lat": 50.8283,
+      "lng": 4.3733
+    },
+    "Saint-Gilles": {
+      "id": "saint-gilles",
+      "slug": "saint-gilles",
+      "tags": "Art Nouveau · Local",
+      "desc": "Art Nouveau architecture, multicultural restaurants, Marolles flea market.",
+      "lat": 50.8267,
+      "lng": 4.35
+    },
+    "Grand Place / Centre": {
+      "id": "grand-place-centre",
+      "slug": "grand-place-centre",
+      "tags": "Chocolate · Beer",
+      "desc": "World's most beautiful square. Grand Place, chocolate shops, Belgian beer.",
+      "lat": 50.8467,
+      "lng": 4.3517
+    },
+    "Laeken": {
+      "id": "laeken",
+      "slug": "laeken",
+      "tags": "Royal · Parks",
+      "desc": "Royal palace, Atomium, Brupark. Family-friendly, spacious, park access.",
+      "lat": 50.8733,
+      "lng": 4.3533
+    }
+  },
+  "bruges": {
+    "Historium / Markt": {
+      "id": "historium-markt",
+      "slug": "historium-markt",
+      "tags": "Medieval · Canals",
+      "desc": "UNESCO medieval heart. Belfort, canals, chocolate shops. Most visited Belgium.",
+      "lat": 51.2083,
+      "lng": 3.2233
+    },
+    "Sint-Anna": {
+      "id": "sint-anna",
+      "slug": "sint-anna",
+      "tags": "Quieter · Local",
+      "desc": "Quieter residential area east of centre. Windmills, local cafes, fewer crowds.",
+      "lat": 51.2117,
+      "lng": 3.23
+    }
+  },
+  "ghent": {
+    "Patershol": {
+      "id": "patershol",
+      "slug": "patershol",
+      "tags": "Restaurants · Cobbled",
+      "desc": "Cobblestone restaurant quarter. Ghent's finest restaurants, waterzooi birthplace.",
+      "lat": 51.0583,
+      "lng": 3.7183
+    },
+    "Graslei / Korenlei": {
+      "id": "graslei-korenlei",
+      "slug": "graslei-korenlei",
+      "tags": "Guildhalls · Waterfront",
+      "desc": "Medieval guildhall waterfront. Ghent's most beautiful view, student cafes.",
+      "lat": 51.0533,
+      "lng": 3.7217
+    },
+    "Sint-Jacobs": {
+      "id": "sint-jacobs",
+      "slug": "sint-jacobs",
+      "tags": "Flea Market · Local",
+      "desc": "Antique and flea market neighbourhood. Local bars, affordable, authentic Ghent.",
+      "lat": 51.0583,
+      "lng": 3.7233
+    }
+  },
+  "antwerp": {
+    "Historisch Centrum": {
+      "id": "historisch-centrum",
+      "slug": "historisch-centrum",
+      "tags": "Diamonds · Cathedral",
+      "desc": "Diamond quarter, Our Lady Cathedral, Grote Markt. Fashion and culture hub.",
+      "lat": 51.2217,
+      "lng": 4.4
+    },
+    "Zurenborg": {
+      "id": "zurenborg",
+      "slug": "zurenborg",
+      "tags": "Art Nouveau · Bourgeois",
+      "desc": "Art Nouveau district. Belle Époque mansions, local restaurants, Cogels-Osylei.",
+      "lat": 51.2067,
+      "lng": 4.4233
+    },
+    "t'Schipperskwartier": {
+      "id": "t-schipperskwartier",
+      "slug": "t-schipperskwartier",
+      "tags": "Trendy · Regenerated",
+      "desc": "Former red light district now trendy. Bars, restaurants, young creative crowd in Antwerp."
+    }
+  },
+  "london": {
+    "Covent Garden / Soho": {
+      "id": "covent-garden-soho",
+      "slug": "covent-garden-soho",
+      "tags": "Theatre · Central",
+      "desc": "West End, theatres, restaurants. Best transit in London.",
+      "lat": 51.5133,
+      "lng": -0.1233
+    },
+    "South Bank / Southwark": {
+      "id": "south-bank-southwark",
+      "slug": "south-bank-southwark",
+      "tags": "Cultural · Waterfront",
+      "desc": "Tate Modern, Borough Market, Shakespeare Globe.",
+      "lat": 51.5033,
+      "lng": -0.0983
+    },
+    "Shoreditch / East End": {
+      "id": "shoreditch-east-end",
+      "slug": "shoreditch-east-end",
+      "tags": "Creative · Bars",
+      "desc": "Street art, tech startups, best bar scene in London.",
+      "lat": 51.5233,
+      "lng": -0.0767
+    },
+    "Notting Hill": {
+      "id": "notting-hill",
+      "slug": "notting-hill",
+      "tags": "Market · Charming",
+      "desc": "Portobello Road Market, pastel houses, affluent.",
+      "lat": 51.5117,
+      "lng": -0.2017
+    },
+    "South Kensington": {
+      "id": "south-kensington",
+      "slug": "south-kensington",
+      "tags": "Museums · Upscale",
+      "desc": "Natural History Museum, V and A, Science Museum cluster.",
+      "lat": 51.4933,
+      "lng": -0.1767
+    },
+    "Camden": {
+      "id": "camden",
+      "slug": "camden",
+      "tags": "Alternative · Market",
+      "desc": "Camden Market, rock venues, canal. Alternative scene.",
+      "lat": 51.54,
+      "lng": -0.1433
+    },
+    "Greenwich": {
+      "id": "greenwich",
+      "slug": "greenwich",
+      "tags": "Maritime · Family",
+      "desc": "Cutty Sark, Maritime Museum, park with Meridian Line.",
+      "lat": 51.4817,
+      "lng": -0.0083
+    },
+    "Islington": {
+      "id": "islington",
+      "slug": "islington",
+      "tags": "Local · Pubs",
+      "desc": "Upper Street, pubs, theatres, farmers market.",
+      "lat": 51.5367,
+      "lng": -0.1033
+    }
+  },
+  "edinburgh": {
+    "Old Town": {
+      "id": "old-town",
+      "slug": "old-town",
+      "tags": "Castle · Medieval",
+      "desc": "Edinburgh Castle, Royal Mile, Grassmarket. Medieval UNESCO city in one compact area.",
+      "lat": 55.9483,
+      "lng": -3.19
+    },
+    "New Town": {
+      "id": "new-town",
+      "slug": "new-town",
+      "tags": "Georgian · Elegant",
+      "desc": "UNESCO Georgian grid. Princes Street, Charlotte Square, grand architecture.",
+      "lat": 55.955,
+      "lng": -3.2
+    },
+    "Leith": {
+      "id": "leith",
+      "slug": "leith",
+      "tags": "Waterfront · Foodie",
+      "desc": "Regenerated port area. Best restaurants in Edinburgh, relaxed local atmosphere.",
+      "lat": 55.9783,
+      "lng": -3.1733
+    },
+    "Bruntsfield": {
+      "id": "bruntsfield",
+      "slug": "bruntsfield",
+      "tags": "Residential · Village",
+      "desc": "Southside village. Independent shops, cafes, Bruntsfield Links golf and green.",
+      "lat": 55.9383,
+      "lng": -3.205
+    },
+    "Stockbridge": {
+      "id": "stockbridge",
+      "slug": "stockbridge",
+      "tags": "Village · Market",
+      "desc": "Charming village feel. Sunday market, independent shops, Water of Leith walkway.",
+      "lat": 55.9567,
+      "lng": -3.2133
+    }
+  },
+  "manchester": {
+    "Northern Quarter": {
+      "id": "northern-quarter",
+      "slug": "northern-quarter",
+      "tags": "Creative · Bars",
+      "desc": "Manchester's Northern Quarter. Independent bars, record shops, street art, best nightlife.",
+      "lat": 53.4833,
+      "lng": -2.2367
+    },
+    "Ancoats": {
+      "id": "ancoats",
+      "slug": "ancoats",
+      "tags": "Industrial · Trendy",
+      "desc": "Victorian mills converted. Best restaurants in Manchester, emerging food destination.",
+      "lat": 53.4817,
+      "lng": -2.2217
+    },
+    "Didsbury": {
+      "id": "didsbury",
+      "slug": "didsbury",
+      "tags": "Village · Families",
+      "desc": "Village neighbourhood south of city. Good schools, cafes, parks, very safe.",
+      "lat": 53.4133,
+      "lng": -2.2333
+    },
+    "City Centre": {
+      "id": "city-centre",
+      "slug": "city-centre",
+      "tags": "Shopping · Transit",
+      "desc": "City centre. Arndale shopping, Piccadilly Gardens, large hotels, all transport.",
+      "lat": 53.4808,
+      "lng": -2.2426
+    }
+  },
+  "liverpool": {
+    "Georgian Quarter": {
+      "id": "georgian-quarter",
+      "slug": "georgian-quarter",
+      "tags": "Beatles · Museums",
+      "desc": "Liverpool Georgian area. Albert Dock, Beatles Story, Tate Liverpool all nearby.",
+      "lat": 53.4017,
+      "lng": -2.9783
+    },
+    "Ropewalks": {
+      "id": "ropewalks",
+      "slug": "ropewalks",
+      "tags": "Nightlife · Arts",
+      "desc": "Arts quarter and nightlife. Concert Square, independent shops, student crowd.",
+      "lat": 53.4,
+      "lng": -2.9817
+    },
+    "Baltic Triangle": {
+      "id": "baltic-triangle",
+      "slug": "baltic-triangle",
+      "tags": "Creative · Regenerated",
+      "desc": "Fast-growing creative hub. Street art, independent businesses, music venues.",
+      "lat": 53.3967,
+      "lng": -2.98
+    }
+  },
+  "bath": {
+    "City Centre": {
+      "id": "city-centre",
+      "slug": "city-centre",
+      "tags": "Roman · UNESCO",
+      "desc": "UNESCO Georgian city. Roman Baths, Royal Crescent, Pump Room. Very touristy.",
+      "lat": 51.3817,
+      "lng": -2.36
+    },
+    "Widcombe": {
+      "id": "widcombe",
+      "slug": "widcombe",
+      "tags": "Local · Canal",
+      "desc": "Local neighbourhood along the canal. Pubs, independent shops, quieter alternative.",
+      "lat": 51.3767,
+      "lng": -2.3533
+    }
+  },
+  "glasgow": {
+    "West End": {
+      "id": "west-end",
+      "slug": "west-end",
+      "tags": "Bohemian · University",
+      "desc": "Kelvingrove Museum, Byres Road, university. Best food scene in Glasgow.",
+      "lat": 55.8717,
+      "lng": -4.2933
+    },
+    "Merchant City": {
+      "id": "merchant-city",
+      "slug": "merchant-city",
+      "tags": "Bars · Architecture",
+      "desc": "Restored Victorian architecture. Bars, restaurants, galleries, nightlife.",
+      "lat": 55.8583,
+      "lng": -4.2467
+    },
+    "Southside": {
+      "id": "southside",
+      "slug": "southside",
+      "tags": "Authentic · Budget",
+      "desc": "Local residential south of the Clyde. Pollok Park, affordable, real Glasgow.",
+      "lat": 55.8433,
+      "lng": -4.2683
+    }
+  },
+  "bristol": {
+    "Clifton": {
+      "id": "clifton",
+      "slug": "clifton",
+      "tags": "Bridge · Upscale",
+      "desc": "Clifton Suspension Bridge, independent shops, Victorian terraces. Affluent.",
+      "lat": 51.4567,
+      "lng": -2.6233
+    },
+    "Stokes Croft": {
+      "id": "stokes-croft",
+      "slug": "stokes-croft",
+      "tags": "Street Art · Alternative",
+      "desc": "Banksy territory. Street art, independent shops, alternative scene.",
+      "lat": 51.4633,
+      "lng": -2.595
+    },
+    "Harbourside": {
+      "id": "harbourside",
+      "slug": "harbourside",
+      "tags": "Waterfront · Museums",
+      "desc": "SS Great Britain, museums, restaurants, waterfront. Good for families.",
+      "lat": 51.45,
+      "lng": -2.5983
+    }
+  },
+  "york": {
+    "City Centre": {
+      "id": "city-centre",
+      "slug": "city-centre",
+      "tags": "Vikings · Shambles",
+      "desc": "The Shambles, York Minster, Viking history. Medieval walled city.",
+      "lat": 53.96,
+      "lng": -1.0817
+    },
+    "Fossgate": {
+      "id": "fossgate",
+      "slug": "fossgate",
+      "tags": "Independent · Local",
+      "desc": "Independent shops and restaurants. Less touristy than the Shambles. Local feel.",
+      "lat": 53.9583,
+      "lng": -1.0783
+    }
+  },
+  "brighton": {
+    "North Laine": {
+      "id": "north-laine",
+      "slug": "north-laine",
+      "tags": "Bohemian · Vintage",
+      "desc": "Most visited Brighton neighbourhood. Vintage shops, cafes, independent. Very lively.",
+      "lat": 50.8267,
+      "lng": -0.1383
+    },
+    "Kemptown": {
+      "id": "kemptown",
+      "slug": "kemptown",
+      "tags": "LGBTQ+ · Seafront",
+      "desc": "LGBTQ+ community hub. Seafront, regency architecture, bars, diverse.",
+      "lat": 50.8217,
+      "lng": -0.1267
+    },
+    "Hove": {
+      "id": "hove",
+      "slug": "hove",
+      "tags": "Residential · Quieter",
+      "desc": "Quieter and more residential than Brighton. Lawns, cafes, family-friendly.",
+      "lat": 50.8317,
+      "lng": -0.17
+    }
+  },
+  "oxford": {
+    "City Centre": {
+      "id": "city-centre",
+      "slug": "city-centre",
+      "tags": "University · Dreaming Spires",
+      "desc": "University colleges, Bodleian Library, punting. Tourist and academic.",
+      "lat": 51.752,
+      "lng": -1.2577
+    },
+    "Jericho": {
+      "id": "jericho",
+      "slug": "jericho",
+      "tags": "Bookshops · Academics",
+      "desc": "Academic neighbourhood. Bookshops, independent cafes, theatres, Port Meadow.",
+      "lat": 51.7583,
+      "lng": -1.265
+    }
+  },
+  "dublin": {
+    "Temple Bar / Centre": {
+      "id": "temple-bar-centre",
+      "slug": "temple-bar-centre",
+      "tags": "Pubs · Touristy",
+      "desc": "Temple Bar, Grafton Street, Trinity College. Ireland's most visited area.",
+      "lat": 53.345,
+      "lng": -6.265
+    },
+    "Portobello / Rathmines": {
+      "id": "portobello-rathmines",
+      "slug": "portobello-rathmines",
+      "tags": "Local · Cafes",
+      "desc": "Leafy residential canal area. Best cafes in Dublin, local atmosphere, good value.",
+      "lat": 53.3283,
+      "lng": -6.27
+    },
+    "Docklands / IFSC": {
+      "id": "docklands-ifsc",
+      "slug": "docklands-ifsc",
+      "tags": "Modern · Business",
+      "desc": "Silicon Docks, tech companies, Grand Canal. Modern and well-connected.",
+      "lat": 53.3483,
+      "lng": -6.24
+    },
+    "Phibsborough": {
+      "id": "phibsborough",
+      "slug": "phibsborough",
+      "tags": "Local · Community",
+      "desc": "Authentic north Dublin neighbourhood. Good pubs, local market, residential calm.",
+      "lat": 53.3633,
+      "lng": -6.2833
+    },
+    "Ballsbridge": {
+      "id": "ballsbridge",
+      "slug": "ballsbridge",
+      "tags": "Embassies · Upscale",
+      "desc": "Embassy district. Upscale residential, good restaurants, very safe.",
+      "lat": 53.3283,
+      "lng": -6.2333
+    }
+  },
+  "cork": {
+    "City Centre": {
+      "id": "city-centre",
+      "slug": "city-centre",
+      "tags": "English Market · Rebel",
+      "desc": "English Market, St Patrick's Street, Lee river. Compact and very walkable.",
+      "lat": 51.8983,
+      "lng": -8.4717
+    },
+    "Shandon": {
+      "id": "shandon",
+      "slug": "shandon",
+      "tags": "Bells · Historic",
+      "desc": "Shandon Bells, butter museum, steep streets, historic working class area.",
+      "lat": 51.9017,
+      "lng": -8.4767
+    }
+  },
+  "galway": {
+    "Latin Quarter": {
+      "id": "latin-quarter",
+      "slug": "latin-quarter",
+      "tags": "Pubs · Traditional",
+      "desc": "Traditional Irish pubs, street performers, Galway hookers, excellent seafood.",
+      "lat": 53.2733,
+      "lng": -9.0533
+    },
+    "Salthill": {
+      "id": "salthill",
+      "slug": "salthill",
+      "tags": "Beach · Promenade",
+      "desc": "Seaside resort suburb. Promenade, Galway Bay, diving board tradition.",
+      "lat": 53.265,
+      "lng": -9.0867
+    }
+  },
+  "copenhagen": {
+    "Norrebro": {
+      "id": "norrebro",
+      "slug": "norrebro",
+      "tags": "Bohemian · Foodie",
+      "desc": "Most multicultural. Highest food-to-price ratio. TimeOut named it world's coolest neighbourhood.",
+      "lat": 55.695,
+      "lng": 12.5433
+    },
+    "Vesterbro": {
+      "id": "vesterbro",
+      "slug": "vesterbro",
+      "tags": "Trendy · Meatpacking",
+      "desc": "Meatpacking District. Copenhagen's trendiest neighbourhood.",
+      "lat": 55.6717,
+      "lng": 12.5517
+    },
+    "Frederiksberg": {
+      "id": "frederiksberg",
+      "slug": "frederiksberg",
+      "tags": "Leafy · Family",
+      "desc": "Frederiksberg Gardens. The city's top family neighbourhood.",
+      "lat": 55.68,
+      "lng": 12.5267
+    },
+    "Indre By": {
+      "id": "indre-by",
+      "slug": "indre-by",
+      "tags": "Historic · Central",
+      "desc": "Strøget, Nyhavn, Tivoli. The only neighbourhood scoring 80+ on walk and transit.",
+      "lat": 55.68,
+      "lng": 12.5683
+    },
+    "Osterbro": {
+      "id": "osterbro",
+      "slug": "osterbro",
+      "tags": "Affluent · Calm",
+      "desc": "Fælledparken. Highest family score in Copenhagen. Low crime, excellent schools.",
+      "lat": 55.7033,
+      "lng": 12.575
+    },
+    "Christianshavn": {
+      "id": "christianshavn",
+      "slug": "christianshavn",
+      "tags": "Alternative · Canals",
+      "desc": "Canals, Christiania, best waterfront restaurants. Genuine alternative character.",
+      "lat": 55.6717,
+      "lng": 12.585
+    },
+    "Amager": {
+      "id": "amager",
+      "slug": "amager",
+      "tags": "Budget · Waterfront",
+      "desc": "Most affordable near the centre. Harbour baths, growing food scene.",
+      "lat": 55.66,
+      "lng": 12.6
+    }
+  },
+  "aarhus": {
+    "Latin Quarter": {
+      "id": "latin-quarter",
+      "slug": "latin-quarter",
+      "tags": "Street Art · Cafes",
+      "desc": "Cobblestone streets, street art, independent cafes. Aarhus's most charming area.",
+      "lat": 56.1583,
+      "lng": 10.205
+    },
+    "Frederiksbjerg": {
+      "id": "frederiksbjerg",
+      "slug": "frederiksbjerg",
+      "tags": "Residential · Market",
+      "desc": "Local residential. Saturday market, calm streets, good restaurants.",
+      "lat": 56.1483,
+      "lng": 10.2033
+    },
+    "Aarhus Ø": {
+      "id": "aarhus",
+      "slug": "aarhus",
+      "tags": "Harbour · Modern",
+      "desc": "Regenerated harbour district. The Iceberg building, waterfront restaurants, modern design.",
+      "lat": 56.1617,
+      "lng": 10.2217
+    }
+  },
+  "stockholm": {
+    "Gamla Stan": {
+      "id": "gamla-stan",
+      "slug": "gamla-stan",
+      "tags": "Medieval · Touristy",
+      "desc": "Medieval island old town. Royal Palace, Nobel Museum, colourful buildings.",
+      "lat": 59.3233,
+      "lng": 18.07
+    },
+    "Sodermalm": {
+      "id": "sodermalm",
+      "slug": "sodermalm",
+      "tags": "Bohemian · Views",
+      "desc": "Stockholm's bohemian island. Best views, trendy restaurants, independent shops.",
+      "lat": 59.3133,
+      "lng": 18.0717
+    },
+    "Ostermalm": {
+      "id": "ostermalm",
+      "slug": "ostermalm",
+      "tags": "Upscale · Food Hall",
+      "desc": "Upscale residential. Östermalm food hall, embassies, elegant architecture.",
+      "lat": 59.3367,
+      "lng": 18.0917
+    },
+    "Vasastan": {
+      "id": "vasastan",
+      "slug": "vasastan",
+      "tags": "Residential · Cafes",
+      "desc": "Charming residential streets. Best cafe culture in Stockholm, local atmosphere.",
+      "lat": 59.3433,
+      "lng": 18.055
+    },
+    "Norrmalm / City": {
+      "id": "norrmalm-city",
+      "slug": "norrmalm-city",
+      "tags": "Central · Shopping",
+      "desc": "City centre. Central Station, NK department store, largest hotel concentration.",
+      "lat": 59.335,
+      "lng": 18.0633
+    },
+    "Kungsholmen": {
+      "id": "kungsholmen",
+      "slug": "kungsholmen",
+      "tags": "Local · Waterfront",
+      "desc": "Island neighbourhood. City Hall, waterfront promenade, local restaurants.",
+      "lat": 59.3317,
+      "lng": 18.0367
+    }
+  },
+  "gothenburg": {
+    "Haga": {
+      "id": "haga",
+      "slug": "haga",
+      "tags": "Wooden Houses · Cafes",
+      "desc": "Historic wooden house neighbourhood. Huge cinnamon buns, cobblestones, local.",
+      "lat": 57.6983,
+      "lng": 11.9617
+    },
+    "Linnéstaden": {
+      "id": "linn-staden",
+      "slug": "linn-staden",
+      "tags": "Bohemian · Avenyn",
+      "desc": "Avenyn boulevard, cafes, bars, students. Most lively Gothenburg neighbourhood.",
+      "lat": 57.6933,
+      "lng": 11.9467
+    },
+    "Majorna": {
+      "id": "majorna",
+      "slug": "majorna",
+      "tags": "Maritime · Local",
+      "desc": "Maritime history, canal, local neighbourhood, authentic pub culture.",
+      "lat": 57.69,
+      "lng": 11.935
+    }
+  },
+  "malmö": {
+    "Möllevångstorget": {
+      "id": "m-llev-ngstorget",
+      "slug": "m-llev-ngstorget",
+      "tags": "Multicultural · Market",
+      "desc": "Malmo's most multicultural area. Daily market, diverse restaurants, cheap and local.",
+      "lat": 55.5883,
+      "lng": 13.0083
+    },
+    "Gamla Staden": {
+      "id": "gamla-staden",
+      "slug": "gamla-staden",
+      "tags": "Medieval · Stortorget",
+      "desc": "Medieval old town. Stortorget, castle, Form Design Centre. Compact.",
+      "lat": 55.6033,
+      "lng": 13.0033
+    },
+    "Hyllie / Western Harbour": {
+      "id": "hyllie-western-harbour",
+      "slug": "hyllie-western-harbour",
+      "tags": "Modern · Bridge Views",
+      "desc": "Modern western harbour. Turning Torso, Öresund bridge views, design.",
+      "lat": 55.565,
+      "lng": 12.9783
+    }
+  },
+  "oslo": {
+    "Aker Brygge / Tjuvholmen": {
+      "id": "aker-brygge-tjuvholmen",
+      "slug": "aker-brygge-tjuvholmen",
+      "tags": "Waterfront · Modern",
+      "desc": "Regenerated harbour. Astrup Fearnley Museum, restaurants, sailing boats.",
+      "lat": 59.9083,
+      "lng": 10.7267
+    },
+    "Grünerløkka": {
+      "id": "gr-nerl-kka",
+      "slug": "gr-nerl-kka",
+      "tags": "Hipster · Cafes",
+      "desc": "Oslo's trendiest neighbourhood. Independent cafes, vintage shops, Akerselva river.",
+      "lat": 59.9217,
+      "lng": 10.7567
+    },
+    "Frogner": {
+      "id": "frogner",
+      "slug": "frogner",
+      "tags": "Embassies · Vigeland",
+      "desc": "Upscale Frogner Park, Vigeland sculptures, embassy district. Very safe.",
+      "lat": 59.9267,
+      "lng": 10.7133
+    },
+    "Grønland": {
+      "id": "gr-nland",
+      "slug": "gr-nland",
+      "tags": "Multicultural · Local",
+      "desc": "Oslo's most multicultural neighbourhood. International food, affordable, genuine local life.",
+      "lat": 59.9117,
+      "lng": 10.7567
+    },
+    "Majorstuen": {
+      "id": "majorstuen",
+      "slug": "majorstuen",
+      "tags": "Shopping · Residential",
+      "desc": "Shopping street Bogstadveien, residential, park access. Safe and quiet.",
+      "lat": 59.93,
+      "lng": 10.7183
+    }
+  },
+  "bergen": {
+    "Bryggen": {
+      "id": "bryggen",
+      "slug": "bryggen",
+      "tags": "Wharf · UNESCO",
+      "desc": "UNESCO wooden wharf. Hanseatic history, fish market, colourful facades.",
+      "lat": 60.3983,
+      "lng": 5.3233
+    },
+    "Nordnes": {
+      "id": "nordnes",
+      "slug": "nordnes",
+      "tags": "Peninsula · Aquarium",
+      "desc": "Peninsula neighbourhood. Aquarium, sea baths, local restaurants, great views.",
+      "lat": 60.3967,
+      "lng": 5.3167
+    },
+    "Sandviken": {
+      "id": "sandviken",
+      "slug": "sandviken",
+      "tags": "Fishing · Local",
+      "desc": "Traditional fishing neighbourhood north of Bryggen. Local cafes, quiet.",
+      "lat": 60.4067,
+      "lng": 5.325
+    }
+  },
+  "helsinki": {
+    "Kallio": {
+      "id": "kallio",
+      "slug": "kallio",
+      "tags": "Bohemian · Bars",
+      "desc": "Helsinki's bohemian neighbourhood. Best bars, multicultural, young crowd.",
+      "lat": 60.1833,
+      "lng": 24.95
+    },
+    "Punavuori": {
+      "id": "punavuori",
+      "slug": "punavuori",
+      "tags": "Design · Galleries",
+      "desc": "Design district. Galleries, boutiques, cafes, Helsinki's most creative area.",
+      "lat": 60.1633,
+      "lng": 24.9367
+    },
+    "Kamppi / Centre": {
+      "id": "kamppi-centre",
+      "slug": "kamppi-centre",
+      "tags": "Central · Mall",
+      "desc": "City centre. Railway station, Kamppi chapel, shopping centre.",
+      "lat": 60.1683,
+      "lng": 24.9317
+    },
+    "Katajanokka": {
+      "id": "katajanokka",
+      "slug": "katajanokka",
+      "tags": "Jugend · Waterfront",
+      "desc": "Art Nouveau peninsula. Ferry terminal, waterfront, elegant architecture.",
+      "lat": 60.1667,
+      "lng": 24.965
+    }
+  },
+  "rovaniemi": {
+    "City Centre": {
+      "id": "city-centre",
+      "slug": "city-centre",
+      "tags": "Arctic · Santa Claus",
+      "desc": "Arctic Circle city. Santa Claus Village nearby, aurora borealis base.",
+      "lat": 66.5017,
+      "lng": 25.73
+    },
+    "Ounasvaara": {
+      "id": "ounasvaara",
+      "slug": "ounasvaara",
+      "tags": "Nature · Ski",
+      "desc": "Ounasvaara hill. Skiing in winter, hiking in summer, sauna culture.",
+      "lat": 66.4883,
+      "lng": 25.7467
+    }
+  },
+  "reykjavik": {
+    "101 Reykjavik": {
+      "id": "101-reykjavik",
+      "slug": "101-reykjavik",
+      "tags": "Nightlife · Culture",
+      "desc": "City centre. Hallgrímskirkja, weekend nightlife, geothermal pool culture.",
+      "lat": 64.1467,
+      "lng": -21.94
+    },
+    "Laugardalur": {
+      "id": "laugardalur",
+      "slug": "laugardalur",
+      "tags": "Geothermal · Family",
+      "desc": "Geothermal hot springs, Laugardalslaug pool, zoo, botanical garden.",
+      "lat": 64.1433,
+      "lng": -21.8967
+    }
+  },
+  "prague": {
+    "Old Town": {
+      "id": "old-town",
+      "slug": "old-town",
+      "tags": "Historic · Touristy",
+      "desc": "Astronomical Clock, Charles Bridge, Old Town Square.",
+      "lat": 50.0883,
+      "lng": 14.4217
+    },
+    "Vinohrady": {
+      "id": "vinohrady",
+      "slug": "vinohrady",
+      "tags": "Elegant · Expat",
+      "desc": "Elegant residential. Expat favourite. Peace Square, wine bars.",
+      "lat": 50.075,
+      "lng": 14.4417
+    },
+    "Zizkov": {
+      "id": "zizkov",
+      "slug": "zizkov",
+      "tags": "Local · Nightlife",
+      "desc": "Most bars per capita in Europe. TV Tower. Cheap and lively.",
+      "lat": 50.085,
+      "lng": 14.4567
+    },
+    "Mala Strana": {
+      "id": "mala-strana",
+      "slug": "mala-strana",
+      "tags": "Romantic · Castle",
+      "desc": "Lesser Town below Prague Castle. Baroque churches.",
+      "lat": 50.0883,
+      "lng": 14.4
+    },
+    "Holesovice": {
+      "id": "holesovice",
+      "slug": "holesovice",
+      "tags": "Emerging · Galleries",
+      "desc": "Former industrial area. DOX gallery, farmers market.",
+      "lat": 50.1,
+      "lng": 14.4383
+    },
+    "Smichov": {
+      "id": "smichov",
+      "slug": "smichov",
+      "tags": "Local · Connected",
+      "desc": "Local neighbourhood with good metro. Affordable hotels.",
+      "lat": 50.0717,
+      "lng": 14.4017
+    }
+  },
+  "brno": {
+    "Old Town / Náměstí Svobody": {
+      "id": "old-town-n-m-st-svobody",
+      "slug": "old-town-n-m-st-svobody",
+      "tags": "Student · Cathedral",
+      "desc": "Freedom Square, Spielberg Castle, Czech Republic's second largest city.",
+      "lat": 49.195,
+      "lng": 16.6083
+    },
+    "Štatl": {
+      "id": "tatl",
+      "slug": "tatl",
+      "tags": "Hipster · Local",
+      "desc": "Trendy local neighbourhood. Best bars and cafes in Brno, young crowd.",
+      "lat": 49.1917,
+      "lng": 16.6033
+    }
+  },
+  "budapest": {
+    "Jewish Quarter / 7th": {
+      "id": "jewish-quarter-7th",
+      "slug": "jewish-quarter-7th",
+      "tags": "Ruin Bars · Trendy",
+      "desc": "Szimpla Kert, ruin bars, Great Synagogue. Lively food scene.",
+      "lat": 47.4983,
+      "lng": 19.0633
+    },
+    "Castle District": {
+      "id": "castle-district",
+      "slug": "castle-district",
+      "tags": "Historic · Views",
+      "desc": "Buda Castle, Fishermans Bastion. Best views in Budapest.",
+      "lat": 47.495,
+      "lng": 19.0383
+    },
+    "Palace District / 8th": {
+      "id": "palace-district-8th",
+      "slug": "palace-district-8th",
+      "tags": "Emerging · Local",
+      "desc": "Up-and-coming. Creative spaces, local restaurants.",
+      "lat": 47.4917,
+      "lng": 19.0717
+    },
+    "Ujlipotvaros / 13th": {
+      "id": "ujlipotvaros-13th",
+      "slug": "ujlipotvaros-13th",
+      "tags": "Residential · Local",
+      "desc": "Budapest Upper West Side. Leafy streets, good restaurants.",
+      "lat": 47.5183,
+      "lng": 19.06
+    },
+    "Ferencvaros / 9th": {
+      "id": "ferencvaros-9th",
+      "slug": "ferencvaros-9th",
+      "tags": "Local · Market",
+      "desc": "Great Market Hall, local neighbourhood. Genuine Budapest.",
+      "lat": 47.48,
+      "lng": 19.0717
+    },
+    "Belveros / 5th": {
+      "id": "belveros-5th",
+      "slug": "belveros-5th",
+      "tags": "Central · Parliament",
+      "desc": "Parliament, Chain Bridge, Vaci Street. The historic heart of central Pest in Budapest.",
+      "lat": 47.5017,
+      "lng": 19.055
+    }
+  },
+  "warsaw": {
+    "Old Town / Śródmieście": {
+      "id": "old-town-r-dmie-cie",
+      "slug": "old-town-r-dmie-cie",
+      "tags": "Reconstructed · Royal",
+      "desc": "Reconstructed UNESCO old town. Royal Castle, Warsaw Rising Museum.",
+      "lat": 52.2497,
+      "lng": 21.0122
+    },
+    "Praga": {
+      "id": "praga",
+      "slug": "praga",
+      "tags": "Authentic · Artists",
+      "desc": "East bank authentic neighbourhood. Street art, vodka bars, edgy and real.",
+      "lat": 52.255,
+      "lng": 21.0483
+    },
+    "Mokotów": {
+      "id": "mokot-w",
+      "slug": "mokot-w",
+      "tags": "Upscale · Embassies",
+      "desc": "Upscale residential. Embassy district, parks, good restaurants, safe.",
+      "lat": 52.2067,
+      "lng": 21.0133
+    },
+    "Żoliborz": {
+      "id": "oliborz",
+      "slug": "oliborz",
+      "tags": "Intellectual · Quiet",
+      "desc": "Intellectual neighbourhood. Quiet, local restaurants, parks, very safe.",
+      "lat": 52.275,
+      "lng": 20.9967
+    }
+  },
+  "krakow": {
+    "Old Town / Rynek": {
+      "id": "old-town-rynek",
+      "slug": "old-town-rynek",
+      "tags": "Medieval · UNESCO",
+      "desc": "UNESCO old town. Wawel Castle, St Mary's Church, best preserved medieval city.",
+      "lat": 50.0614,
+      "lng": 19.9372
+    },
+    "Kazimierz": {
+      "id": "kazimierz",
+      "slug": "kazimierz",
+      "tags": "Jewish · Bars",
+      "desc": "Former Jewish quarter. Schindler factory, synagogues, best bars in Krakow.",
+      "lat": 50.0517,
+      "lng": 19.9467
+    },
+    "Podgórze": {
+      "id": "podg-rze",
+      "slug": "podg-rze",
+      "tags": "Jewish History · Local",
+      "desc": "Schindler Factory museum, Ghetto Heroes Square, local neighbourhood.",
+      "lat": 50.045,
+      "lng": 19.95
+    },
+    "Nowa Huta": {
+      "id": "nowa-huta",
+      "slug": "nowa-huta",
+      "tags": "Socialist · Unique",
+      "desc": "Soviet planned city. Unique socialist realist architecture, trams, local life.",
+      "lat": 50.0683,
+      "lng": 20.0433
+    }
+  },
+  "gdansk": {
+    "Main Town / Stare Miasto": {
+      "id": "main-town-stare-miasto",
+      "slug": "main-town-stare-miasto",
+      "tags": "Amber · Hanseatic",
+      "desc": "Hanseatic old town. Long Market, amber shops, Gdansk Crane. Very beautiful.",
+      "lat": 54.3508,
+      "lng": 18.6536
+    },
+    "Wrzeszcz": {
+      "id": "wrzeszcz",
+      "slug": "wrzeszcz",
+      "tags": "Local · Students",
+      "desc": "Student neighbourhood along the main tram line. Local cafes, affordable.",
+      "lat": 54.3733,
+      "lng": 18.6083
+    },
+    "Oliwa": {
+      "id": "oliwa",
+      "slug": "oliwa",
+      "tags": "Park · Cathedral",
+      "desc": "Beautiful park, Oliwa Cathedral famous for its organ. Quiet and green.",
+      "lat": 54.415,
+      "lng": 18.5683
+    }
+  },
+  "wroclaw": {
+    "Market Square": {
+      "id": "market-square",
+      "slug": "market-square",
+      "tags": "Colourful · UNESCO",
+      "desc": "One of Europe's most beautiful market squares. 350 bronze dwarves, restaurants in Wroclaw.",
+      "lat": 51.11,
+      "lng": 17.0317
+    },
+    "Śródmieście": {
+      "id": "r-dmie-cie",
+      "slug": "r-dmie-cie",
+      "tags": "University · Cafes",
+      "desc": "Student university area. Cafes, bookshops, young crowd, very walkable.",
+      "lat": 51.1083,
+      "lng": 17.0283
+    }
+  },
+  "bratislava": {
+    "Staré Mesto": {
+      "id": "star-mesto",
+      "slug": "star-mesto",
+      "tags": "Castle · Compact",
+      "desc": "Compact old town. Bratislava Castle, Michael Gate, Slovak Pub. Easy day trip.",
+      "lat": 48.145,
+      "lng": 17.1083
+    },
+    "Nové Mesto": {
+      "id": "nov-mesto",
+      "slug": "nov-mesto",
+      "tags": "Modern · Danube",
+      "desc": "Modern area along the Danube. UFO bridge, business hotels, good transit.",
+      "lat": 48.1567,
+      "lng": 17.1267
+    }
+  },
+  "ljubljana": {
+    "Old Town / Center": {
+      "id": "old-town-center",
+      "slug": "old-town-center",
+      "tags": "Dragon · Castle",
+      "desc": "Ljubljana Castle, Dragon Bridge, Tivoli Park. Most liveable EU city.",
+      "lat": 46.0511,
+      "lng": 14.5061
+    },
+    "Metelkova": {
+      "id": "metelkova",
+      "slug": "metelkova",
+      "tags": "Alternative · Arts",
+      "desc": "Autonomous social centre. Alternative arts, hostels, Metelkova City events.",
+      "lat": 46.0567,
+      "lng": 14.5133
+    }
+  },
+  "dubrovnik": {
+    "Old Town (Stari Grad)": {
+      "id": "old-town-stari-grad",
+      "slug": "old-town-stari-grad",
+      "tags": "Walls · UNESCO",
+      "desc": "UNESCO walled city. Game of Thrones filming location. Most expensive Croatia.",
+      "lat": 42.6411,
+      "lng": 18.1083
+    },
+    "Lapad": {
+      "id": "lapad",
+      "slug": "lapad",
+      "tags": "Beach · Residential",
+      "desc": "Beach resort peninsula. More affordable, family-friendly, good beaches.",
+      "lat": 42.65,
+      "lng": 18.0783
+    },
+    "Pile": {
+      "id": "pile",
+      "slug": "pile",
+      "tags": "Outside Walls · Local",
+      "desc": "Area outside city walls. More affordable, local restaurants, cable car access.",
+      "lat": 42.6444,
+      "lng": 18.1028
+    }
+  },
+  "split": {
+    "Diocletian Palace": {
+      "id": "diocletian-palace",
+      "slug": "diocletian-palace",
+      "tags": "Roman · Living Museum",
+      "desc": "Living inside a Roman palace. People live and work within the ancient walls.",
+      "lat": 43.5083,
+      "lng": 16.44
+    },
+    "Meje / Meštrović": {
+      "id": "meje-me-trovi",
+      "slug": "meje-me-trovi",
+      "tags": "Gallery · Seafront",
+      "desc": "Upscale seafront promenade. Mestrovic Gallery, local cafes, calm residential.",
+      "lat": 43.5083,
+      "lng": 16.4217
+    },
+    "Varoš": {
+      "id": "varo",
+      "slug": "varo",
+      "tags": "Authentic · Local",
+      "desc": "Old neighbourhood above the palace. Local tavernas, authentic Split life.",
+      "lat": 43.5083,
+      "lng": 16.4367
+    }
+  },
+  "zagreb": {
+    "Gornji Grad / Upper Town": {
+      "id": "gornji-grad-upper-town",
+      "slug": "gornji-grad-upper-town",
+      "tags": "Medieval · Funicular",
+      "desc": "Upper medieval town. St Mark Church, funicular, galleries, Croatian history.",
+      "lat": 45.815,
+      "lng": 15.9767
+    },
+    "Donji Grad / Lower Town": {
+      "id": "donji-grad-lower-town",
+      "slug": "donji-grad-lower-town",
+      "tags": "Museums · Trams",
+      "desc": "Lower town grid. Museum quarter, trams, Dolac market. Main hotel area.",
+      "lat": 45.81,
+      "lng": 15.98
+    },
+    "Gornji Grad": {
+      "id": "gornji-grad",
+      "slug": "gornji-grad",
+      "tags": "Parks · Local",
+      "desc": "Between upper and lower town. Green parks, cafes, local neighbourhood.",
+      "lat": 45.8133,
+      "lng": 15.9783
+    }
+  },
+  "belgrade": {
+    "Stari Grad": {
+      "id": "stari-grad",
+      "slug": "stari-grad",
+      "tags": "Fortress · Kafanas",
+      "desc": "Belgrade Fortress, Skadarlija bohemian quarter, kafanas. History and nightlife.",
+      "lat": 44.8167,
+      "lng": 20.4583
+    },
+    "Savamala": {
+      "id": "savamala",
+      "slug": "savamala",
+      "tags": "Creative · Barges",
+      "desc": "Cultural and club district on the Sava river. River clubs, galleries.",
+      "lat": 44.81,
+      "lng": 20.4517
+    },
+    "Vracar": {
+      "id": "vracar",
+      "slug": "vracar",
+      "tags": "Local · Cafes",
+      "desc": "Bohemian local neighbourhood. Best coffee shops, food scene, young professionals.",
+      "lat": 44.7983,
+      "lng": 20.4717
+    },
+    "Novi Beograd": {
+      "id": "novi-beograd",
+      "slug": "novi-beograd",
+      "tags": "Modern · Affordable",
+      "desc": "Socialist modern district. Business hotels, shopping malls, affordable.",
+      "lat": 44.805,
+      "lng": 20.4167
+    }
+  },
+  "bucharest": {
+    "Old Town / Centru": {
+      "id": "old-town-centru",
+      "slug": "old-town-centru",
+      "tags": "Hanul · Vibrant",
+      "desc": "Old town Lipscani area. Vibrant bars, street food, Paris of the East.",
+      "lat": 44.4317,
+      "lng": 26.1017
+    },
+    "Floreasca": {
+      "id": "floreasca",
+      "slug": "floreasca",
+      "tags": "Upscale · Expats",
+      "desc": "Upscale expat neighbourhood. Good restaurants, safe, Herastrau Park access.",
+      "lat": 44.4617,
+      "lng": 26.1017
+    },
+    "Dorobanți": {
+      "id": "doroban-i",
+      "slug": "doroban-i",
+      "tags": "Elegant · Embassies",
+      "desc": "Embassy district. Elegant villas, good restaurants, safer than centre.",
+      "lat": 44.4517,
+      "lng": 26.0817
+    }
+  },
+  "cluj_napoca": {
+    "Centro / Piaţa Unirii": {
+      "id": "centro-pia-a-unirii",
+      "slug": "centro-pia-a-unirii",
+      "tags": "Students · Culture",
+      "desc": "University city heart. Baroque square, tech hub, vibrant student scene.",
+      "lat": 46.77,
+      "lng": 23.59
+    },
+    "Mănăştur": {
+      "id": "m-n-tur",
+      "slug": "m-n-tur",
+      "tags": "Residential · Local",
+      "desc": "Residential neighbourhood. Local market, affordable, genuine Cluj life.",
+      "lat": 46.7683,
+      "lng": 23.56
+    }
+  },
+  "sofia": {
+    "City Centre / Serdica": {
+      "id": "city-centre-serdica",
+      "slug": "city-centre-serdica",
+      "tags": "Roman Ruins · Culture",
+      "desc": "Ancient Roman ruins under the metro. National Theatre, mineral bath springs.",
+      "lat": 42.6967,
+      "lng": 23.3233
+    },
+    "Oborishte": {
+      "id": "oborishte",
+      "slug": "oborishte",
+      "tags": "Embassies · Cafes",
+      "desc": "Embassy quarter. Best cafes in Sofia, Alexander Nevsky Cathedral vicinity.",
+      "lat": 42.6983,
+      "lng": 23.3383
+    },
+    "Lozenets": {
+      "id": "lozenets",
+      "slug": "lozenets",
+      "tags": "Upscale · Expats",
+      "desc": "Upscale residential. Best restaurants, expat community, Vitosha Mountain views.",
+      "lat": 42.6783,
+      "lng": 23.3267
+    }
+  },
+  "plovdiv": {
+    "Old Town / Kapana": {
+      "id": "old-town-kapana",
+      "slug": "old-town-kapana",
+      "tags": "Roman · Craft Beer",
+      "desc": "UNESCO old town and Kapana creative quarter. Best nightlife in Bulgaria.",
+      "lat": 42.15,
+      "lng": 24.7533
+    },
+    "Kapana": {
+      "id": "kapana",
+      "slug": "kapana",
+      "tags": "Creative · Bars",
+      "desc": "Revived old craft quarter. Galleries, bars, craft beer, street art. Growing.",
+      "lat": 42.15,
+      "lng": 24.75
+    }
+  },
+  "sarajevo": {
+    "Baščaršija": {
+      "id": "ba-ar-ija",
+      "slug": "ba-ar-ija",
+      "tags": "Ottoman · Bazaar",
+      "desc": "Ottoman old quarter. Covered bazaar, Gazi Husrev-beg mosque, copper workshops.",
+      "lat": 43.8597,
+      "lng": 18.4314
+    },
+    "Ferhadija": {
+      "id": "ferhadija",
+      "slug": "ferhadija",
+      "tags": "Austro-Hungarian · Central",
+      "desc": "Main pedestrian street. Junction of East and West. Cafes, history.",
+      "lat": 43.8583,
+      "lng": 18.4283
+    },
+    "Grbavica": {
+      "id": "grbavica",
+      "slug": "grbavica",
+      "tags": "Residential · Local",
+      "desc": "Residential neighbourhood. Local cafes, affordable, genuine Sarajevo life.",
+      "lat": 43.8467,
+      "lng": 18.4033
+    }
+  },
+  "skopje": {
+    "Old Bazaar / Stara Čaršija": {
+      "id": "old-bazaar-stara-ar-ija",
+      "slug": "old-bazaar-stara-ar-ija",
+      "tags": "Ottoman · Statues",
+      "desc": "Ottoman bazaar next to the statue-covered city centre. Unique and affordable.",
+      "lat": 41.9975,
+      "lng": 21.4314
+    },
+    "Debar Maalo": {
+      "id": "debar-maalo",
+      "slug": "debar-maalo",
+      "tags": "Local · Bohemian",
+      "desc": "Bohemian local neighbourhood. Independent cafes, art galleries, young crowd.",
+      "lat": 41.9967,
+      "lng": 21.4167
+    }
+  },
+  "tirana": {
+    "Blloku": {
+      "id": "blloku",
+      "slug": "blloku",
+      "tags": "Nightlife · Emerging",
+      "desc": "Former Communist leadership quarter. Now bars, restaurants, fast-growing.",
+      "lat": 41.3267,
+      "lng": 19.8217
+    },
+    "Rruga e Dibrës": {
+      "id": "rruga-e-dibr-s",
+      "slug": "rruga-e-dibr-s",
+      "tags": "Local · Authentic",
+      "desc": "Local boulevard. Authentic Albanian life, affordable restaurants, local market.",
+      "lat": 41.3283,
+      "lng": 19.8267
+    }
+  },
+  "tallinn": {
+    "Old Town (Vanalinn)": {
+      "id": "old-town-vanalinn",
+      "slug": "old-town-vanalinn",
+      "tags": "Medieval · UNESCO",
+      "desc": "UNESCO medieval city. Town Hall Square, Toompea Castle. Best preserved in Europe.",
+      "lat": 59.4369,
+      "lng": 24.7453
+    },
+    "Kalamaja": {
+      "id": "kalamaja",
+      "slug": "kalamaja",
+      "tags": "Wooden Houses · Hipster",
+      "desc": "Trendy neighbourhood of wooden houses. Cafes, art, Telliskivi creative hub.",
+      "lat": 59.4467,
+      "lng": 24.73
+    },
+    "Kadriorg": {
+      "id": "kadriorg",
+      "slug": "kadriorg",
+      "tags": "Palace · Park",
+      "desc": "Kadriorg Palace and park, KUMU museum, quiet residential. Most elegant area.",
+      "lat": 59.4367,
+      "lng": 24.7767
+    }
+  },
+  "riga": {
+    "Old Town (Vecrīga)": {
+      "id": "old-town-vecr-ga",
+      "slug": "old-town-vecr-ga",
+      "tags": "Hanseatic · Art Nouveau",
+      "desc": "UNESCO Hanseatic old town and world capital of Art Nouveau. Stunning.",
+      "lat": 56.9483,
+      "lng": 24.1067
+    },
+    "Āgenskalns": {
+      "id": "genskalns",
+      "slug": "genskalns",
+      "tags": "Wooden · Local",
+      "desc": "Wooden architecture neighbourhood across the Daugava. Local markets, authentic.",
+      "lat": 56.9433,
+      "lng": 24.0883
+    },
+    "Quiet Centre / Klusais Centrs": {
+      "id": "quiet-centre-klusais-centrs",
+      "slug": "quiet-centre-klusais-centrs",
+      "tags": "Art Nouveau · Residential",
+      "desc": "Art Nouveau residential district. Best facades in the world, embassy quarter.",
+      "lat": 56.955,
+      "lng": 24.1167
+    }
+  },
+  "vilnius": {
+    "Old Town (Senamiestis)": {
+      "id": "old-town-senamiestis",
+      "slug": "old-town-senamiestis",
+      "tags": "Baroque · UNESCO",
+      "desc": "UNESCO baroque old town. Gates of Dawn, Bernardine Garden. Very compact.",
+      "lat": 54.68,
+      "lng": 25.2833
+    },
+    "Uzupis": {
+      "id": "uzupis",
+      "slug": "uzupis",
+      "tags": "Republic · Artists",
+      "desc": "Independent Artists Republic. Has its own constitution, bohemian, cafes.",
+      "lat": 54.6817,
+      "lng": 25.2917
+    },
+    "Naujamiestis": {
+      "id": "naujamiestis",
+      "slug": "naujamiestis",
+      "tags": "New Town · Local",
+      "desc": "New town. Local restaurants, good transit, less touristy than old town.",
+      "lat": 54.69,
+      "lng": 25.2733
+    }
+  },
+  "athens": {
+    "Monastiraki / Psirri": {
+      "id": "monastiraki-psirri",
+      "slug": "monastiraki-psirri",
+      "tags": "Flea Market · Acropolis",
+      "desc": "Flea market, Acropolis views, tavernas. Most visited and vibrant part of Athens.",
+      "lat": 37.9767,
+      "lng": 23.7267
+    },
+    "Koukaki": {
+      "id": "koukaki",
+      "slug": "koukaki",
+      "tags": "Local · Acropolis Views",
+      "desc": "Up-and-coming neighbourhood. Acropolis Museum, best coffee, local atmosphere.",
+      "lat": 37.9633,
+      "lng": 23.7267
+    },
+    "Kolonaki": {
+      "id": "kolonaki",
+      "slug": "kolonaki",
+      "tags": "Upscale · Galleries",
+      "desc": "Upscale hillside neighbourhood. Art galleries, designer boutiques, best restaurants.",
+      "lat": 37.9783,
+      "lng": 23.7433
+    },
+    "Exarchia": {
+      "id": "exarchia",
+      "slug": "exarchia",
+      "tags": "Alternative · Student",
+      "desc": "Anarchist neighbourhood. Street art, cheap tavernas, political history, student life.",
+      "lat": 37.985,
+      "lng": 23.73
+    },
+    "Plaka": {
+      "id": "plaka",
+      "slug": "plaka",
+      "tags": "Historic · Touristy",
+      "desc": "Oldest neighbourhood. Acropolis foot, neoclassical houses, tourist shops.",
+      "lat": 37.9717,
+      "lng": 23.7317
+    }
+  },
+  "thessaloniki": {
+    "Ladadika": {
+      "id": "ladadika",
+      "slug": "ladadika",
+      "tags": "Tavernas · Nightlife",
+      "desc": "Former warehouse district now restaurant and bar quarter. Best nightlife.",
+      "lat": 40.6367,
+      "lng": 22.93
+    },
+    "Upper Town / Ano Poli": {
+      "id": "upper-town-ano-poli",
+      "slug": "upper-town-ano-poli",
+      "tags": "Byzantine · Views",
+      "desc": "Byzantine fortifications, traditional houses, panoramic views of the city.",
+      "lat": 40.6417,
+      "lng": 22.9467
+    },
+    "Aristotelous": {
+      "id": "aristotelous",
+      "slug": "aristotelous",
+      "tags": "Waterfront · Shopping",
+      "desc": "Main square and seafront. White Tower, cafes, main shopping, hotels.",
+      "lat": 40.6317,
+      "lng": 22.9417
+    }
+  },
+  "santorini": {
+    "Oia": {
+      "id": "oia",
+      "slug": "oia",
+      "tags": "Sunset · Iconic",
+      "desc": "Famous blue-domed churches, sunset viewpoint. Most photographed place in Greece.",
+      "lat": 36.4617,
+      "lng": 25.375
+    },
+    "Fira": {
+      "id": "fira",
+      "slug": "fira",
+      "tags": "Capital · Caldera",
+      "desc": "Santorini capital. Cable car, caldera views, restaurants, bars.",
+      "lat": 36.4167,
+      "lng": 25.4317
+    },
+    "Perissa / Kamari": {
+      "id": "perissa-kamari",
+      "slug": "perissa-kamari",
+      "tags": "Black Sand · Budget",
+      "desc": "Black volcanic sand beach. More affordable, water sports, family-friendly.",
+      "lat": 36.3533,
+      "lng": 25.4783
+    }
+  },
+  "mykonos": {
+    "Mykonos Town (Chora)": {
+      "id": "mykonos-town-chora",
+      "slug": "mykonos-town-chora",
+      "tags": "Windmills · Party",
+      "desc": "Iconic windmills, Little Venice, labyrinth streets. Party capital of Greece.",
+      "lat": 37.4467,
+      "lng": 25.3283
+    },
+    "Platis Gialos": {
+      "id": "platis-gialos",
+      "slug": "platis-gialos",
+      "tags": "Beach · Quieter",
+      "desc": "Most accessible beach. More affordable, families, boat connections.",
+      "lat": 37.4267,
+      "lng": 25.3483
+    }
+  },
+  "heraklion_(crete)": {
+    "Old Town / Fortress": {
+      "id": "old-town-fortress",
+      "slug": "old-town-fortress",
+      "tags": "Venetian · Minoan",
+      "desc": "Venetian harbour, Koules fortress, Minoan Palace of Knossos nearby."
+    },
+    "Nea Alikarnassos": {
+      "id": "nea-alikarnassos",
+      "slug": "nea-alikarnassos",
+      "tags": "Airport · Local",
+      "desc": "Near airport. Local neighbourhood, affordable hotels, no tourist crowds."
+    }
+  },
+  "rhodes": {
+    "Rhodes Old Town": {
+      "id": "rhodes-old-town",
+      "slug": "rhodes-old-town",
+      "tags": "Knights · UNESCO",
+      "desc": "UNESCO medieval city. Street of Knights, Palace of the Grand Master.",
+      "lat": 36.4433,
+      "lng": 28.2233
+    },
+    "Rhodes New Town": {
+      "id": "rhodes-new-town",
+      "slug": "rhodes-new-town",
+      "tags": "Beach · Hotels",
+      "desc": "Modern beach resort area. Mandraki Harbour, casino, large hotels.",
+      "lat": 36.4483,
+      "lng": 28.2183
+    }
+  },
+  "valletta": {
+    "Valletta": {
+      "id": "valletta",
+      "slug": "valletta",
+      "tags": "Baroque · UNESCO",
+      "desc": "UNESCO European Capital of Culture 2018. Baroque streets, Grand Harbour.",
+      "lat": 35.8989,
+      "lng": 14.5146
+    },
+    "Sliema": {
+      "id": "sliema",
+      "slug": "sliema",
+      "tags": "Waterfront · Shopping",
+      "desc": "Most popular resort area. Shopping, seafront promenade, good hotels.",
+      "lat": 35.9117,
+      "lng": 14.5017
+    },
+    "St Julians / Paceville": {
+      "id": "st-julians-paceville",
+      "slug": "st-julians-paceville",
+      "tags": "Nightlife · Beach",
+      "desc": "Nightlife hub and beach resort. Good for younger travellers, bars, restaurants.",
+      "lat": 35.9217,
+      "lng": 14.49
+    }
+  },
+  "limassol": {
+    "Old Town": {
+      "id": "old-town",
+      "slug": "old-town",
+      "tags": "Wine · Promenade",
+      "desc": "Limassol castle, wine festival, seafront promenade. Most vibrant Cyprus city.",
+      "lat": 34.6783,
+      "lng": 33.0433
+    },
+    "Germasogeia": {
+      "id": "germasogeia",
+      "slug": "germasogeia",
+      "tags": "Beach Clubs · Expats",
+      "desc": "Tourist strip. Beach clubs, international restaurants, large hotel resorts.",
+      "lat": 34.685,
+      "lng": 33.0817
+    }
+  },
+  "nicosia": {
+    "Walled City": {
+      "id": "walled-city",
+      "slug": "walled-city",
+      "tags": "Divided · Last",
+      "desc": "Last divided capital. Ledra Street crossing, Venetian walls, museums.",
+      "lat": 35.1717,
+      "lng": 33.3617
+    },
+    "Agios Andreas": {
+      "id": "agios-andreas",
+      "slug": "agios-andreas",
+      "tags": "Local · Residential",
+      "desc": "Local residential neighbourhood. Affordable, authentic Cypriot life.",
+      "lat": 35.1783,
+      "lng": 33.37
+    }
+  },
+  "luxembourg_city": {
+    "Grund / Ville Haute": {
+      "id": "grund-ville-haute",
+      "slug": "grund-ville-haute",
+      "tags": "EU Capital · Gorge",
+      "desc": "Dramatic gorge, EU institutions, UNESCO fortifications. Very safe, expensive.",
+      "lat": 49.6117,
+      "lng": 6.1333
+    },
+    "Kirchberg": {
+      "id": "kirchberg",
+      "slug": "kirchberg",
+      "tags": "EU · Museums",
+      "desc": "EU quarter. MUDAM Museum, Philharmonie, European institutions.",
+      "lat": 49.6267,
+      "lng": 6.1583
+    }
+  },
+  "kotor": {
+    "Old Town (Stari Grad)": {
+      "id": "old-town-stari-grad",
+      "slug": "old-town-stari-grad",
+      "tags": "Venetian · Cats",
+      "desc": "UNESCO Venetian walls, cat culture, medieval churches. Compact and beautiful.",
+      "lat": 42.4236,
+      "lng": 18.7714
+    },
+    "Dobrota": {
+      "id": "dobrota",
+      "slug": "dobrota",
+      "tags": "Bay · Local",
+      "desc": "Bay village stretching north of Kotor. Local restaurants, quieter, better value.",
+      "lat": 42.4383,
+      "lng": 18.765
+    }
+  }
+}

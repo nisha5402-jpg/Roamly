@@ -98,7 +98,7 @@ function getKeyInsight(cityHoods, hoodName, h, ins) {
   var cityMaxSafety = Math.max.apply(null,vals.map(function(x){return x.safety||0;}));
   var cityMinCost   = Math.min.apply(null,vals.map(function(x){return x.cost||50;}));
   var famTop = Object.keys(cityHoods).sort(function(a,b){
-    return calcScore(cityHoods[b],'family')-calcScore(cityHoods[a],'family');
+    return SCORING.personaScore(cityHoods[b],'family')-SCORING.personaScore(cityHoods[a],'family');
   })[0];
   if (li.type && ['contrast','secret','timing'].indexOf(li.type)>=0 && li.text)
     return {type:'local', text:li.text.length>95?li.text.substring(0,92)+'...':li.text};
@@ -225,7 +225,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   }
   var tableRows = personaRank.map(function(h,i) {
     var ps = {};
-    PERSONAS.forEach(function(p){ps[p]=calcScore(hoods[h.name],p,budgetMode);});
+    PERSONAS.forEach(function(p){ps[p]=SCORING.personaScore(hoods[h.name],p,budgetMode);});
     var cells = PERSONAS.map(function(p){
       var isBest   = pBests[p] === h.name;
       var isActive = p === persona;
@@ -284,7 +284,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   var hoodCards = personaRank.map(function(h, idx) {
     var ins     = insights[cityKey+'/'+h.name+'/'+persona] || insights[cityKey+'/'+h.name+'/solo'] || {};
     var insFam  = insights[cityKey+'/'+h.name+'/family'] || {};
-    var ps      = {}; PERSONAS.forEach(function(p){ps[p]=calcScore(hoods[h.name],p,budgetMode);});
+    var ps      = {}; PERSONAS.forEach(function(p){ps[p]=SCORING.personaScore(hoods[h.name],p,budgetMode);});
     var ki      = buildKeyInsight(hoods, h.name, hoods[h.name], ins);
     var why     = ins.best_for    || '';
     var notFor  = ins.not_for     || '';
@@ -650,7 +650,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   +'footer{background:#162030;padding:24px 20px;text-align:center;margin-top:4px}\n'
   +'.ft-cities{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:10px 0}\n'
   +'@media(max-width:600px){.two-col{grid-template-columns:1fr}.cc-grid{grid-template-columns:1fr}.container{padding:16px}}\n'
-  +'</style>\n</head>\n<body>\n'
+  +'</style>\n<script defer src="/lc-analytics.js"></script></head>\n<body>\n'
 
   +'<nav class="nav">\n'
   +'<a href="/" class="logo">Locale<em>Choice</em></a>\n'
@@ -754,7 +754,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   +'<footer>\n'
   +'<div style="font-size:16px;font-weight:900;color:#fff">Locale<em style="font-style:italic;color:#bfa040">Choice</em></div>\n'
   +'<div class="ft-cities">'+footer_cities+'</div>\n'
-  +'<div style="font-size:10px;color:rgba(255,255,255,.2);font-family:monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:8px">&copy; 2026 LocaleChoice &middot; 110 cities &middot; 384 neighbourhoods &middot; Data updated '+DATA_UPDATED+'</div>\n'
+  +'<div style="font-size:10px;color:rgba(255,255,255,.2);font-family:monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:8px">&copy; 2027 LocaleChoice &middot; 110 cities &middot; 384 neighbourhoods &middot; Data updated '+DATA_UPDATED+'</div>\n'
   +'</footer>\n'
   +'<script>\n'
   +'function tog(hdr){\n'

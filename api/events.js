@@ -182,7 +182,7 @@ function generatePage(cityKey, cityName, rawEvents){
     +'<script type="application/ld+json">'+JSON.stringify(ld)+'</script>'
     +'<style>*{margin:0;padding:0;box-sizing:border-box}body{background:#F2EDE3;color:#162030;font-family:\'DM Sans\',system-ui,sans-serif;line-height:1.5}'
     +'.bar{background:#162030;height:6px}.wrap{max-width:760px;margin:0 auto;padding:0 20px 70px}'
-    +'a{color:#2B5C8A}</style></head><body>'
+    +'a{color:#2B5C8A}</style><script defer src="/lc-analytics.js"></script></head><body>'
     +'<div class="bar"></div><div class="wrap">'
     +'<div style="display:flex;align-items:center;justify-content:space-between;padding:18px 0">'
       +'<a href="/" style="font-family:\'Barlow Condensed\',sans-serif;font-weight:700;font-size:22px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;color:#162030">Locale<span style="color:#9C821F">Choice</span></a>'
