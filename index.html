@@ -280,7 +280,7 @@ body::before{
 .sc-score{font-family:var(--f-display);font-size:1rem;font-weight:800;color:var(--blue);}
 .sc-score-denom{font-size:0.7rem;color:var(--ink20)}
 .sc-ctas{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-.sc-book{flex:1;padding:7px 10px;border-radius:var(--r-xl);background:var(--ink);color:var(--cream);font-family:var(--f-display);font-size:0.78rem;font-weight:700;letter-spacing:0.03em;text-transform:uppercase;cursor:pointer;border:none;transition:all 0.15s;text-align:center;}
+.sc-book{display:flex;align-items:center;justify-content:center;flex:1;padding:7px 10px;border-radius:var(--r-xl);background:var(--ink);color:var(--cream);font-family:var(--f-display);font-size:0.78rem;font-weight:700;letter-spacing:0.03em;text-transform:uppercase;cursor:pointer;border:none;transition:all 0.15s;text-align:center;}
 .sc-book:hover{background:var(--blue)}
 .sc-insight{background:var(--pine-l);border-radius:var(--r);padding:6px 9px;font-size:0.72rem;color:var(--pine);line-height:1.4;margin-bottom:8px;display:flex;gap:5px;align-items:flex-start;}
 .sc-db{background:rgba(138,94,26,0.1);border-radius:var(--r);padding:6px 9px;font-size:0.72rem;color:var(--amber);line-height:1.4;margin-bottom:8px;display:flex;gap:5px;align-items:flex-start;}
@@ -1080,7 +1080,14 @@ function gaEvent(name, params) {
     gtag('event', name, params || {});
   }
 }
-var AID = "REPLACE_WITH_YOUR_AID";
+// Navigation works without a popup or an analytics provider.
+function hotelLink(hood,city,rank) {
+  var query=encodeURIComponent(hood.name+", "+city.name).replace(/'/g,"%27");
+  var title="See stays in "+hood.name;
+  return '<a class="'+(rank===1?'fc-book':'sc-book')+'" href="https://www.booking.com/searchresults.html?ss='+query+
+    '" data-rank="'+rank+'" aria-label="'+esc(title+', '+city.name+' on Booking.com')+'">'+
+    (rank===1?esc(title):'See stays')+' →</a>';
+}
 
 // ── SCORING ────────────────────────────────────────────────────────────────────
 function getWeights() {
@@ -1158,7 +1165,6 @@ function renderResults(){
 
   var insTop=(INS[S.city+":"+top.slug]||{});
   var insTopText=insTop[S.persona]||null;
-  var bookUrl="https://www.booking.com/searchresults.html?ss="+encodeURIComponent(top.name+", "+city.name)+"&aid="+AID;
 
   var penSection="";
   if(top.penalty>0){
@@ -1199,7 +1205,7 @@ function renderResults(){
       '</div>'+
       (insTopText?'<div class="fc-insight">✦ '+insTopText+'</div>':'')+
       penSection+
-      '<button class="fc-book" onclick="gaEvent(\'hotel_search_clicked\',{city:\''+S.city+'\',neighbourhood:\''+top.name+'\',persona:\''+S.persona+'\',rank:1});window.open(\''+bookUrl+'\',\'_blank\')">See stays in '+top.name+' →</button>'+
+      hotelLink(top,city,1)+
     '</div>';
 
   var shortlistLabel='<div class="shortlist-label">Also worth considering <span>in '+city.name+'</span></div>';
@@ -1209,7 +1215,6 @@ function renderResults(){
     var db=dealBreak(n,S.persona);
     var insMap=INS[S.city+":"+n.slug]||{};
     var insText=insMap[S.persona]||null;
-    var burl="https://www.booking.com/searchresults.html?ss="+encodeURIComponent(n.name+", "+city.name)+"&aid="+AID;
     var penFlag=n.penalty>0
       ?'<div class="sc-db"><span>⚠</span><span>Score adjusted for traveller preferences — check reviews before booking</span></div>'
       :'';
@@ -1243,7 +1248,7 @@ function renderResults(){
           '<span class="sc-score">'+n.score+'<span class="sc-score-denom">/100</span></span>'+
         '</div>'+
         '<div class="sc-ctas">'+
-          '<button class="sc-book" onclick="window.open(\''+burl+'\',\'_blank\')">See stays →</button>'+
+          hotelLink(n,city,i+2)+
         '</div>'+
       '</div>';
   });

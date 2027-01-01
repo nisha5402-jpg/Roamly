@@ -48,11 +48,18 @@
   if(stored()==='yes') enable();
   document.addEventListener('click',function(e) {
     if(!enabled) return;
-    const link=e.target.closest('a[href],.sc-book,.mag-card,.mag-search-item');
+    const link=e.target.closest('a[href],.mag-card,.mag-search-item');
     if(!link) return;
     const url=new URL(link.href || location.href);
-    if(link.matches('.sc-book') || url.hostname==='www.booking.com')
-      window.gtag('event','hotel_search_clicked',{source_path:location.pathname});
+    if(url.hostname==='www.booking.com'){
+      const params={source_path:location.pathname};
+      if(link.dataset.rank && window.S){
+        const rank=Number(link.dataset.rank);
+        Object.assign(params,{rank,city:window.S.city,persona:window.S.persona,
+          neighbourhood:window.currentRanked?.[rank-1]?.name});
+      }
+      window.gtag('event','hotel_search_clicked',params);
+    }
     if(link.matches('.mag-card,.mag-search-item') && !document.getElementById('trip'))
       window.gtag('event','city_selected',{city_id:url.pathname.slice(1)});
   },true);

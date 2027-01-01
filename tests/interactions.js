@@ -49,7 +49,7 @@ const before=ctx.tripURL();
 ctx.location.search=new URL(before).search;
 ctx.startPlanner();assert.equal(ctx.tripURL(),before);
 const {cities}=require('../roamly_scores.json');
-let checked=0;
+let checked=0, hotelLinks=0;
 for(const [id,city] of Object.entries(cities)){
  for(const group of ['solo','family','couple','friends']){
    nodes['mag-search-input'].value=ctx.CITIES.find(c=>c.id===id).name;
@@ -60,7 +60,19 @@ for(const [id,city] of Object.entries(cities)){
    assert.ok(ctx.currentRanked.every(h=>Number.isInteger(h.score)&&h.score>=0&&h.score<=100));
    assert.ok(!nodes.results.innerHTML.includes('undefined'));
    assert.ok(nodes.matrix.innerHTML.includes('<table>'));
+   const links=[...nodes.results.innerHTML.matchAll(/<a class="(fc-book|sc-book)" href="([^"]+)"([^>]*)>/g)];
+   assert.equal(links.length,ctx.currentRanked.length);
+   links.forEach(([,cls,href,attrs],i)=>{
+     const url=new URL(href);
+     assert.equal(cls,i===0?'fc-book':'sc-book');
+     assert.equal(url.origin+url.pathname,'https://www.booking.com/searchresults.html');
+     assert.deepEqual([...url.searchParams],[['ss',ctx.currentRanked[i].name+', '+city.name]]);
+     assert.doesNotMatch(attrs,/onclick|target=/);
+     hotelLinks++;
+   });
    checked++;
  }
 }
 console.log(checked,'city and group combinations passed');
+
+console.log(hotelLinks,'hotel search links checked');
