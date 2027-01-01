@@ -666,7 +666,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
         +credit
         +'<div class="hero-inner">\n'
         +'<div class="crumb"><a class="crumb-link" href="/">LocaleChoice</a><span class="crumb-sep">&rsaquo;</span><a class="crumb-link" href="/">Europe</a><span class="crumb-sep">&rsaquo;</span><span class="crumb-current">'+esc(cityName)+'</span></div>\n'
-        +'<div class="h1">First time in <em>'+esc(cityName)+'</em>?<br>Where to stay.</div>\n'
+        +'<h1 class="h1">Where to stay in <em>'+esc(cityName)+'</em></h1>\n'
         +'<div class="hero-meta">'+Object.keys(hoods).length+' neighbourhoods &nbsp;&middot;&nbsp; ranked for '+PERSONA_LABELS[persona]+' &nbsp;&middot;&nbsp; data updated '+DATA_UPDATED+'</div>\n'
         +'<div class="p-row">'+personaLinks+'</div>\n'
         +'</div>\n</div>\n';
@@ -674,7 +674,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
     // No photo — designed gradient hero with country initial watermark
     return '<div class="hero" data-glyph="'+esc(cityName.charAt(0))+'">\n<div class="hero-inner">\n'
       +'<div class="crumb"><a class="crumb-link" href="/">LocaleChoice</a><span class="crumb-sep">&rsaquo;</span><a class="crumb-link" href="/">Europe</a><span class="crumb-sep">&rsaquo;</span><span class="crumb-current">'+esc(cityName)+'</span></div>\n'
-      +'<div class="h1">First time in <em>'+esc(cityName)+'</em>?<br>Where to stay.</div>\n'
+      +'<h1 class="h1">Where to stay in <em>'+esc(cityName)+'</em></h1>\n'
       +'<div class="hero-meta">'+Object.keys(hoods).length+' neighbourhoods &nbsp;&middot;&nbsp; ranked for '+PERSONA_LABELS[persona]+' &nbsp;&middot;&nbsp; data updated '+DATA_UPDATED+'</div>\n'
       +'<div class="p-row">'+personaLinks+'</div>\n'
       +'</div>\n</div>\n';
@@ -683,6 +683,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   +'<div class="container">\n'
   +'<a style="display:inline-block;margin:16px 0;padding:12px 18px;background:#162030;color:#fff;border-radius:24px;font-size:15px" href="/?city='+urlKey(cityKey)+'&amp;persona='+persona+(budgetMode?'&amp;budget=1':'')+'#comparison">Compare neighbourhoods &rarr;</a>'
   +'<p class="intro-card">'+esc(intro)+'</p>\n'
+  +'<p style="margin:-12px 0 28px"><a style="color:#162030;font-weight:600" href="/'+urlKey(cityKey)+'/family/">Where to stay in '+esc(cityName)+' with kids &rarr;</a></p>'
 
   +'<div class="budget-toggle-wrap">'
   + (budgetMode

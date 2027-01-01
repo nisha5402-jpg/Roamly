@@ -78,3 +78,37 @@ for(const [id,city] of Object.entries(cities)){
 console.log(checked,'city and group combinations passed');
 
 console.log(hotelLinks,'hotel search links checked');
+
+// Exercise the actual links from the family pages through the planner.
+const {urlKey}=require('../lib/_slug');
+const guides=require('../lib/family-guides.json');
+const places=require('../lib/home-places.json');
+let comparisons=0;
+for(const id of Object.keys(cities)) for(const budget of [false,true]){
+  const city=urlKey(id);
+  const res={setHeader(){},status(s){this.code=s;return this;},send(x){this.html=x;}};
+  require('../api/persona')({query:{city,persona:'family',budget:budget?'1':'0'},headers:{}},res);
+  assert.equal(res.code,200);
+  assert.equal(res.html.match(/<h1\b/g).length,1);
+  assert.doesNotMatch(res.html,/undefined|NaN/);
+  const schema=[...res.html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map(m=>JSON.parse(m[1]));
+  assert.equal(schema.find(s=>s['@type']==='Article').mainEntityOfPage,res.html.match(/rel="canonical" href="([^"]+)"/)[1]);
+  const href=res.html.match(/class="family-compare" href="([^"]+)"/)[1];
+  const link=new URL(href.replaceAll('&amp;','&'),ctx.location.origin);
+  assert.equal(link.hash,'#comparison');
+  ctx.location.search=link.search;
+  ctx.location.hash=link.hash;
+  ctx.startPlanner();
+  assert.equal(ctx.S.city,id);
+  assert.equal(ctx.S.persona,'family');
+  assert.equal(ctx.S.budget,budget);
+  const ids=link.searchParams.get('areas').split(',');
+  assert.equal(new Set(ids).size,2);
+  assert.deepEqual(Array.from(vm.runInNewContext('shortlist',ctx)),ids);
+  if(guides[id]) guides[id].slice(1).forEach(([name,,,label,url],i)=>{
+    assert.equal(ids[i],places[id][name].id);
+    assert.ok(res.html.includes(url),label);
+  });
+  comparisons++;
+}
+console.log(comparisons,'family guide comparisons passed');

@@ -1,0 +1,172 @@
+{
+  "copenhagen": [
+    "A park break or a short walk to Nyhavn?",
+    [
+      "Frederiksberg",
+      "For slower mornings",
+      "Use the entrance to Frederiksberg Gardens as your map pin. A room close to the gardens makes it easy to fit in an outdoor break before the first outing of the day.",
+      "Frederiksberg Gardens",
+      "https://www.visitcopenhagen.com/copenhagen/planning/frederiksberg-garden-gdk412226"
+    ],
+    [
+      "Indre By",
+      "For a short sightseeing trip",
+      "If the colourful harbour is on your list, check the walk to Nyhavn. On a two-night trip, being able to return to the room between outings may matter more than a higher family score.",
+      "Nyhavn harbour",
+      "https://www.visitcopenhagen.com/copenhagen/planning/nyhavn-harbour-gdk426287"
+    ]
+  ],
+  "stockholm": [
+    "Playground mornings or a tram to Skansen?",
+    [
+      "Vasastan",
+      "For a playground close to home",
+      "Look between Odenplan and S:t Eriksplan. Vasaparken is near both metro stations and has climbing equipment and space for a picnic. Check which entrance is closest to your room.",
+      "Vasaparken",
+      "https://www.visitstockholm.com/o/vasaparken/"
+    ],
+    [
+      "Norrmalm / City",
+      "For a day on Djurgården",
+      "Check the walk to the line 7 tram at T-Centralen. Skansen lists this route for visitors with pushchairs. A hotel near the stop can save a change with a tired child.",
+      "Getting to Skansen",
+      "https://www.skansen.se/en/plan-your-visit/getting-here/"
+    ]
+  ],
+  "cork": [
+    "Bells and winding lanes or a market breakfast?",
+    [
+      "Shandon",
+      "For exploring on foot",
+      "Plan a short loop around the Shandon Bells and St Anne’s Park. The historic lanes wind through the area, so check the actual walking route with a buggy before booking.",
+      "Cork City Council’s Shandon guide",
+      "https://publications.corkcity.ie/view/491347671/17/"
+    ],
+    [
+      "City Centre",
+      "For a food stop early in the day",
+      "Use the English Market entrances on Grand Parade and Princes Street to compare hotel locations. Check opening days before planning breakfast around the market.",
+      "English Market visitor information",
+      "https://www.corkcity.ie/en/english-market/information/information/"
+    ]
+  ],
+  "dublin": [
+    "A rainy-day museum or a park by the hotel?",
+    [
+      "Docklands / IFSC",
+      "For an indoor morning",
+      "If EPIC is on your list, check the walk to the CHQ building on Custom House Quay. Staying on the same side of the river may spare you a detour to a bridge in the rain.",
+      "EPIC visitor information",
+      "https://epicchq.com/visit/epic-location-custom-house-quay/"
+    ],
+    [
+      "Ballsbridge",
+      "For a flexible afternoon",
+      "Herbert Park has a playground and a duck pond. Choose a room near a park gate if a short outing between naps is more useful than a city-centre address.",
+      "Herbert Park",
+      "https://www.dublincity.ie/parks-and-nature/dublin-city-parks/visit-park/herbert-park"
+    ]
+  ],
+  "milan": [
+    "Playtime in Porta Nuova or an early cathedral visit?",
+    [
+      "Isola / Garibaldi",
+      "For a play break",
+      "Look towards Biblioteca degli Alberi in Porta Nuova. The park has an accessible play area and swings. Check the route from the hotel entrance rather than the distance to the station.",
+      "Milan playground guide (Italian)",
+      "https://www.yesmilano.it/de/node/6815"
+    ],
+    [
+      "Duomo / Centro",
+      "For the cathedral and piazza",
+      "If you have one full day and a timed cathedral visit, map the walk to Piazza del Duomo. A nearby room can make a midday rest easier.",
+      "Duomo visitor information",
+      "https://www.yesmilano.it/en/see-and-do/venues/duomo-di-milano"
+    ]
+  ],
+  "edinburgh": [
+    "A garden morning or an indoor afternoon?",
+    [
+      "Stockbridge",
+      "For the Botanic Garden",
+      "Compare the route to the West Gate with the route to the East Gate. Both have paved approaches to the Palm Houses. The closest point on the garden boundary may be far from a gate.",
+      "Royal Botanic Garden access",
+      "https://www.rbge.org.uk/palmhouses/"
+    ],
+    [
+      "Old Town",
+      "For a wet-weather plan",
+      "Use Chambers Street as your destination for the National Museum of Scotland. There is buggy parking on Level 1 in the Scotland galleries. Check the gradient back to your hotel.",
+      "Museum visitor guide",
+      "https://www.nms.ac.uk/national-museum-of-scotland/plan-your-visit?promo=198565"
+    ]
+  ],
+  "manchester": [
+    "Park time or a day of hands-on science?",
+    [
+      "Didsbury",
+      "For an unhurried stay",
+      "Didsbury Park has a children’s play area. A hotel within walking distance works well for a morning outdoors. Add the round trip into town to your plan on sightseeing days.",
+      "Didsbury Park facilities",
+      "https://www.manchester.gov.uk/online-directories/parks-leisure-and-the-arts-directories/parks-playgrounds-allotments-and-open-spaces-directories/parks-and-open-spaces/all-parks-playgrounds-and-open-spaces/didsbury-park"
+    ],
+    [
+      "City Centre",
+      "For a museum weekend",
+      "If the Science and Industry Museum is the main event, compare routes to Liverpool Road. Check the museum map for a quiet space before spending the day there.",
+      "Museum map (PDF)",
+      "https://www.scienceandindustrymuseum.org.uk/sites/default/files/2026-02/SIM_Museum_Map_DIGITAL_Jan_26.pdf#page=3"
+    ]
+  ],
+  "berlin": [
+    "Which playground fits your itinerary?",
+    [
+      "Prenzlauer Berg",
+      "For a neighbourhood play break",
+      "Use Helmholtzplatz as a reference point. Kiezkind is a family meeting place with space to play. Check opening times before making it the centre of your afternoon.",
+      "Kiezkind",
+      "https://www.visitberlin.de/en/kiezkind-im-prenzlauer-berg"
+    ],
+    [
+      "Kreuzberg",
+      "For a park stop near Potsdamer Platz",
+      "If your plans include Gleisdreieck, look at the west side of Kreuzberg. Check the walking route to the Stangenwald play area rather than using the middle of the district.",
+      "Stangenwald playground (German)",
+      "https://www.visitberlin.de/de/spielplatz-stangenwald"
+    ]
+  ],
+  "düsseldorf": [
+    "A playground stop or a harbour walk?",
+    [
+      "Altstadt",
+      "For a break near the old town",
+      "Check the route to the Hofgarten playground. Swings for younger children, a slide and spring rockers make it a useful stop between old-town sights.",
+      "Hofgarten playground",
+      "https://www.visitduesseldorf.de/en/attractions/hofgarten-playground-419fa140e1"
+    ],
+    [
+      "Medienhafen",
+      "For families who like architecture",
+      "Plan a short photo walk around the curved buildings of Neuer Zollhof. If most of your other stops are in the old town, compare the return journey before choosing the harbour.",
+      "MedienHafen architecture",
+      "https://www.visitduesseldorf.de/en/attractions/medienhafen-079d420f94"
+    ]
+  ],
+  "rotterdam": [
+    "A ship tour or a maritime museum day?",
+    [
+      "Katendrecht",
+      "For a day aboard the ss Rotterdam",
+      "The ship offers a children’s tour with a captain’s passport and puzzles. Check the walking distance to the boarding point before choosing a room on the peninsula.",
+      "Children’s activities aboard ship",
+      "https://ssrotterdam.com/discover/kids/"
+    ],
+    [
+      "Witte de Withstraat",
+      "For a city museum trip",
+      "If you plan to visit the Maritime Museum, compare the walk to its entrance with the route from Katendrecht. Check the street outside the room for evening noise if bedtime is early.",
+      "Maritime Museum directions",
+      "https://maritiemmuseum.nl/en/plan-your-visit/adres-en-route"
+    ]
+  ]
+}
