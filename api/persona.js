@@ -251,7 +251,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
 
   var articleSchema = {
     '@context':'https://schema.org','@type':'Article',
-    headline: 'Best '+cityName+' Neighbourhoods for '+personaNoun+' (Ranked 2026)',
+    headline: 'Best '+cityName+' Neighbourhoods for '+personaNoun+' (Ranked '+YEAR+')',
     description: verdict,
     author: {'@type':'Organization', name:'LocaleChoice', url:'https://www.localechoice.com/'},
     publisher: {'@type':'Organization', name:'LocaleChoice', url:'https://www.localechoice.com/'},
@@ -479,7 +479,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   +'<h2>The '+esc(ranked.length+' '+cityName+' neighbourhoods ranked for '+personaNoun.toLowerCase()+(budgetMode?' \u00b7 budget mode':''))+'</h2>\n'
   +'<div class="score-explain">'+esc(weightExplanation(persona, budgetMode))+' <a href="/methodology" class="explain-link">See methodology &#x2192;</a></div>\n'
   +rankRows
-  +'<p style="font-size:11px;color:#aaa;margin-top:14px;margin-bottom:24px">Scores 0–100. Data last updated '+DATA_UPDATED+'. Click any neighbourhood for the full guide.</p>\n'
+  +'<p style="font-size:11px;color:#aaa;margin-top:14px;margin-bottom:24px">Scores 0–100. Rankings checked '+DATA_UPDATED+'. Click any neighbourhood for the full guide.</p>\n'
 
   // Other personas
   +'<h2>Same city, different traveller</h2>\n'
@@ -503,7 +503,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   +'</div>\n'
   +'<footer>\n'
   +'<div style="font-size:16px;font-weight:900;color:#fff">Locale<em style="font-style:italic;color:#bfa040">Choice</em></div>\n'
-  +'<div style="font-size:10px;color:rgba(255,255,255,.2);font-family:monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:10px">&copy; 2027 LocaleChoice &middot; <a href="/methodology" style="color:rgba(255,255,255,.4);text-decoration:none">Methodology</a> &middot; Data updated '+DATA_UPDATED+'</div>\n'
+  +'<div style="font-size:10px;color:rgba(255,255,255,.2);font-family:monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:10px">&copy; 2027 LocaleChoice &middot; <a href="/methodology" style="color:rgba(255,255,255,.4);text-decoration:none">Methodology</a> &middot; Rankings checked '+DATA_UPDATED+'</div>\n'
   +'</footer>\n'
   +'</body>\n</html>';
 }

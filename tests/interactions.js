@@ -112,3 +112,31 @@ for(const id of Object.keys(cities)) for(const budget of [false,true]){
   comparisons++;
 }
 console.log(comparisons,'family guide comparisons passed');
+
+// A comparison must keep both selected neighbourhoods for every travel group.
+const comparisonsByCity=require('../lib/comparison-guides');
+let guidedLinks=0;
+for(const key of Object.keys(comparisonsByCity)){
+  const [city,pair]=key.split('/');
+  const res={setHeader(){},status(s){this.code=s;return this;},send(x){this.html=x;}};
+  require('../api/compare')({query:{city,pair},headers:{}},res);
+  assert.equal(res.code,200);
+  assert.ok(res.html.includes('href="https://www.localechoice.com/'+city+'/compare/'+pair+'/"'));
+  assert.equal(res.html.match(/<details>/g).length,3);
+  assert.equal(res.html.match(/<h1\b/g).length,1);
+  assert.ok(res.html.includes(comparisonsByCity[key].summary));
+  const groups=[];
+  for(const [,href] of res.html.matchAll(/href="(\/\?city=[^"]+#comparison)"/g)){
+    const target=new URL(href.replaceAll('&amp;','&'),ctx.location.origin);
+    ctx.location.search=target.search;
+    ctx.location.hash=target.hash;
+    ctx.startPlanner();
+    assert.equal(ctx.S.city,city);
+    assert.deepEqual(Array.from(vm.runInNewContext('shortlist',ctx)),pair.split('-vs-'));
+    assert.ok(nodes.matrix.innerHTML.includes('<table>'));
+    groups.push(ctx.S.group);
+    guidedLinks++;
+  }
+  assert.deepEqual(groups,['solo','family','couple','friends']);
+}
+console.log(guidedLinks,'comparison guide links passed');

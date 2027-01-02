@@ -11,6 +11,11 @@
 //     weights table here too. They must match.
 // ═══════════════════════════════════════════════════════════════════════════
 
+const scoring = require('../lib/_scoring');
+const sourceMonth = new Date(require('../roamly_scores.json').meta.scored_at)
+  .toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});
+const freshness = 'Rankings recalculated and checked in '+scoring.DATA_UPDATED+'. The underlying neighbourhood scores were last compiled in '+sourceMonth+'.';
+
 module.exports = function handler(req, res) {
 
   var articleSchema = {
@@ -20,7 +25,7 @@ module.exports = function handler(req, res) {
     author: {'@type':'Organization', name:'LocaleChoice', url:'https://www.localechoice.com/'},
     publisher: {'@type':'Organization', name:'LocaleChoice', url:'https://www.localechoice.com/'},
     datePublished: '2026-05-14',
-    dateModified: '2026-05-14',
+    dateModified: scoring.DATA_UPDATED_ISO,
     mainEntityOfPage: 'https://www.localechoice.com/methodology'
   };
 
@@ -32,7 +37,7 @@ module.exports = function handler(req, res) {
       {'@type':'Question', name:'What data sources does LocaleChoice use?',
        acceptedAnswer:{'@type':'Answer', text:'Walkability and transit scores come from OpenStreetMap (Overpass API). Food density and quality from Google Places. Parks and family amenities from OpenStreetMap. Safety, cost and vibe scores are editorial reviews calibrated against published city safety indices, average accommodation costs, and cultural reporting.'}},
       {'@type':'Question', name:'How recent is the data?',
-       acceptedAnswer:{'@type':'Answer', text:'Data was last refreshed May 2026. OSM and Google Places data is refreshed when neighbourhoods are added or significantly change.'}},
+       acceptedAnswer:{'@type':'Answer', text:freshness}},
       {'@type':'Question', name:'Are the rankings biased toward popular tourist areas?',
        acceptedAnswer:{'@type':'Answer', text:'No. Rankings reflect persona-specific suitability, not popularity. A neighbourhood that ranks #1 for families may rank low for solo travellers. Touristy neighbourhoods often score lower on vibe and cost because of crowds and pricing.'}},
       {'@type':'Question', name:'What are the known limitations?',
@@ -129,7 +134,7 @@ module.exports = function handler(req, res) {
 
   +'<h2>How often the data updates</h2>\n'
   +'<div class="card">\n'
-  +'<p>OpenStreetMap data is pulled fresh when neighbourhoods are added or significantly change. Last full refresh: May 2026.</p>\n'
+  +'<p>'+freshness+'</p>\n'
   +'</div>\n'
 
   +'<h2>Open data access</h2>\n'
@@ -148,7 +153,7 @@ module.exports = function handler(req, res) {
   +'<footer>\n'
   +'<div style="font-size:16px;font-weight:900;color:#fff">Locale<em style="font-style:italic;color:#bfa040">Choice</em></div>\n'
   +'<div style="margin-top:10px"><a href="/">All cities</a> \u00b7 <a href="/methodology">Methodology</a></div>\n'
-  +'<div style="font-size:10px;color:rgba(255,255,255,.2);font-family:monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:10px">\u00a9 2027 LocaleChoice \u00b7 Open methodology \u00b7 Updated May 2026</div>\n'
+  +'<div style="font-size:10px;color:rgba(255,255,255,.2);font-family:monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:10px">\u00a9 2027 LocaleChoice \u00b7 Open methodology \u00b7 Updated '+scoring.DATA_UPDATED+'</div>\n'
   +'</footer>\n'
 
   +'</body>\n</html>';

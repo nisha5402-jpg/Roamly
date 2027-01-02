@@ -145,7 +145,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   var cityName = cityData.name;
   var country  = cityData.country || '';
   var hoods    = cityData.neighbourhoods;
-  var intro    = INTROS[cityKey] || (cityName+' has '+Object.keys(hoods).length+' distinct neighbourhoods scored across walkability, food, safety, vibe and cost. Data updated '+DATA_UPDATED+'.');
+  var intro    = INTROS[cityKey] || (cityName+' has '+Object.keys(hoods).length+' distinct neighbourhoods scored across walkability, food, safety, vibe and cost. Rankings checked '+DATA_UPDATED+'.');
   var soloRank = ranked(hoods,'solo', budgetMode);
   var personaRank = ranked(hoods, persona, budgetMode);
 
@@ -277,7 +277,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
     {q:'What is the safest neighbourhood in '+cityName+'?',
      a:safest[0]+' has the highest safety score in '+cityName+' at '+safest[1].safety+'/100.'},
     {q:'How does LocaleChoice rank '+cityName+' neighbourhoods?',
-     a:'LocaleChoice scores each neighbourhood across 7 factors: walkability (OpenStreetMap), transit (Google Places), food (Google Places), family-friendliness (OSM parks), safety (editorial), cost (editorial), vibe (editorial). Data updated '+DATA_UPDATED+'.'}
+     a:'LocaleChoice scores each neighbourhood across 7 factors: walkability (OpenStreetMap), transit (Google Places), food (Google Places), family-friendliness (OSM parks), safety (editorial), cost (editorial), vibe (editorial). Rankings checked '+DATA_UPDATED+'.'}
   ];
 
   // ── Accordion hood cards ─────────────────────────────────────────────────
@@ -667,7 +667,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
         +'<div class="hero-inner">\n'
         +'<div class="crumb"><a class="crumb-link" href="/">LocaleChoice</a><span class="crumb-sep">&rsaquo;</span><a class="crumb-link" href="/">Europe</a><span class="crumb-sep">&rsaquo;</span><span class="crumb-current">'+esc(cityName)+'</span></div>\n'
         +'<h1 class="h1">Where to stay in <em>'+esc(cityName)+'</em></h1>\n'
-        +'<div class="hero-meta">'+Object.keys(hoods).length+' neighbourhoods &nbsp;&middot;&nbsp; ranked for '+PERSONA_LABELS[persona]+' &nbsp;&middot;&nbsp; data updated '+DATA_UPDATED+'</div>\n'
+        +'<div class="hero-meta">'+Object.keys(hoods).length+' neighbourhoods &nbsp;&middot;&nbsp; ranked for '+PERSONA_LABELS[persona]+' &nbsp;&middot;&nbsp; rankings checked '+DATA_UPDATED+'</div>\n'
         +'<div class="p-row">'+personaLinks+'</div>\n'
         +'</div>\n</div>\n';
     }
@@ -675,7 +675,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
     return '<div class="hero" data-glyph="'+esc(cityName.charAt(0))+'">\n<div class="hero-inner">\n'
       +'<div class="crumb"><a class="crumb-link" href="/">LocaleChoice</a><span class="crumb-sep">&rsaquo;</span><a class="crumb-link" href="/">Europe</a><span class="crumb-sep">&rsaquo;</span><span class="crumb-current">'+esc(cityName)+'</span></div>\n'
       +'<h1 class="h1">Where to stay in <em>'+esc(cityName)+'</em></h1>\n'
-      +'<div class="hero-meta">'+Object.keys(hoods).length+' neighbourhoods &nbsp;&middot;&nbsp; ranked for '+PERSONA_LABELS[persona]+' &nbsp;&middot;&nbsp; data updated '+DATA_UPDATED+'</div>\n'
+      +'<div class="hero-meta">'+Object.keys(hoods).length+' neighbourhoods &nbsp;&middot;&nbsp; ranked for '+PERSONA_LABELS[persona]+' &nbsp;&middot;&nbsp; rankings checked '+DATA_UPDATED+'</div>\n'
       +'<div class="p-row">'+personaLinks+'</div>\n'
       +'</div>\n</div>\n';
   })()
@@ -717,7 +717,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   +'</tr></thead>'
   +'<tbody>'+compareCards+'</tbody>'
   +'</table>'
-  +'<div class="cmp-note">Data updated '+DATA_UPDATED+' &middot; Powered by OpenStreetMap &amp; Google Places</div>'
+  +'<div class="cmp-note">Rankings checked '+DATA_UPDATED+' &middot; Powered by OpenStreetMap &amp; Google Places</div>'
   + (EVENTS_DATA[urlKey(cityKey)] ? '<div style="text-align:center;margin:14px 0 2px"><a href="/'+urlKey(cityKey)+'/events/" style="display:inline-flex;align-items:center;gap:7px;padding:9px 18px;border-radius:99px;background:#162030;color:#F2EDE3;font-size:13px;font-weight:600;text-decoration:none;font-family:\'DM Sans\',sans-serif">\uD83D\uDCC5 See what\u2019s on in '+esc(cityData.name||cityKey)+' this season \u2192</a></div>' : '')
   +'</div>\n'
 
@@ -736,7 +736,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   +'<span class="factor">&#x1F4B0; Cost &mdash; editorial</span>'
   +'<span class="factor">&#x2728; Vibe &mdash; editorial</span>'
   +'</div>\n'
-  +'<p style="font-size:11px;color:#aaa;margin-top:8px">Data last updated '+DATA_UPDATED+' &middot; OpenStreetMap &middot; Google Places API &middot; editorial curation &middot; <a href="/methodology" style="color:#162030;border-bottom:0.5px solid rgba(22,32,48,.3);text-decoration:none">Full methodology</a></p>\n'
+  +'<p style="font-size:11px;color:#aaa;margin-top:8px">Rankings checked '+DATA_UPDATED+' &middot; OpenStreetMap &middot; Google Places API &middot; editorial curation &middot; <a href="/methodology" style="color:#162030;border-bottom:0.5px solid rgba(22,32,48,.3);text-decoration:none">Full methodology</a></p>\n'
   +'</div>\n'
 
   +relatedCitiesHtml
@@ -756,7 +756,7 @@ function generatePage(cityKey, cityData, persona, budgetMode) {
   +'<footer>\n'
   +'<div style="font-size:16px;font-weight:900;color:#fff">Locale<em style="font-style:italic;color:#bfa040">Choice</em></div>\n'
   +'<div class="ft-cities">'+footer_cities+'</div>\n'
-  +'<div style="font-size:10px;color:rgba(255,255,255,.2);font-family:monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:8px">&copy; 2027 LocaleChoice &middot; 110 cities &middot; 384 neighbourhoods &middot; Data updated '+DATA_UPDATED+'</div>\n'
+  +'<div style="font-size:10px;color:rgba(255,255,255,.2);font-family:monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:8px">&copy; 2027 LocaleChoice &middot; 110 cities &middot; 384 neighbourhoods &middot; Rankings checked '+DATA_UPDATED+'</div>\n'
   +'</footer>\n'
   +'<script>\n'
   +'function tog(hdr){\n'

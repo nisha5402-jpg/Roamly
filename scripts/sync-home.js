@@ -32,5 +32,9 @@ const js = [
 const src = fs.readFileSync(file,'utf8');
 const range = /\/\/ BEGIN GENERATED MODEL[\s\S]*?\/\/ END GENERATED MODEL/;
 if(!range.test(src)) throw Error('Missing scoring markers');
-const out = src.replace(range,()=> '// BEGIN GENERATED MODEL\n'+js+'\n// END GENERATED MODEL');
+// Keep the static planner date aligned with the server-rendered guides.
+const dated = src.replace(/(Scores updated|Rankings checked) [A-Za-z]+ [0-9]{4}\. Affordability compares/,
+  'Rankings checked '+scoring.DATA_UPDATED+'. Affordability compares');
+if (!dated.includes('Rankings checked '+scoring.DATA_UPDATED+'.')) throw Error('Missing ranking date');
+const out = dated.replace(range,()=> '// BEGIN GENERATED MODEL\n'+js+'\n// END GENERATED MODEL');
 if(src!==out) fs.writeFileSync(file,out);

@@ -77,7 +77,7 @@ module.exports = function handler(req, res) {
       neighbourhood_count: hoodList.length,
       neighbourhoods: hoodList,
       methodology: 'https://www.localechoice.com/methodology',
-      last_updated: '2026-05-14',
+      last_updated: '2026-05-14', rankings_checked: SCORING.DATA_UPDATED_ISO,
       attribution: 'LocaleChoice (https://www.localechoice.com/)'
     }));
   }
@@ -116,7 +116,7 @@ module.exports = function handler(req, res) {
     persona_insights: personaInsights,
     tags: h.tags || '',
     methodology: 'https://www.localechoice.com/methodology',
-    last_updated: '2026-05-14',
+    last_updated: '2026-05-14', rankings_checked: SCORING.DATA_UPDATED_ISO,
     attribution: 'LocaleChoice (https://www.localechoice.com/)'
   }));
 };
