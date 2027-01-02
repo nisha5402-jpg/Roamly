@@ -212,6 +212,11 @@ function generateComparePage(cityKey, cityData, nameA, nameB){
   var desc = nameA+' or '+nameB+' in '+cityName+'? Side-by-side comparison of safety, walkability, transit, food and vibe scores with a data-driven verdict. Updated '+DATA_UPDATED+'.';
   desc = desc.substring(0,155);
 
+  var guide = require('../lib/comparison-panel')(cityKey, slugA+'-vs-'+slugB, [nameA,nameB], esc);
+  if (guide) {
+    title = guide.title;
+    desc = guide.summary;
+  }
   var canonical = 'https://www.localechoice.com/'+cityUrl+'/compare/'+slugA+'-vs-'+slugB+'/';
 
   return '<!DOCTYPE html>\n<html lang="en">\n<head>\n'
@@ -275,6 +280,7 @@ function generateComparePage(cityKey, cityData, nameA, nameB){
     +'.method-note{font-size:11px;color:rgba(22,32,48,.5);margin-top:24px;padding:14px 18px;background:rgba(22,32,48,.025);border-radius:8px;line-height:1.55}\n'
     +'.method-note a{color:#888}\n'
     +'.footer{background:#162030;color:rgba(255,255,255,.6);padding:24px;text-align:center;font-size:12px;margin-top:40px}\n'
+    +(guide ? guide.css : '')
     +'</style>\n<script defer src="/lc-analytics.js"></script></head>\n<body>\n'
 
     // Nav
@@ -296,9 +302,10 @@ function generateComparePage(cityKey, cityData, nameA, nameB){
     // Verdict
     +'<div class="verdict-card">'
     +'<div class="verdict-label">The verdict</div>'
-    +'<div class="verdict-lead">'+verdict.lead+'</div>'
-    +'<div class="verdict-decision">'+verdict.decision+'</div>'
+    +'<div class="verdict-lead">'+(guide ? esc(guide.summary) : verdict.lead)+'</div>'
+    +(guide ? '<a href="#scores">Jump to scores ↓</a>' : '<div class="verdict-decision">'+verdict.decision+'</div>')
     +'</div>\n'
+    +(guide ? guide.intro : '')
 
     // Copy for ChatGPT/Claude — seeds the comparison into AI chats
     +(function(){
@@ -315,7 +322,7 @@ function generateComparePage(cityKey, cityData, nameA, nameB){
     }())
 
     // Persona scores table
-    +'<h2 class="sec">Score by traveller type</h2>'
+    +'<h2 class="sec"'+(guide?' id="scores"':'')+'>Score by traveller type</h2>'
     +'<table class="cmp-table"><thead><tr><th>Traveller</th><th>'+esc(nameA)+'</th><th>'+esc(nameB)+'</th></tr></thead>'
     +'<tbody>'+personaRows+'</tbody></table>'
     +'<p class="cmp-note">Each score is weighted for that traveller type. Safety and family-friendliness weigh most for families; food and vibe for food lovers; walkability and vibe for solo travellers.</p>\n'
@@ -326,6 +333,7 @@ function generateComparePage(cityKey, cityData, nameA, nameB){
     +'<tbody>'+factorRows+'</tbody></table>'
     +'<p class="cmp-note">All scores 0&#8211;100. Walk and transit from OpenStreetMap. Food from Google Places. Family from OSM parks. Safety, cost and vibe from editorial review. Affordability is shown so higher always means better.</p>\n'
 
+    +(guide ? guide.faq : '')
     // CTAs to individual hood pages
     +'<h2 class="sec">Full neighbourhood guides</h2>'
     +'<div class="cta-row">'
